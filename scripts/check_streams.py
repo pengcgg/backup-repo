@@ -26,6 +26,14 @@
   MAX_BYTES  单次拉取体积上限字节数（默认 8388608 = 8MB）
   PROTECT_EXIT_CODE 保护触发时的退出码（默认 0，CI 不标红；本地判状态可设 2）
   REPORT     报告 json 落盘路径（可选）
+  FFPROBE    1=对已通过前四关的源再跑 ffprobe 验流（默认 1），0=关闭第五关
+  FFPROBE_BIN ffprobe 可执行文件路径（默认 ffprobe）
+  FFPROBE_TIMEOUT ffprobe 单条分析超时秒（默认 8）
+  FFPROBE_WORKERS 第五关并发数（默认 12，ffprobe 比纯 HTTP 重）
+  FFPROBE_MIN_WIDTH 视频流最小宽度（默认 0 不限制；设 640 可剔除低清源）
+  FFPROBE_MIN_HEIGHT 视频流最小高度（默认 0，不限制）
+  FFPROBE_REQUIRE_VIDEO 1=必须存在视频流，纯音频判废（默认 1）
+  FFPROBE_FAIL_OPEN 1=ffprobe 超时/报错时放行（默认 1，只剔有明确证据的废源）
 """
 
 import os
@@ -33,7 +41,9 @@ import re
 import sys
 import json
 import time
+import shutil
 import threading
+import subprocess
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.parse import urljoin, urlparse, urlsplit, urlunsplit
 
@@ -102,6 +112,20 @@ SEC_PER_URL_CAP = max(5, env_int("SEC_PER_URL_CAP", 20))   # 单条 URL 总耗�
 FAST_BYTES = max(1024, env_int("FAST_BYTES", 4096))        # 首包只读这么多（Range 请求）
 MAX_BYTES = max(65536, env_int("MAX_BYTES", 8 * 1024 * 1024))  # 单次拉取的体积上限，防源站抽风灌爆内存
 KEEP_NON_HTTP = env("KEEP_NON_HTTP", "1") not in ("0", "false", "False", "no")
+
+# 第五关：ffprobe 验流（分片读得到字节 ≠ 是能播的视频）
+FFPROBE_ENABLED = env("FFPROBE", "1") not in ("0", "false", "False", "no")
+FFPROBE_BIN = env("FFPROBE_BIN", "ffprobe")
+FFPROBE_TIMEOUT = max(3, env_int("FFPROBE_TIMEOUT", 8))
+FFPROBE_WORKERS = max(1, env_int("FFPROBE_WORKERS", 12))
+# 默认 0：不按清晰度砍源。320x240 的县级台虽然低清，但它是真能播的，
+# 不算"假活源"，留着比没有强。想只保留高清可以设成 640。
+FFPROBE_MIN_WIDTH = max(0, env_int("FFPROBE_MIN_WIDTH", 0))
+FFPROBE_MIN_HEIGHT = max(0, env_int("FFPROBE_MIN_HEIGHT", 0))
+FFPROBE_REQUIRE_VIDEO = env("FFPROBE_REQUIRE_VIDEO", "1") not in ("0", "false", "False", "no")
+# 默认 1：超时/调用失败一律放行。只剔"有明确证据不能播"的（无视频流、分辨率过低），
+# 免得网络抖动把好源砍掉——前四关已经证明这条源能读到数据了。
+FFPROBE_FAIL_OPEN = env("FFPROBE_FAIL_OPEN", "1") not in ("0", "false", "False", "no")
 
 # ------------------------------------------------------------------ 工具
 
@@ -521,6 +545,166 @@ def deep_check(url, head_text, timeout=TIMEOUT):
     return probe_playlist(url, head_text, timeout)
 
 
+# ------------------------------------------------------------------ 第五关
+
+
+_FFPROBE_AVAILABLE = None
+
+
+def ffprobe_available():
+    """ffprobe 是否存在，只探测一次。"""
+    global _FFPROBE_AVAILABLE
+    if _FFPROBE_AVAILABLE is None:
+        _FFPROBE_AVAILABLE = bool(FFPROBE_BIN) and shutil.which(FFPROBE_BIN) is not None
+        if not _FFPROBE_AVAILABLE:
+            log("!! 没有找到 ffprobe，第五关自动跳过（装 ffmpeg 即可启用）")
+    return _FFPROBE_AVAILABLE
+
+
+def _parse_ffprobe_json(raw):
+    if not raw:
+        return None
+    text = raw.decode("utf-8", "replace").strip()
+    if not text:
+        return None
+    try:
+        data = json.loads(text)
+    except ValueError:
+        # stdout 里偶尔混着警告文本，截取最外层花括号再试一次
+        start, end = text.find("{"), text.rfind("}")
+        if start < 0 or end <= start:
+            return None
+        try:
+            data = json.loads(text[start:end + 1])
+        except ValueError:
+            return None
+    return data if isinstance(data, dict) else None
+
+
+def _judge_ffprobe_streams(payload):
+    """按轨道信息判定：必须有视频流，且分辨率不低于阈值。"""
+    streams = payload.get("streams") or []
+    videos = [s for s in streams if str(s.get("codec_type") or "") == "video"]
+
+    if not videos:
+        if FFPROBE_REQUIRE_VIDEO:
+            return False, "无视频流(纯音频/仅字幕)", {}
+        return True, "无视频流但按配置放行", {}
+
+    def size_of(item):
+        return int(item.get("width") or 0), int(item.get("height") or 0)
+
+    # 多码率选最高的那路
+    video = max(videos, key=size_of)
+    width, height = size_of(video)
+    codec = str(video.get("codec_name") or "?")
+    info = {"codec": codec, "width": width, "height": height}
+
+    # 宽高读不出来（0）时不判低分辨率，避免误杀
+    if FFPROBE_MIN_WIDTH and width and width < FFPROBE_MIN_WIDTH:
+        return False, "分辨率过低(%s %dx%d)" % (codec, width, height), info
+    if FFPROBE_MIN_HEIGHT and height and height < FFPROBE_MIN_HEIGHT:
+        return False, "分辨率过低(%s %dx%d)" % (codec, width, height), info
+    return True, "ok(%s %dx%d)" % (codec, width, height), info
+
+
+_NET_ERROR_HINTS = (
+    "timed out", "timeout", "i/o error", "io error", "connection refused",
+    "connection reset", "could not resolve", "network is unreachable",
+    "server returned", "error in the pull function", "stream ends prematurely",
+)
+
+
+def _run_ffprobe(url, timeout, analyzeduration_us, probesize):
+    """跑一次 ffprobe，返回 (payload 或 None, 失败说明, 是否网络异常)。
+
+    "解析出结果但过程中有网络错误"和"确实没有视频轨"是两回事，前者不能当判废证据。
+    """
+    cmd = [
+        FFPROBE_BIN,
+        "-v", "error",
+        "-hide_banner",
+        # 直播流没有时长，不限住读取时间会一直等着流结束
+        "-rw_timeout", str(int(max(1.0, timeout) * 1_000_000)),
+        "-analyzeduration", str(int(analyzeduration_us)),
+        "-probesize", str(int(probesize)),
+        "-user_agent", UA_BROWSER,
+        "-show_entries", "stream=codec_type,codec_name,width,height",
+        "-of", "json",
+        url,
+    ]
+    try:
+        proc = subprocess.run(
+            cmd,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            timeout=timeout + 3,
+        )
+    except subprocess.TimeoutExpired:
+        return None, "ffprobe 超时", True
+    except Exception as exc:  # noqa: BLE001
+        return None, "ffprobe 调用失败(%s)" % type(exc).__name__, True
+
+    stderr = (proc.stderr or b"").decode("utf-8", "replace").strip()
+    low = stderr.lower()
+    net_error = any(hint in low for hint in _NET_ERROR_HINTS)
+
+    payload = _parse_ffprobe_json(proc.stdout)
+    if payload is not None:
+        return payload, "", net_error
+
+    detail = stderr.splitlines()[-1] if stderr else ""
+    return None, "ffprobe 无法解析(%s)" % (detail[:80] or "exit %d" % proc.returncode), True
+
+
+def ffprobe_check(url, timeout=FFPROBE_TIMEOUT):
+    """第五关：用 ffprobe 真解析一遍流，确认里面有能播的视频轨道。
+
+    前四关只能证明"拿得到字节"——会员过期页、欢迎页、纯音频流、被降级到
+    144p 的垃圾流都能通过。ffprobe 会真读容器/码流，能分出这几类。
+
+    两段式：先用短窗口快探；快探看不到视频轨时，再用长窗口复探一次确认。
+    有些慢源（大 GOP、分片大）短窗口里只解析得到音频轨，直接判死会误杀好源。
+
+    返回 (ok, reason, info)，info 形如 {"codec": "h264", "width": 1920, "height": 1080}。
+    """
+    if not is_http_url(url):
+        return True, "非 http 协议，跳过 ffprobe", {}
+
+    if not ffprobe_available():
+        return True, "ffprobe 不可用，跳过第五关", {}
+
+    # 第一段：快探（3 秒窗口，500KB）
+    payload, last, net_error = _run_ffprobe(url, timeout, 3_000_000, 500_000)
+    if payload is None:
+        # 拿不到结果多半是网络抖动，不据此砍源
+        if FFPROBE_FAIL_OPEN:
+            return True, "%s，按配置放行" % last, {}
+        return False, last, {}
+
+    ok, reason, info = _judge_ffprobe_streams(payload)
+    if ok or info:
+        # 解析到视频轨了（达标或不达标都是确定结论）
+        return ok, reason, info
+    if net_error and FFPROBE_FAIL_OPEN:
+        # 探测过程里就报错了，看到的"只有音频"不可信
+        return True, "快探网络异常，未见视频轨但按配置放行", {}
+
+    # 第二段：没看到视频轨，用长窗口复探确认，避免慢源被误杀
+    payload, last, net_error = _run_ffprobe(url, max(timeout, 15), 8_000_000, 3_000_000)
+    if payload is None:
+        if FFPROBE_FAIL_OPEN:
+            return True, "快探无视频轨，复探%s，按配置放行" % last, {}
+        return False, last, {}
+
+    ok, reason, info = _judge_ffprobe_streams(payload)
+    if not ok and not info:
+        if net_error and FFPROBE_FAIL_OPEN:
+            return True, "复探网络异常，未见视频轨但按配置放行", {}
+        reason = "无视频流(纯音频/仅字幕，已复探确认)"
+    return ok, reason, info
+
+
 # ------------------------------------------------------------------ 输出
 
 
@@ -701,6 +885,72 @@ def main():
                             if results.get(i2.url, (False, ""))[0])))
         log("第二阶段完成，累计 %.1fs" % (time.time() - started))
 
+    # --- 第三阶段（第五关）：ffprobe 验流 ---
+    # 前四关只证明"拿得到字节"。会员过期页、欢迎页、纯音频流、144p 垃圾流都能过，
+    # 用 ffprobe 真读一遍码流才能分出这几类。
+    ffprobe_stats = {
+        "enabled": False,
+        "checked": 0,
+        "passed": 0,
+        "dropped": 0,
+        "skipped": 0,
+        "protected": False,
+        "resolutions": {},
+    }
+    if FFPROBE_ENABLED and ffprobe_available():
+        ffprobe_stats["enabled"] = True
+        passed_http = [it for it in items if results.get(it.url, (False, ""))[0]]
+        targets = [it for it in passed_http if is_http_url(it.url)]
+        ffprobe_stats["skipped"] = len(passed_http) - len(targets)
+
+        if targets:
+            log("--- 第三阶段：ffprobe 验流（并发 %d，超时 %ds，最小宽度 %s）---"
+                % (FFPROBE_WORKERS, FFPROBE_TIMEOUT,
+                   FFPROBE_MIN_WIDTH or "不限"))
+            judged = {}
+            done = 0
+            with ThreadPoolExecutor(max_workers=FFPROBE_WORKERS) as pool:
+                futures = {pool.submit(ffprobe_check, it.url): it for it in targets}
+                for fut in as_completed(futures):
+                    it = futures[fut]
+                    try:
+                        ok, reason, info = fut.result()
+                    except Exception as exc:  # noqa: BLE001
+                        ok, reason, info = False, type(exc).__name__, {}
+                    judged[it.url] = (ok, reason, info)
+                    done += 1
+                    if done % 25 == 0 or done == len(targets):
+                        log("  验流 %d/%d（通过 %d）" % (
+                            done, len(targets),
+                            sum(1 for v in judged.values() if v[0])))
+
+            failed = [u for u, v in judged.items() if not v[0]]
+            ffprobe_stats["checked"] = len(judged)
+            ffprobe_stats["passed"] = len(judged) - len(failed)
+
+            # 安全阀：整批大面积判废，多半是 ffprobe 环境/网络问题，不是源真的烂了。
+            # 这种情况下不砍列表，保留前四关结果，免得把整份列表清空。
+            if len(failed) > max(10, int(len(judged) * 0.3)):
+                ffprobe_stats["protected"] = True
+                log("!! 第五关判废 %d/%d（超过 30%%），判定为 ffprobe 环境异常，"
+                    "本关结果不生效，列表按前四关结论保留" % (len(failed), len(judged)))
+            else:
+                ffprobe_stats["dropped"] = len(failed)
+                for url, (ok, reason, info) in judged.items():
+                    if not ok:
+                        results[url] = (False, reason)
+                    elif info.get("width"):
+                        key = "%dx%d" % (info["width"], info["height"])
+                        ffprobe_stats["resolutions"][key] = (
+                            ffprobe_stats["resolutions"].get(key, 0) + 1)
+
+            if failed and not ffprobe_stats["protected"]:
+                sample = [(it.name, judged[it.url][1]) for it in targets
+                          if judged.get(it.url, (True,))[0] is False][:8]
+                for name, reason in sample:
+                    log("  - 第五关剔除: %s | %s" % (name, reason))
+            log("第三阶段完成，累计 %.1fs" % (time.time() - started))
+
     alive = [it for it in items if results.get(it.url, (False, ""))[0]]
     dead = [it for it in items if not results.get(it.url, (False, ""))[0]]
     elapsed = time.time() - started
@@ -713,7 +963,8 @@ def main():
             % (ratio * 100, MIN_RATIO * 100))
         log("!! 本次不覆盖已有文件（这是正常保护，不是故障）。确认是源本身大量失效的话，"
             "把 MIN_RATIO 环境变量设为 0 再跑一次。")
-        write_report(total, alive, dead, results, ratio, protected=True)
+        write_report(total, alive, dead, results, ratio, protected=True,
+                     ffprobe_stats=ffprobe_stats)
         log("退出码 %d（PROTECT_EXIT_CODE，默认 0 避免 CI 误报失败）" % PROTECT_EXIT_CODE)
         return PROTECT_EXIT_CODE
 
@@ -727,7 +978,8 @@ def main():
 
     changed_txt = write_if_changed(OUT_TXT, build_txt(alive))
     changed_m3u = write_if_changed(OUT_M3U, build_m3u(alive))
-    write_report(total, alive, dead, results, ratio, protected=False)
+    write_report(total, alive, dead, results, ratio, protected=False,
+                 ffprobe_stats=ffprobe_stats)
 
     log("完成：%s%s" % (
         "已更新" if (changed_txt or changed_m3u) else "内容无变化",
@@ -736,16 +988,27 @@ def main():
     return 0
 
 
-def write_report(total, alive, dead, results, ratio, protected):
+def write_report(total, alive, dead, results, ratio, protected, ffprobe_stats=None):
     summary = "有效 %d / 共 %d（%.1f%%）" % (len(alive), total, ratio * 100)
     if protected:
         summary += " —— 低于保护阈值，本次未覆盖文件"
+    probe_line = ""
+    stats = ffprobe_stats or {}
+    if stats.get("enabled"):
+        if stats.get("protected"):
+            probe_line = "ffprobe 验流：判废 %d/%d 超过 30%%，判定为环境异常，本关未生效" % (
+                stats["checked"] - stats["passed"], stats["checked"])
+        else:
+            probe_line = "ffprobe 验流：检查 %d 条，判废 %d 条" % (
+                stats.get("checked", 0), stats.get("dropped", 0))
     step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if step_summary:
         try:
             with open(step_summary, "a", encoding="utf-8") as fh:
                 fh.write("### 直播源检查结果\n\n")
                 fh.write("- %s\n" % summary)
+                if probe_line:
+                    fh.write("- %s\n" % probe_line)
                 fh.write("- 删除失效：%d 条\n\n" % len(dead))
                 if dead:
                     fh.write("| 频道 | 地址 | 原因 |\n|---|---|---|\n")
@@ -764,6 +1027,7 @@ def write_report(total, alive, dead, results, ratio, protected):
                 "dead": len(dead),
                 "ratio": round(ratio, 4),
                 "protected": protected,
+                "ffprobe": stats or None,
                 "items": [
                     {
                         "name": it.name,

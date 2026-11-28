@@ -28,6 +28,13 @@ env:
   MIN_RATIO: '0.05'
   MIN_ITEMS: '20'
   PROTECT_EXIT_CODE: '0'
+  # 第五关：ffprobe 验流（分片读得到 ≠ 是能播的视频）
+  FFPROBE: '1'
+  FFPROBE_TIMEOUT: '8'
+  FFPROBE_WORKERS: '12'
+  FFPROBE_MIN_WIDTH: '0'      # 0=不按清晰度砍源；想只留高清可设 640
+  FFPROBE_REQUIRE_VIDEO: '1'  # 1=剔除确定没画面（纯音频/仅字幕）的源
+  FFPROBE_FAIL_OPEN: '1'      # 1=探测超时/网络异常时放行，不误杀好源
 
 jobs:
   scrape-and-update:
@@ -48,6 +55,15 @@ jobs:
 
       - name: Install dependencies
         run: pip install aiohttp requests urllib3
+
+      - name: Ensure ffprobe is available (第五关验流用)
+        run: |
+          if command -v ffprobe >/dev/null 2>&1; then
+            echo "ffprobe 已就绪：$(ffprobe -version | head -1)"
+          else
+            sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+            ffprobe -version | head -1
+          fi
 
       - name: Run scraping script
         working-directory: iptv
