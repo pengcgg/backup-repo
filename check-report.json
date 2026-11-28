@@ -1,8 +1,8 @@
 {
-  "total": 1775,
-  "alive": 1738,
-  "dead": 37,
-  "ratio": 0.9792,
+  "total": 1738,
+  "alive": 1720,
+  "dead": 18,
+  "ratio": 0.9896,
   "protected": false,
   "items": [
     {
@@ -342,22 +342,8 @@
       "reason": "ok"
     },
     {
-      "name": "新视觉",
-      "url": "http://120.76.248.139/live/bfgd/4200000249.m3u8",
-      "group": "💫体育频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "红牛TV",
       "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8",
-      "group": "💫体育频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "辽宁体育",
-      "url": "http://120.76.248.139/live/bfgd/4200000611.m3u8",
       "group": "💫体育频道_520",
       "ok": true,
       "reason": "ok"
@@ -1049,13 +1035,6 @@
       "reason": "ok"
     },
     {
-      "name": "爱情公寓",
-      "url": "http://file.dokor.cn:35455/huya/11336726",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "康熙王朝",
       "url": "http://cfss.cc/cdn/huya/11352940.flv",
       "group": "💫歪歪轮播_520",
@@ -1311,13 +1290,6 @@
       "name": "YY轮播17",
       "url": "http://8.155.43.98:35455/yy/1382745088",
       "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "李连杰轮播",
-      "url": "http://222.186.39.21:35466/huya/11342390",
-      "group": "💫明星轮播_520",
       "ok": true,
       "reason": "ok"
     },
@@ -2750,20 +2722,6 @@
       "reason": "ok"
     },
     {
-      "name": "CCTV2",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.68:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "CCTV3",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.22:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "CCTV4",
       "url": "http://800128.xyz:62888/rtp/233.18.204.23:5140",
       "group": "💫凤凰秀_520",
@@ -2778,29 +2736,8 @@
       "reason": "ok"
     },
     {
-      "name": "CCTV5",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.24:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "CCTV6",
       "url": "http://800128.xyz:62888/rtp/233.18.204.25:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "CCTV7",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.73:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "CCTV10",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.76:5140",
       "group": "💫凤凰秀_520",
       "ok": true,
       "reason": "ok"
@@ -2815,13 +2752,6 @@
     {
       "name": "CCTV15",
       "url": "http://800128.xyz:62888/rtp/233.18.204.81:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "CCTV17",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.83:5140",
       "group": "💫凤凰秀_520",
       "ok": true,
       "reason": "ok"
@@ -2855,13 +2785,6 @@
       "reason": "ok"
     },
     {
-      "name": "西藏卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.134:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "陕西卫视",
       "url": "http://800128.xyz:62888/rtp/233.18.204.135:5140",
       "group": "💫凤凰秀_520",
@@ -2871,13 +2794,6 @@
     {
       "name": "云南卫视",
       "url": "http://800128.xyz:62888/rtp/233.18.204.106:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "甘肃卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.137:5140",
       "group": "💫凤凰秀_520",
       "ok": true,
       "reason": "ok"
@@ -2906,20 +2822,6 @@
     {
       "name": "第一财经",
       "url": "http://800128.xyz:62888/rtp/233.18.204.59:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "CHC动作电影",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.174:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "兵器科技",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.178:5140",
       "group": "💫凤凰秀_520",
       "ok": true,
       "reason": "ok"
@@ -3130,13 +3032,6 @@
     {
       "name": "余姚新闻综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "萧山综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
       "group": "💫浙江地区",
       "ok": true,
       "reason": "ok"
@@ -4129,13 +4024,6 @@
       "reason": "ok"
     },
     {
-      "name": "爱情公寓",
-      "url": "http://8.155.43.98:35455/huya/11336726",
-      "group": "🌐电影经典",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "亮剑",
       "url": "http://222.186.39.21:35466/huya/30080238",
       "group": "🌐电影经典",
@@ -4145,13 +4033,6 @@
     {
       "name": "大宋提刑官",
       "url": "http://222.186.39.21:35466/huya/26355856",
-      "group": "🌐电影经典",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "爱情公寓",
-      "url": "http://222.186.39.21:35466/huya/11336726",
       "group": "🌐电影经典",
       "ok": true,
       "reason": "ok"
@@ -7442,13 +7323,6 @@
     {
       "name": "街头卫士",
       "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5226708889618362322_hlshd15.m3u8",
-      "group": "🌐小品轮播",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "开往春天的幸福",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5241064162376216322_hlsb.m3u8",
       "group": "🌐小品轮播",
       "ok": true,
       "reason": "ok"
@@ -12172,263 +12046,130 @@
       "reason": "ok"
     },
     {
-      "name": "CCTV4",
-      "url": "http://17782331118.top:8188/rtp/235.254.199.183:7980",
-      "group": "💫组播央卫",
+      "name": "新视觉",
+      "url": "http://120.76.248.139/live/bfgd/4200000249.m3u8",
+      "group": "💫体育频道_520",
       "ok": false,
-      "reason": "空响应"
+      "reason": "子列表/分片不可用(超时)"
     },
     {
-      "name": "插翅难逃",
-      "url": "http://8.155.43.98:35455/yy/23402146",
-      "group": "💫电视剧频道_520",
+      "name": "辽宁体育",
+      "url": "http://120.76.248.139/live/bfgd/4200000611.m3u8",
+      "group": "💫体育频道_520",
       "ok": false,
-      "reason": "HTTP 404"
+      "reason": "子列表/分片不可用(超时)"
     },
     {
-      "name": "射雕英雄传83版",
-      "url": "http://8.155.43.98:35455/yy/1354210357",
-      "group": "💫电视剧频道_520",
+      "name": "爱情公寓",
+      "url": "http://file.dokor.cn:35455/huya/11336726",
+      "group": "💫歪歪轮播_520",
       "ok": false,
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
-      "name": "隋唐英雄传",
-      "url": "http://8.155.43.98:35455/yy/1352475619",
-      "group": "💫电视剧频道_520",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "成龙轮播",
-      "url": "http://222.186.39.21:35466/huya/11342386",
+      "name": "李连杰轮播",
+      "url": "http://222.186.39.21:35466/huya/11342390",
       "group": "💫明星轮播_520",
       "ok": false,
       "reason": "HTTP 403"
     },
     {
-      "name": "甄子丹轮播",
-      "url": "http://222.186.39.21:35466/huya/11352935",
-      "group": "💫明星轮播_520",
-      "ok": false,
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "梁家辉轮播",
-      "url": "http://222.186.39.21:35466/huya/11342429",
-      "group": "💫明星轮播_520",
-      "ok": false,
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "怪兽轮播",
-      "url": "http://222.186.39.21:35466/huya/21059577",
-      "group": "💫明星轮播_520",
-      "ok": false,
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "枪战轮播",
-      "url": "http://222.186.39.21:35466/huya/21059579",
-      "group": "💫明星轮播_520",
-      "ok": false,
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "创世纪轮播",
-      "url": "http://222.186.39.21:35466/huya/29465852",
-      "group": "💫电影频道_520",
-      "ok": false,
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "CCTV5",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.71:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "CCTV6",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.72:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "CCTV11",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.30:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "CCTV11",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.77:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "江苏卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.85:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "浙江卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.121:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "旅游卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.122:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "广西卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.107:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "天津卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.97:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "河北卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.103:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "家庭理财",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.157:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "金鹰卡通",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.150:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "上海教育",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.11:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "新闻综合",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.189:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "东方购物1",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.61:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "东方购物2",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.62:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "高尔夫网球",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.181:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "金鹰纪实",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.104:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "百事通画面",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.158:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "CCTV4-4K",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.188:5140",
+      "name": "CCTV2",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.68:5140",
       "group": "💫凤凰秀_520",
       "ok": false,
       "reason": "空响应"
     },
     {
       "name": "CCTV3",
-      "url": "http://www.frankgb.cn:4022/udp/239.49.8.74:8000",
-      "group": "💫央视",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.22:5140",
+      "group": "💫凤凰秀_520",
       "ok": false,
-      "reason": "HTTP 503"
+      "reason": "空响应"
     },
     {
-      "name": "山西卫视",
-      "url": "http://www.frankgb.cn:4022/udp/239.49.1.55:8000",
-      "group": "💫卫视",
+      "name": "CCTV5",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.24:5140",
+      "group": "💫凤凰秀_520",
       "ok": false,
-      "reason": "HTTP 503"
+      "reason": "空响应"
     },
     {
-      "name": "安徽卫视",
-      "url": "http://www.frankgb.cn:4022/udp/239.49.8.80:8000",
-      "group": "💫卫视",
+      "name": "CCTV7",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.73:5140",
+      "group": "💫凤凰秀_520",
       "ok": false,
-      "reason": "HTTP 503"
+      "reason": "空响应"
     },
     {
-      "name": "河北卫视",
-      "url": "http://www.frankgb.cn:4022/udp/239.49.8.114:8000",
-      "group": "💫卫视",
+      "name": "CCTV10",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.76:5140",
+      "group": "💫凤凰秀_520",
       "ok": false,
-      "reason": "HTTP 503"
+      "reason": "空响应"
     },
     {
-      "name": "吉林卫视",
-      "url": "http://www.frankgb.cn:4022/udp/239.49.8.113:8000",
-      "group": "💫卫视",
+      "name": "CCTV17",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.83:5140",
+      "group": "💫凤凰秀_520",
       "ok": false,
-      "reason": "HTTP 503"
+      "reason": "空响应"
     },
     {
-      "name": "三沙卫视",
-      "url": "http://www.frankgb.cn:4022/udp/239.49.0.167:8000",
-      "group": "💫卫视",
+      "name": "西藏卫视",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.134:5140",
+      "group": "💫凤凰秀_520",
       "ok": false,
-      "reason": "HTTP 503"
+      "reason": "空响应"
     },
     {
-      "name": "丽水松阳综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8",
-      "group": "🌐浙江地方",
+      "name": "甘肃卫视",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.137:5140",
+      "group": "💫凤凰秀_520",
       "ok": false,
-      "reason": "子列表/分片不可用(响应过大(>8MB))"
+      "reason": "空响应"
+    },
+    {
+      "name": "CHC动作电影",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.174:5140",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "空响应"
+    },
+    {
+      "name": "兵器科技",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.178:5140",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "空响应"
+    },
+    {
+      "name": "萧山综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "group": "💫浙江地区",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "爱情公寓",
+      "url": "http://8.155.43.98:35455/huya/11336726",
+      "group": "🌐电影经典",
+      "ok": false,
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "爱情公寓",
+      "url": "http://222.186.39.21:35466/huya/11336726",
+      "group": "🌐电影经典",
+      "ok": false,
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "开往春天的幸福",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5241064162376216322_hlsb.m3u8",
+      "group": "🌐小品轮播",
+      "ok": false,
+      "reason": "HTTP 404"
     }
   ]
 }

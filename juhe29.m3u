@@ -95,12 +95,8 @@ https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-name="河北4K" group-title="💫4K频道",河北4K
 https://event.pull.hebtv.com:443/live/live101.m3u8
-#EXTINF:-1 tvg-name="新视觉" group-title="💫体育频道_520",新视觉
-http://120.76.248.139/live/bfgd/4200000249.m3u8
 #EXTINF:-1 tvg-name="红牛TV" group-title="💫体育频道_520",红牛TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
-#EXTINF:-1 tvg-name="辽宁体育" group-title="💫体育频道_520",辽宁体育
-http://120.76.248.139/live/bfgd/4200000611.m3u8
 #EXTINF:-1 tvg-name="神雕侠侣" group-title="💫电视剧频道_520",神雕侠侣
 http://8.155.43.98:35455/yy/1351762426
 #EXTINF:-1 tvg-name="还珠格格" group-title="💫电视剧频道_520",还珠格格
@@ -297,8 +293,6 @@ http://cfss.cc/cdn/huya/15152155.flv
 http://cfss.cc/cdn/huya/30080243.flv
 #EXTINF:-1 tvg-name="聊斋" group-title="💫电视剧频道_520",聊斋
 http://iptv77.iptv66.eu.org:35455/yy/1382736975
-#EXTINF:-1 tvg-name="爱情公寓" group-title="💫歪歪轮播_520",爱情公寓
-http://file.dokor.cn:35455/huya/11336726
 #EXTINF:-1 tvg-name="康熙王朝" group-title="💫歪歪轮播_520",康熙王朝
 http://cfss.cc/cdn/huya/11352940.flv
 #EXTINF:-1 tvg-name="港版西游记" group-title="💫歪歪轮播_520",港版西游记
@@ -373,8 +367,6 @@ http://8.155.43.98:35455/yy/1382736920
 http://8.155.43.98:35455/yy/1382745087
 #EXTINF:-1 tvg-name="YY轮播17" group-title="💫歪歪轮播_520",YY轮播17
 http://8.155.43.98:35455/yy/1382745088
-#EXTINF:-1 tvg-name="李连杰轮播" group-title="💫明星轮播_520",李连杰轮播
-http://222.186.39.21:35466/huya/11342390
 #EXTINF:-1 tvg-name="周星星轮播" group-title="💫明星轮播_520",周星星轮播
 http://222.186.39.21:35466/huya/11336587
 #EXTINF:-1 tvg-name="五福星轮播" group-title="💫明星轮播_520",五福星轮播
@@ -783,28 +775,16 @@ http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 #EXTINF:-1 tvg-name="凤凰香港台" group-title="💫凤凰秀_520",凤凰香港台
 http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
-#EXTINF:-1 tvg-name="CCTV2" group-title="💫凤凰秀_520",CCTV2
-http://800128.xyz:62888/rtp/233.18.204.68:5140
-#EXTINF:-1 tvg-name="CCTV3" group-title="💫凤凰秀_520",CCTV3
-http://800128.xyz:62888/rtp/233.18.204.22:5140
 #EXTINF:-1 tvg-name="CCTV4" group-title="💫凤凰秀_520",CCTV4
 http://800128.xyz:62888/rtp/233.18.204.23:5140
 #EXTINF:-1 tvg-name="CCTV4" group-title="💫凤凰秀_520",CCTV4
 http://800128.xyz:62888/rtp/233.18.204.70:5140
-#EXTINF:-1 tvg-name="CCTV5" group-title="💫凤凰秀_520",CCTV5
-http://800128.xyz:62888/rtp/233.18.204.24:5140
 #EXTINF:-1 tvg-name="CCTV6" group-title="💫凤凰秀_520",CCTV6
 http://800128.xyz:62888/rtp/233.18.204.25:5140
-#EXTINF:-1 tvg-name="CCTV7" group-title="💫凤凰秀_520",CCTV7
-http://800128.xyz:62888/rtp/233.18.204.73:5140
-#EXTINF:-1 tvg-name="CCTV10" group-title="💫凤凰秀_520",CCTV10
-http://800128.xyz:62888/rtp/233.18.204.76:5140
 #EXTINF:-1 tvg-name="CCTV13" group-title="💫凤凰秀_520",CCTV13
 http://800128.xyz:62888/rtp/233.18.204.32:5140
 #EXTINF:-1 tvg-name="CCTV15" group-title="💫凤凰秀_520",CCTV15
 http://800128.xyz:62888/rtp/233.18.204.81:5140
-#EXTINF:-1 tvg-name="CCTV17" group-title="💫凤凰秀_520",CCTV17
-http://800128.xyz:62888/rtp/233.18.204.83:5140
 #EXTINF:-1 tvg-name="央广购物" group-title="💫凤凰秀_520",央广购物
 http://800128.xyz:62888/rtp/233.18.204.15:5140
 #EXTINF:-1 tvg-name="CETV1" group-title="💫凤凰秀_520",CETV1
@@ -813,14 +793,10 @@ http://800128.xyz:62888/rtp/233.18.204.98:5140
 http://800128.xyz:62888/rtp/233.18.204.187:5140
 #EXTINF:-1 tvg-name="江西卫视" group-title="💫凤凰秀_520",江西卫视
 http://800128.xyz:62888/rtp/233.18.204.95:5140
-#EXTINF:-1 tvg-name="西藏卫视" group-title="💫凤凰秀_520",西藏卫视
-http://800128.xyz:62888/rtp/233.18.204.134:5140
 #EXTINF:-1 tvg-name="陕西卫视" group-title="💫凤凰秀_520",陕西卫视
 http://800128.xyz:62888/rtp/233.18.204.135:5140
 #EXTINF:-1 tvg-name="云南卫视" group-title="💫凤凰秀_520",云南卫视
 http://800128.xyz:62888/rtp/233.18.204.106:5140
-#EXTINF:-1 tvg-name="甘肃卫视" group-title="💫凤凰秀_520",甘肃卫视
-http://800128.xyz:62888/rtp/233.18.204.137:5140
 #EXTINF:-1 tvg-name="东方购物" group-title="💫凤凰秀_520",东方购物
 http://800128.xyz:62888/rtp/233.18.204.10:5140
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="💫凤凰秀_520",卡酷少儿
@@ -829,10 +805,6 @@ http://800128.xyz:62888/rtp/233.18.204.152:5140
 http://800128.xyz:62888/rtp/233.18.204.57:5140
 #EXTINF:-1 tvg-name="第一财经" group-title="💫凤凰秀_520",第一财经
 http://800128.xyz:62888/rtp/233.18.204.59:5140
-#EXTINF:-1 tvg-name="CHC动作电影" group-title="💫凤凰秀_520",CHC动作电影
-http://800128.xyz:62888/rtp/233.18.204.174:5140
-#EXTINF:-1 tvg-name="兵器科技" group-title="💫凤凰秀_520",兵器科技
-http://800128.xyz:62888/rtp/233.18.204.178:5140
 #EXTINF:-1 tvg-name="女性时尚" group-title="💫凤凰秀_520",女性时尚
 http://800128.xyz:62888/rtp/233.18.204.180:5140
 #EXTINF:-1 tvg-name="东方卫视4K50FPS" group-title="💫凤凰秀_520",东方卫视4K50FPS
@@ -893,8 +865,6 @@ http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
 #EXTINF:-1 tvg-name="余姚新闻综合" group-title="💫浙江地区",余姚新闻综合
 http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
-#EXTINF:-1 tvg-name="萧山综合" group-title="💫浙江地区",萧山综合
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 tvg-name="萧山生活" group-title="💫浙江地区",萧山生活
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 #EXTINF:-1 tvg-name="上虞新闻综合" group-title="💫浙江地区",上虞新闻综合
@@ -1177,14 +1147,10 @@ http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8##http://l.cztvclou
 https://isus.cc/php/huya.php?id=11352886
 #EXTINF:-1 tvg-name="大宋提刑官" group-title="🌐电影经典",大宋提刑官
 http://8.155.43.98:35455/huya/26355856
-#EXTINF:-1 tvg-name="爱情公寓" group-title="🌐电影经典",爱情公寓
-http://8.155.43.98:35455/huya/11336726
 #EXTINF:-1 tvg-name="亮剑" group-title="🌐电影经典",亮剑
 http://222.186.39.21:35466/huya/30080238
 #EXTINF:-1 tvg-name="大宋提刑官" group-title="🌐电影经典",大宋提刑官
 http://222.186.39.21:35466/huya/26355856
-#EXTINF:-1 tvg-name="爱情公寓" group-title="🌐电影经典",爱情公寓
-http://222.186.39.21:35466/huya/11336726
 #EXTINF:-1 tvg-name="亮剑" group-title="🌐电影经典",亮剑
 http://live.ottiptv.cc/huya/30080238
 #EXTINF:-1 tvg-name="鹿鼎记" group-title="🌐电影经典",鹿鼎记
@@ -2125,8 +2091,6 @@ https://vd3.bdstatic.com/mda-ph4fwpc174w60zvg/360p/h264/1691234295970938202/mda-
 https://txmov2.a.kwimgs.com/bs3/video-hls/5227553308164378988_hlshd15.m3u8
 #EXTINF:-1 tvg-name="街头卫士" group-title="🌐小品轮播",街头卫士
 https://txmov2.a.kwimgs.com/bs3/video-hls/5226708889618362322_hlshd15.m3u8
-#EXTINF:-1 tvg-name="开往春天的幸福" group-title="🌐小品轮播",开往春天的幸福
-https://txmov2.a.kwimgs.com/bs3/video-hls/5241064162376216322_hlsb.m3u8
 #EXTINF:-1 tvg-name="开往春天的幸福" group-title="🌐小品轮播",开往春天的幸福
 https://vd4.bdstatic.com/mda-ph4ed0f1mg21dbra/720p/h264/1691230284848984877/mda-ph4ed0f1mg21dbra.mp4
 #EXTINF:-1 tvg-name="你摊上事了" group-title="🌐小品轮播",你摊上事了
