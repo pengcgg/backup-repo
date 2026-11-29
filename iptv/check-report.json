@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 13:07:49 CST",
-  "elapsed_seconds": 1072.9,
+  "generated_at": "2026-11-29 21:41:53 CST",
+  "elapsed_seconds": 997.4,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -14,14 +14,14 @@
       "name": "xJEYDAin聚合",
       "ok": true,
       "reason": "ok",
-      "entries": 1912
+      "entries": 1911
     },
     {
       "url": "https://raw.githubusercontent.com/JE668/m3u-checker-max/refs/heads/main/output/live.m3u",
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 4022
+      "entries": 3892
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 335
+      "entries": 327
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -129,32 +129,32 @@
       "entries": 51
     }
   ],
-  "total": 12728,
-  "alive": 6242,
-  "dead": 6486,
-  "alive_ratio": 0.4904,
+  "total": 12629,
+  "alive": 6936,
+  "dead": 5693,
+  "alive_ratio": 0.5492,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 4950,
-  "output_entries": 5679,
+  "channels": 5719,
+  "output_entries": 6431,
   "dead_reasons": {
-    "HTTP 404": 1392,
-    "超时": 1166,
-    "子列表/分片不可用": 965,
-    "HTTP 403": 763,
-    "连接失败": 741,
-    "HTTP 500": 385,
-    "空响应": 297,
-    "ServerDisconnectedError": 240,
-    "HTTP 503": 109,
-    "HTTP 429": 86,
+    "HTTP 403": 1050,
+    "子列表/分片不可用": 955,
+    "超时": 775,
+    "连接失败": 742,
+    "HTTP 404": 666,
+    "HTTP 500": 311,
+    "空响应": 270,
+    "ServerDisconnectedError": 253,
+    "ClientResponseError": 150,
+    "HTTP 503": 126,
+    "HTTP 429": 110,
     "SSL 错误": 72,
-    "播放列表为空": 58,
-    "HTTP 567": 46,
-    "返回网页而非流": 36,
-    "m3u8 结构异常": 34,
-    "ClientResponseError": 33,
-    "HTTP 502": 29,
+    "播放列表为空": 60,
+    "返回网页而非流": 38,
+    "m3u8 结构异常": 32,
+    "HTTP 502": 28,
+    "HTTP 567": 24,
     "HTTP 418": 8,
     "HTTP 400": 7,
     "HTTP 523": 5
