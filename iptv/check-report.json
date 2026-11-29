@@ -1,104 +1,145 @@
 {
-  "generated_at": "2026-11-29 09:18:15 CST",
-  "elapsed_seconds": 58.3,
+  "generated_at": "2026-11-29 12:25:46 CST",
+  "elapsed_seconds": 49.0,
   "sources": [
     {
+      "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
+      "name": "萝北青菜聚合",
+      "ok": true,
+      "reason": "ok",
+      "entries": 5310
+    },
+    {
+      "url": "https://raw.githubusercontent.com/xJEYDAin/iptv/main/output/all_merged.m3u",
+      "name": "xJEYDAin聚合",
+      "ok": true,
+      "reason": "ok",
+      "entries": 1912
+    },
+    {
+      "url": "https://raw.githubusercontent.com/JE668/m3u-checker-max/refs/heads/main/output/live.m3u",
+      "name": "JE668-m3u-checker",
+      "ok": true,
+      "reason": "ok",
+      "entries": 4022
+    },
+    {
+      "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
+      "name": "Gitee-main-stream",
+      "ok": true,
+      "reason": "ok",
+      "entries": 337
+    },
+    {
       "url": "https://tzdr.com/iptv.txt",
+      "name": "tzdr",
       "ok": false,
       "reason": "超时",
       "entries": 0
     },
     {
       "url": "https://live.kilvn.com/iptv.m3u",
+      "name": "kilvn",
       "ok": false,
       "reason": "连接失败",
       "entries": 0
     },
     {
       "url": "https://m3u.ibert.me/txt/fmml_itv.txt",
+      "name": "fmml_itv",
       "ok": true,
       "reason": "ok",
       "entries": 189
     },
     {
       "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
+      "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 337
+      "entries": 335
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
+      "name": "175.178.251.183",
       "ok": false,
       "reason": "超时",
       "entries": 0
     },
     {
       "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+      "name": "suxuang-myIPTV",
       "ok": true,
       "reason": "ok",
       "entries": 1199
     },
     {
       "url": "https://m3u.ibert.me/ycl_iptv.m3u",
+      "name": "ycl_iptv",
       "ok": true,
       "reason": "ok",
       "entries": 0
     },
     {
       "url": "https://tv.iill.top/m3u/Gather",
+      "name": "tv.iill.top",
       "ok": true,
       "reason": "ok",
       "entries": 0
     },
     {
       "url": "https://live.zbds.org/tv/iptv4.m3u",
+      "name": "live.zbds.org",
       "ok": true,
       "reason": "ok",
       "entries": 0
     },
     {
       "url": "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/IPTV.m3u",
+      "name": "YueChan-Live",
       "ok": true,
       "reason": "ok",
       "entries": 0
     },
     {
       "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "name": "Kimentanm-aptv",
       "ok": true,
       "reason": "ok",
       "entries": 119
     },
     {
       "url": "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
+      "name": "BurningC4-Chinese-IPTV",
       "ok": true,
       "reason": "ok",
       "entries": 58
     },
     {
       "url": "https://raw.githubusercontent.com/zwc456baby/iptv_alive/refs/heads/master/live.m3u",
+      "name": "zwc456baby-iptv_alive",
       "ok": true,
       "reason": "ok",
       "entries": 30
     },
     {
       "url": "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8",
+      "name": "hujingguang-ChinaIPTV",
       "ok": true,
       "reason": "ok",
       "entries": 51
     }
   ],
-  "total": 1826,
-  "alive": 273,
-  "dead": 1553,
-  "alive_ratio": 0.1495,
-  "protected": false,
+  "total": 12728,
+  "alive": 28,
+  "dead": 12700,
+  "alive_ratio": 0.0022,
+  "protected": true,
   "max_per_channel": 3,
-  "channels": 265,
-  "output_entries": 273,
+  "channels": 0,
+  "output_entries": 0,
   "dead_reasons": {
-    "超时": 1352,
-    "HTTP 403": 192,
-    "子列表/分片不可用": 9
+    "超时": 12637,
+    "空响应": 63
   },
   "config": {
     "connect_timeout": 5,
