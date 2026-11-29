@@ -71,6 +71,11 @@ jobs:
           MAX_BYTES: "8388608"
           # 保护机制触发时的退出码：0=CI 不标红（默认）；想用脚本判状态就设成 2
           PROTECT_EXIT_CODE: "0"
+          # 第六条流水线没装 ffmpeg，第六关（直播流判定）在这里关掉，
+          # 免得每条源都白发一次 ffprobe 调用。要开就先装 ffmpeg。
+          LIVE_CHECK: "0"
+          NAME_DEDUPE: "1"
+          NAME_LANG_FIX: "1"
           DEEP: ${{ github.event.inputs.deep || '1' }}
           MIN_RATIO: ${{ github.event.inputs.min_ratio || '0.05' }}
         run: python scripts/check_streams.py

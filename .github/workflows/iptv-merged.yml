@@ -35,6 +35,16 @@ env:
   FFPROBE_MIN_WIDTH: '0'      # 0=不按清晰度砍源；想只留高清可设 640
   FFPROBE_REQUIRE_VIDEO: '1'  # 1=剔除确定没画面（纯音频/仅字幕）的源
   FFPROBE_FAIL_OPEN: '1'      # 1=探测超时/网络异常时放行，不误杀好源
+  # 第六关：直播流判定（点播文件冒充直播）
+  LIVE_CHECK: '1'
+  LIVE_WORKERS: '8'
+  LIVE_TIMEOUT: '8'
+  LIVE_ALLOW_VOD: '0'         # 1=点播文件也保留（只在报告里标记，不剔除）
+  LIVE_REQUIRE_SIZE: '1'      # 1=必须同时有"静态体积"证据才判点播，防误杀分片式直播
+  LIVE_HLS_ENDLIST: '0'       # 1=对 HLS 列表再查 ENDLIST（多一轮请求，默认关）
+  # 同址归并 / 串台纠正
+  NAME_DEDUPE: '1'            # 同一个流地址只挂一个频道名
+  NAME_LANG_FIX: '1'          # 频道名语言和地址语言冲突时按地址纠正
 
 jobs:
   scrape-and-update:

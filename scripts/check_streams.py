@@ -34,6 +34,14 @@
   FFPROBE_MIN_HEIGHT 视频流最小高度（默认 0，不限制）
   FFPROBE_REQUIRE_VIDEO 1=必须存在视频流，纯音频判废（默认 1）
   FFPROBE_FAIL_OPEN 1=ffprobe 超时/报错时放行（默认 1，只剔有明确证据的废源）
+  LIVE_CHECK 1=启用第六关直播流判定，剔掉 mp4/mkv 这类点播文件冒充的"直播"（默认 1）
+  LIVE_WORKERS 第六关并发数（默认 8）
+  LIVE_TIMEOUT 第六关单条超时秒（默认 8）
+  LIVE_ALLOW_VOD 1=点播文件也保留（只在报告里标记，不剔除；默认 0）
+  LIVE_REQUIRE_SIZE 1=必须同时拿到"静态文件体积"证据才判点播（默认 1，防误杀分片式直播）
+  LIVE_HLS_ENDLIST 1=对 HLS 列表再查 #EXT-X-ENDLIST（点播列表），默认 0，多一轮请求
+  NAME_DEDUPE 1=同一个流地址只挂一个频道名（http/https、尾斜杠、空参数视为同一地址，默认 1）
+  NAME_LANG_FIX 1=频道名语言与地址语言冲突时按地址纠正（CGTN法语挂西语流这类串台，默认 1）
 """
 
 import os
@@ -126,6 +134,21 @@ FFPROBE_REQUIRE_VIDEO = env("FFPROBE_REQUIRE_VIDEO", "1") not in ("0", "false", 
 # 默认 1：超时/调用失败一律放行。只剔"有明确证据不能播"的（无视频流、分辨率过低），
 # 免得网络抖动把好源砍掉——前四关已经证明这条源能读到数据了。
 FFPROBE_FAIL_OPEN = env("FFPROBE_FAIL_OPEN", "1") not in ("0", "false", "False", "no")
+
+# 第六关：直播流判定（点播文件冒充直播）
+# mp4/mkv 这类"从头发到尾的完整文件"不是直播，播放器打开就是一段固定视频循环。
+# 判据取两条同时成立：ffprobe 读得到明确时长 + 源站透露静态体积（Content-Length /
+# Content-Range 总量）。分片式直播（chunked、无长度）不会被误判。
+LIVE_CHECK = env("LIVE_CHECK", "1") not in ("0", "false", "False", "no")
+LIVE_WORKERS = max(1, env_int("LIVE_WORKERS", 8))
+LIVE_TIMEOUT = max(3, env_int("LIVE_TIMEOUT", 8))
+LIVE_ALLOW_VOD = env("LIVE_ALLOW_VOD", "0") not in ("0", "false", "False", "no")
+LIVE_REQUIRE_SIZE = env("LIVE_REQUIRE_SIZE", "1") not in ("0", "false", "False", "no")
+LIVE_HLS_ENDLIST = env("LIVE_HLS_ENDLIST", "0") not in ("0", "false", "False", "no")
+
+# 同址归并 / 串台纠正
+NAME_DEDUPE = env("NAME_DEDUPE", "1") not in ("0", "false", "False", "no")
+NAME_LANG_FIX = env("NAME_LANG_FIX", "1") not in ("0", "false", "False", "no")
 
 # ------------------------------------------------------------------ 工具
 
@@ -242,13 +265,14 @@ def fetch_bytes(url, timeout=TIMEOUT, retries=RETRIES, referer=""):
 
 
 class Item(object):
-    __slots__ = ("name", "url", "group", "attrs")
+    __slots__ = ("name", "url", "group", "attrs", "alts")
 
     def __init__(self, name, url, group="", attrs=None):
         self.name = (name or "").strip()
         self.url = (url or "").strip()
         self.group = (group or "").strip()
         self.attrs = attrs or {}
+        self.alts = []          # 同一路流的其它写法（http/https、末尾斜杠等），主地址挂了再用
 
     def key(self):
         return self.url.strip()
@@ -351,27 +375,267 @@ def parse_m3u(text):
     return items
 
 
+# 语言别名表：用来判断"频道名说的语言"和"地址实际承载的语言"是否对得上。
+# 上游聚合源里常见 CGTN法语挂到 espanol-liveali 这种串台，靠这张表能揪出来。
+LANG_ALIASES = {
+    "es": ("espanol", "español", "spanish", "espagnol", "西语", "西班牙语"),
+    "fr": ("francais", "français", "french", "法语", "法語"),
+    "ar": ("arabic", "arab", "arabi", "阿拉伯语", "阿语"),
+    "en": ("english", "ingles", "英语", "英文"),
+    "ru": ("russian", "russkiy", "俄语", "俄語"),
+    "de": ("german", "deutsch", "德语", "德語"),
+    "ja": ("japanese", "日语", "日語"),
+    "ko": ("korean", "韩语", "韓語"),
+}
+LANG_LABELS = {
+    "es": "西语", "fr": "法语", "ar": "阿语", "en": "英语",
+    "ru": "俄语", "de": "德语", "ja": "日语", "ko": "韩语",
+}
+
+
+def detect_langs(text):
+    """返回文本里出现的语言代码集合（拉丁别名 + 中文名都算）。"""
+    low = (text or "").lower()
+    found = set()
+    for code, aliases in LANG_ALIASES.items():
+        for alias in aliases:
+            if alias in low:
+                found.add(code)
+                break
+    return found
+
+
+def url_langs(url):
+    """只看 host + path 判断地址承载的语言，query 里常混着无关参数，不参与。"""
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return set()
+    return detect_langs((parts.netloc or "") + (parts.path or ""))
+
+
+def replace_lang_token(name, target_code):
+    """把频道名里的语言词换成目标语言，例如 CGTN法语 -> CGTN西语。"""
+    label = LANG_LABELS.get(target_code)
+    if not label:
+        return ""
+    low = name.lower()
+    for code, aliases in LANG_ALIASES.items():
+        if code == target_code:
+            continue
+        for alias in sorted(aliases, key=len, reverse=True):
+            idx = low.find(alias)
+            if idx != -1:
+                return name[:idx] + label + name[idx + len(alias):]
+    return ""
+
+
+def normalize_stream_key(url):
+    """同一路流的归一化键：忽略 scheme、末尾斜杠、空 query、锚点。
+
+    这样 `http://a.com/x.m3u8` 和 `https://a.com/x.m3u8/` 会被当成同一个地址，
+    不会在列表里冒充成两个频道。
+    """
+    url = (url or "").strip()
+    if not url:
+        return ""
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return url
+    netloc = (parts.netloc or "").lower()
+    path = parts.path or ""
+    # 只留真正的参数，`?` 结尾或 `?&` 这种空 query 不算区别
+    query = parts.query.strip("&")
+    if not path and not netloc:
+        return url
+    return "%s%s?%s" % (netloc, path.rstrip("/") or "/", query)
+
+
+STATION_SUFFIXES = (
+    "新闻综合", "综合频道", "新闻频道", "综合", "新闻", "都市", "生活", "影视",
+    "公共", "民生", "文艺", "体育", "法制", "法治", "少儿", "频道", "电视台", "台",
+)
+
+
+def canonical_station(name):
+    """去掉"综合/新闻/频道/电视台"这类通用后缀，留下台名本身。"""
+    n = (name or "").strip()
+    changed = True
+    while changed:
+        changed = False
+        for suf in STATION_SUFFIXES:
+            if n.endswith(suf) and len(n) > len(suf):
+                n = n[: -len(suf)]
+                changed = True
+                break
+    return n
+
+
+def same_station(name_a, name_b):
+    """两个频道名是不是同一家台的不同写法（浙江经济 / 浙江经济生活）。"""
+    a = canonical_station(name_a)
+    b = canonical_station(name_b)
+    if not a or not b:
+        return True
+    if a == b:
+        return True
+    return a.startswith(b) or b.startswith(a)
+
+
+def pick_name(candidates, url):
+    """同一个地址被挂了多个频道名时，挑最可信的一个。
+
+    优先级：名字里的语言和地址里的语言对得上 > 出现次数多 > 先出现的。
+    对不上的（把一个法语台名挂到西语流上）会被扣分，正是串台的来源。
+    """
+    names = [n for n in candidates if n]
+    if not names:
+        return ""
+    distinct = []
+    counts = {}
+    for n in names:
+        counts[n] = counts.get(n, 0) + 1
+        if n not in distinct:
+            distinct.append(n)
+    if len(distinct) == 1:
+        return distinct[0]
+
+    langs = url_langs(url)
+    best, best_score = distinct[0], None
+    for idx, name in enumerate(distinct):
+        name_langs = detect_langs(name)
+        score = float(counts.get(name, 1))
+        if langs and name_langs & langs:
+            score += 3.0
+        elif langs and name_langs and not (name_langs & langs):
+            score -= 2.0
+        # 同分时保留先出现的，保证结果稳定可复现
+        score += 0.05 * len(name)   # 同等条件下留更完整的台名
+        score -= idx * 0.001
+        if best_score is None or score > best_score:
+            best, best_score = name, score
+    return best
+
+
+def fix_crossed_names(items):
+    """按地址纠正串台的频道名（CGTN法语挂 espanol 流 -> CGTN西语）。
+
+    只在两边语言都明确、且完全不重叠时动手；改不动（名字里没有语言词）就保持原样。
+    """
+    changes = []
+    if not NAME_LANG_FIX:
+        return changes
+    for it in items:
+        name_langs = detect_langs(it.name)
+        addr_langs = url_langs(it.url)
+        if not name_langs or not addr_langs or (name_langs & addr_langs):
+            continue
+        if len(addr_langs) != 1:
+            continue
+        target = next(iter(addr_langs))
+        new_name = replace_lang_token(it.name, target)
+        if not new_name or new_name == it.name:
+            continue
+        changes.append((it.name, new_name, it.url))
+        it.name = new_name
+        logo = (it.attrs or {}).get("tvg-logo")
+        if logo:
+            fixed_logo = replace_lang_token(logo, target)
+            if fixed_logo and fixed_logo != logo:
+                it.attrs["tvg-logo"] = fixed_logo
+    return changes
+
+
+MERGE_DROPPED_NAMES = 0
+MERGE_STATS = {"dropped_names": 0, "crossed": 0, "multi_name": [], "conflicts": []}
+
+
 def merge_items(*groups):
-    """按 URL 去重合并，后者缺失的名称/分组用前者补齐。"""
-    seen = {}
+    """合并多份源：同一个流地址只留一条，名称/分组/台标取最可信的那份。
+
+    - 地址归一化后再比，http/https、末尾斜杠、空 query 的变体归成一条
+    - 一个地址被挂多个频道名时只留一个（避免同一路流冒充成多个台）
+    - 剩下的写法留作备用地址，主地址不通时会换着试
+    """
+    buckets = {}
     order = []
     for items in groups:
         for it in items:
-            k = it.key()
-            if not k:
+            key = normalize_stream_key(it.url) if NAME_DEDUPE else it.url
+            if not key:
                 continue
-            if k in seen:
-                cur = seen[k]
-                if not cur.name and it.name:
-                    cur.name = it.name
-                if not cur.group and it.group:
-                    cur.group = it.group
-                for ak, av in it.attrs.items():
-                    cur.attrs.setdefault(ak, av)
-            else:
-                seen[k] = it
-                order.append(k)
-    return [seen[k] for k in order]
+            bucket = buckets.get(key)
+            if bucket is None:
+                buckets[key] = {
+                    "names": [it.name] if it.name else [],
+                    "urls": [it.url],
+                    "groups": [it.group] if it.group else [],
+                    "attrs": dict(it.attrs or {}),
+                }
+                order.append(key)
+                continue
+            if it.name:
+                bucket["names"].append(it.name)
+            if it.url not in bucket["urls"]:
+                bucket["urls"].append(it.url)
+            if it.group and it.group not in bucket["groups"]:
+                bucket["groups"].append(it.group)
+            for ak, av in (it.attrs or {}).items():
+                bucket["attrs"].setdefault(ak, av)
+
+    merged = []
+    dropped_names = 0
+    for key in order:
+        bucket = buckets[key]
+        urls = bucket["urls"]
+        # 主地址优先 https（同一路流两种协议都能用，https 兼容性更好），其次短的
+        best_url = min(urls, key=lambda u: (0 if u.lower().startswith("https://") else 1, len(u)))
+        distinct_names = sorted(set(n for n in bucket["names"] if n))
+        pending_alias = []
+
+        # 先按地址里的语言排错：地址写着 espanol，那"法语"就是错标（串台），
+        # 该丢的是这个名字，不是整条。
+        if len(distinct_names) > 1:
+            langs = url_langs(best_url)
+            if langs:
+                matched = [n for n in distinct_names if detect_langs(n) & langs]
+                mismatched = [n for n in distinct_names if n not in matched]
+                if matched and mismatched:
+                    MERGE_STATS["multi_name"].append({
+                        "kept": matched[0], "dropped": mismatched,
+                        "url": best_url, "reason": "地址语言不符",
+                    })
+                    dropped_names += len(mismatched)
+                    distinct_names = matched
+
+        # 剩下的如果还是多个名字，判断是不是同一家台的不同写法
+        if len(distinct_names) > 1:
+            same = all(same_station(distinct_names[0], n) for n in distinct_names[1:])
+            if not same:
+                # 两个不同的台共用一个地址 = 必定有一个名字是错的（串台）。
+                # 谁对谁错无法从数据里判定，整条丢掉比留着继续串台强。
+                MERGE_STATS["conflicts"].append({
+                    "names": distinct_names, "url": best_url,
+                })
+                continue
+            pending_alias = distinct_names
+
+        name = pick_name(distinct_names, best_url) if distinct_names else ""
+        if not name:
+            name = os.path.basename(urlparse(best_url).path) or best_url
+        if pending_alias:
+            rec = {"kept": name, "dropped": [n for n in pending_alias if n != name],
+                   "url": best_url, "reason": "同台异名"}
+            MERGE_STATS["multi_name"].append(rec)
+            dropped_names += len(rec["dropped"])
+        item = Item(name, best_url, bucket["groups"][0] if bucket["groups"] else "",
+                    bucket["attrs"])
+        item.alts = [u for u in urls if u != best_url]
+        merged.append(item)
+    global MERGE_DROPPED_NAMES
+    MERGE_DROPPED_NAMES = dropped_names
+    return merged
 
 
 # ------------------------------------------------------------------ 探测
@@ -506,8 +770,22 @@ def quick_probe(url, timeout=TIMEOUT, retries=RETRIES):
 
             # 非 m3u8：flv / mp4 / ts 等，能读到数据就算活；返回网页/报错页的判死
             low = text[:512].lstrip().lower()
+            # 纯文本 / JSON / XML 一律不是媒体流（HLS 上面已经按 #EXTM3U 识别过了）。
+            # 有些源站把 README、报错 JSON 当响应返回，以前会被当成"能播"。
+            not_media = (
+                ctype.startswith("text/")
+                or "json" in ctype
+                or "xml" in ctype
+                or "javascript" in ctype
+            )
             if "text/html" in ctype or low.startswith("<!doctype") or low.startswith("<html"):
                 last = "返回网页而非流"
+                if attempt < retries:
+                    time.sleep(0.6 * (attempt + 1))
+                    continue
+                return "dead", last, ""
+            if not_media:
+                last = "返回文本而非流(%s)" % (ctype.split(";")[0] or "text")
                 if attempt < retries:
                     time.sleep(0.6 * (attempt + 1))
                     continue
@@ -705,6 +983,132 @@ def ffprobe_check(url, timeout=FFPROBE_TIMEOUT):
     return ok, reason, info
 
 
+# ------------------------------------------------------------------ 第六关
+
+
+def _static_size_signal(url, timeout=LIVE_TIMEOUT):
+    """看源站是否暴露"这是一个定长文件"的证据。
+
+    206 + `Content-Range: bytes 0-1023/1845047240`，或 200 + `Content-Length` 且不是
+    chunked，都说明服务端手里握着一个"从头到尾就这么多"的完整文件——直播不会是这种形状。
+    拿不到就返回 0，交给调用方放行。
+    """
+    headers = {"User-Agent": UA_BROWSER, "Accept": "*/*", "Range": "bytes=0-1023"}
+    try:
+        r = get_session().get(url, headers=headers, timeout=(CONNECT_TIMEOUT, timeout),
+                              stream=True, allow_redirects=True)
+        try:
+            if r.status_code >= 400:
+                return 0
+            cr = (r.headers.get("content-range") or "").strip()
+            cl = (r.headers.get("content-length") or "").strip()
+            te = (r.headers.get("content-type") or "").lower()
+            if cr and "/" in cr:
+                total = cr.rsplit("/", 1)[-1].strip()
+                if total.isdigit() and int(total) > 0:
+                    return int(total)
+            if cl.isdigit() and int(cl) > 0 and "text/html" not in te:
+                # 200 + 定长：静态文件；分片式直播一般不给长度
+                return int(cl)
+            return 0
+        finally:
+            r.close()
+    except Exception:  # noqa: BLE001
+        return 0
+
+
+def _run_ffprobe_format(url, timeout):
+    """只读容器的 format 段，用来拿时长/体积。返回 (format dict 或 None, 说明, 是否网络异常)。"""
+    cmd = [
+        FFPROBE_BIN,
+        "-v", "error",
+        "-hide_banner",
+        "-rw_timeout", str(int(max(1.0, timeout) * 1_000_000)),
+        "-analyzeduration", "3000000",
+        "-probesize", "500000",
+        "-user_agent", UA_BROWSER,
+        "-show_entries", "format=duration,size,format_name",
+        "-of", "json",
+        url,
+    ]
+    try:
+        proc = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                              timeout=timeout + 3)
+    except subprocess.TimeoutExpired:
+        return None, "ffprobe 超时", True
+    except Exception as exc:  # noqa: BLE001
+        return None, "ffprobe 调用失败(%s)" % type(exc).__name__, True
+
+    stderr = (proc.stderr or b"").decode("utf-8", "replace").strip()
+    net_error = any(hint in stderr.lower() for hint in _NET_ERROR_HINTS)
+    payload = _parse_ffprobe_json(proc.stdout)
+    if not payload:
+        detail = stderr.splitlines()[-1] if stderr else "exit %d" % proc.returncode
+        return None, "ffprobe 无法解析(%s)" % detail[:80], True
+    fmt = payload.get("format") or {}
+    return fmt, "", net_error
+
+
+def _hls_is_vod(url, timeout=LIVE_TIMEOUT):
+    """HLS 列表里出现 #EXT-X-ENDLIST，说明这串播放列表已经"播完了"，是点播不是直播。"""
+    ok, data = fetch_bytes(url, timeout=timeout, retries=0)
+    if not ok:
+        return False
+    text = decode_bytes(data[:65536])
+    return "#EXT-X-ENDLIST" in text
+
+
+def live_check(url, is_hls=False, timeout=LIVE_TIMEOUT):
+    """第六关：这到底是直播流，还是一个从头发到尾的点播文件？
+
+    前五关只能证明"地址活着、里面有视频轨"。抖音 CDN 上那种 .mp4 静态文件两者全过，
+    播放器打开就是一段固定视频循环，不是电视台。这一关看三件事：
+
+      1) 非 HLS 才查（HLS 本身就是分片的，天然适合直播）
+      2) ffprobe 读得出明确时长 → 说明容器里写着"总共多长"，直播流没有时长
+      3) 源站同时透露静态体积（Content-Length / Content-Range 总量）
+
+    三条同时成立才判点播。任何一条拿不到（网络抖、chunked、超时）一律放行，
+    宁可留一条点播，也不误杀真直播。
+    """
+    if not LIVE_CHECK:
+        return True, "第六关已关闭", {}
+
+    if not is_http_url(url):
+        return True, "非 http 协议，跳过直播判定", {}
+
+    if is_hls:
+        if LIVE_HLS_ENDLIST and _hls_is_vod(url, timeout):
+            if LIVE_ALLOW_VOD:
+                return True, "点播列表(含 ENDLIST)，按配置保留", {}
+            return False, "点播列表(含 ENDLIST)，非直播", {}
+        return True, "HLS 直播列表", {}
+
+    fmt, reason, net_error = _run_ffprobe_format(url, timeout)
+    if fmt is None:
+        return True, "%s，按配置放行" % reason, {}
+
+    duration = fmt.get("duration")
+    try:
+        secs = float(duration)
+    except (TypeError, ValueError):
+        secs = 0.0
+
+    if secs <= 0:
+        # 没有时长 = 流式传输，正是直播的样子
+        return True, "无时长信息，按直播放行", {}
+
+    size = _static_size_signal(url, timeout)
+    if LIVE_REQUIRE_SIZE and not size:
+        return True, "有时长但无静态体积证据，按直播放行(疑似点播)", {"duration": secs}
+
+    info = {"duration": secs, "size": size}
+    label = "%d:%02d:%02d" % (secs // 3600, (secs % 3600) // 60, secs % 60)
+    if LIVE_ALLOW_VOD:
+        return True, "点播文件(时长 %s)，按配置保留" % label, info
+    return False, "点播文件冒充直播(时长 %s)" % label, info
+
+
 # ------------------------------------------------------------------ 输出
 
 
@@ -822,6 +1226,22 @@ def main():
     # txt 为主源（名称/分组以它为准），m3u 只用来补 logo 等元信息
     items = merge_items(txt_items, m3u_items)
     total = len(items)
+    if MERGE_DROPPED_NAMES:
+        log("同址归并：%d 个额外频道名被合并（同一路流不重复挂多个台）" % MERGE_DROPPED_NAMES)
+    crossed = fix_crossed_names(items)
+    MERGE_STATS["dropped_names"] = MERGE_DROPPED_NAMES
+    MERGE_STATS["crossed"] = len(crossed)
+    for rec in MERGE_STATS["multi_name"][:50]:
+        log("  - 同址多台名（同台异名）：保留 %s，合并 %s" % (rec["kept"], "、".join(rec["dropped"])))
+    for rec in MERGE_STATS["conflicts"][:50]:
+        log("  - 同址多台名（不同台，无法判定）：丢弃 %s | %s"
+            % ("、".join(rec["names"]), rec["url"]))
+    if crossed:
+        log("串台纠正 %d 条（按地址实际语言改频道名）：" % len(crossed))
+        for old, new, url in crossed[:10]:
+            log("  - %s -> %s | %s" % (old, new, url))
+        if len(crossed) > 10:
+            log("  ... 其余 %d 条省略" % (len(crossed) - 10))
     log("合并去重后 %d 条，开始并发探测（并发 %d，超时 %ds，深检=%s）"
         % (total, WORKERS, TIMEOUT, "开" if DEEP else "关"))
 
@@ -861,6 +1281,30 @@ def main():
                     sum(1 for v in results.values() if v[0]), len(hls_pending)))
     log("第一阶段完成：%d 条通过，%d 条待深检，累计 %.1fs" % (
         sum(1 for v in results.values() if v[0]), len(hls_pending), time.time() - started))
+
+    # 同一路流可能有 http/https、带不带尾斜杠几种写法，主地址不通时换着试一次，
+    # 免得因为一个写法挂了就把整台丢掉。
+    rescue = [it for it in items if not results.get(it.url, (False, ""))[0] and it.alts]
+    if rescue:
+        rescued = 0
+        for it in rescue:
+            for alt in list(it.alts):
+                state, reason, text = quick_probe(alt, TIMEOUT, RETRIES)
+                if state == "dead":
+                    continue
+                old = it.url
+                results.pop(old, None)
+                it.url = alt
+                it.alts = [u for u in it.alts if u != alt]
+                if state == "hls":
+                    texts[alt] = text
+                    hls_pending.append(it)
+                results[alt] = (True, "待深检" if state == "hls" else reason)
+                rescued += 1
+                log("  - 主地址失效，换用备用写法：%s | %s -> %s" % (it.name, old, alt))
+                break
+        if rescued:
+            log("备用地址救援：%d 条换了写法后可用" % rescued)
 
     if hls_pending:
         log("--- 第二阶段：HLS 下钻子列表/分片（并发 %d）---" % DEEP_WORKERS)
@@ -951,6 +1395,74 @@ def main():
                     log("  - 第五关剔除: %s | %s" % (name, reason))
             log("第三阶段完成，累计 %.1fs" % (time.time() - started))
 
+    # --- 第四阶段（第六关）：直播流判定 ---
+    # 抖⾳ CDN 上那种 .mp4 静态文件，前五关全会放行（地址活、有视频轨、有分辨率），
+    # 但播放器打开是一段固定视频循环，不是电视台。这一关把"有时长 + 有静态体积"的剔掉。
+    live_stats = {
+        "enabled": False,
+        "checked": 0,
+        "passed": 0,
+        "dropped": 0,
+        "skipped": 0,
+        "suspicious": 0,
+        "protected": False,
+    }
+    if LIVE_CHECK and not ffprobe_available():
+        log("!! 没有 ffprobe，第六关（直播流判定）自动跳过")
+    if LIVE_CHECK and ffprobe_available():
+        live_stats["enabled"] = True
+        hls_urls = {it.url for it in hls_pending}
+        alive_now = [it for it in items if results.get(it.url, (False, ""))[0]]
+        targets = []
+        for it in alive_now:
+            is_hls = it.url in hls_urls or looks_hls(it.url, "", texts.get(it.url, ""))
+            if is_hls and not LIVE_HLS_ENDLIST:
+                live_stats["skipped"] += 1
+                continue
+            targets.append((it, is_hls))
+
+        if targets:
+            log("--- 第四阶段：直播流判定（并发 %d，查点播文件冒充直播）---" % LIVE_WORKERS)
+            judged = {}
+            done = 0
+            with ThreadPoolExecutor(max_workers=LIVE_WORKERS) as pool:
+                futures = {pool.submit(live_check, it.url, is_hls): it
+                           for it, is_hls in targets}
+                for fut in as_completed(futures):
+                    it = futures[fut]
+                    try:
+                        ok, reason, info = fut.result()
+                    except Exception as exc:  # noqa: BLE001
+                        ok, reason, info = True, type(exc).__name__, {}
+                    judged[it.url] = (ok, reason, info)
+                    done += 1
+                    if done % 25 == 0 or done == len(targets):
+                        log("  判定 %d/%d（通过 %d）" % (
+                            done, len(targets),
+                            sum(1 for v in judged.values() if v[0])))
+
+            failed = [u for u, v in judged.items() if not v[0]]
+            live_stats["checked"] = len(judged)
+            live_stats["passed"] = len(judged) - len(failed)
+            live_stats["suspicious"] = sum(
+                1 for v in judged.values() if v[0] and v[2].get("duration"))
+
+            if len(judged) >= 20 and len(failed) > int(len(judged) * 0.6):
+                live_stats["protected"] = True
+                log("!! 第六关判废 %d/%d（超过 60%%），判定为探测环境异常，"
+                    "本关结果不生效，列表按前五关结论保留" % (len(failed), len(judged)))
+            else:
+                live_stats["dropped"] = len(failed)
+                for url in failed:
+                    results[url] = (False, judged[url][1])
+
+            if failed and not live_stats["protected"]:
+                for it, _ in targets:
+                    if judged.get(it.url, (True,))[0] is False:
+                        log("  - 第六关剔除: %s | %s | %s"
+                            % (it.name, judged[it.url][1], it.url))
+            log("第四阶段完成，累计 %.1fs" % (time.time() - started))
+
     alive = [it for it in items if results.get(it.url, (False, ""))[0]]
     dead = [it for it in items if not results.get(it.url, (False, ""))[0]]
     elapsed = time.time() - started
@@ -964,7 +1476,7 @@ def main():
         log("!! 本次不覆盖已有文件（这是正常保护，不是故障）。确认是源本身大量失效的话，"
             "把 MIN_RATIO 环境变量设为 0 再跑一次。")
         write_report(total, alive, dead, results, ratio, protected=True,
-                     ffprobe_stats=ffprobe_stats)
+                     ffprobe_stats=ffprobe_stats, live_stats=live_stats)
         log("退出码 %d（PROTECT_EXIT_CODE，默认 0 避免 CI 误报失败）" % PROTECT_EXIT_CODE)
         return PROTECT_EXIT_CODE
 
@@ -979,7 +1491,7 @@ def main():
     changed_txt = write_if_changed(OUT_TXT, build_txt(alive))
     changed_m3u = write_if_changed(OUT_M3U, build_m3u(alive))
     write_report(total, alive, dead, results, ratio, protected=False,
-                 ffprobe_stats=ffprobe_stats)
+                 ffprobe_stats=ffprobe_stats, live_stats=live_stats)
 
     log("完成：%s%s" % (
         "已更新" if (changed_txt or changed_m3u) else "内容无变化",
@@ -988,7 +1500,8 @@ def main():
     return 0
 
 
-def write_report(total, alive, dead, results, ratio, protected, ffprobe_stats=None):
+def write_report(total, alive, dead, results, ratio, protected,
+                 ffprobe_stats=None, live_stats=None):
     summary = "有效 %d / 共 %d（%.1f%%）" % (len(alive), total, ratio * 100)
     if protected:
         summary += " —— 低于保护阈值，本次未覆盖文件"
@@ -1001,6 +1514,15 @@ def write_report(total, alive, dead, results, ratio, protected, ffprobe_stats=No
         else:
             probe_line = "ffprobe 验流：检查 %d 条，判废 %d 条" % (
                 stats.get("checked", 0), stats.get("dropped", 0))
+    live_line = ""
+    live = live_stats or {}
+    if live.get("enabled"):
+        if live.get("protected"):
+            live_line = "直播流判定：判废 %d/%d 超过 60%%，判定为环境异常，本关未生效" % (
+                live.get("checked", 0) - live.get("passed", 0), live.get("checked", 0))
+        else:
+            live_line = "直播流判定：检查 %d 条，剔除点播文件 %d 条" % (
+                live.get("checked", 0), live.get("dropped", 0))
     step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if step_summary:
         try:
@@ -1009,6 +1531,8 @@ def write_report(total, alive, dead, results, ratio, protected, ffprobe_stats=No
                 fh.write("- %s\n" % summary)
                 if probe_line:
                     fh.write("- %s\n" % probe_line)
+                if live_line:
+                    fh.write("- %s\n" % live_line)
                 fh.write("- 删除失效：%d 条\n\n" % len(dead))
                 if dead:
                     fh.write("| 频道 | 地址 | 原因 |\n|---|---|---|\n")
@@ -1028,6 +1552,8 @@ def write_report(total, alive, dead, results, ratio, protected, ffprobe_stats=No
                 "ratio": round(ratio, 4),
                 "protected": protected,
                 "ffprobe": stats or None,
+                "live": live or None,
+                "merge": MERGE_STATS,
                 "items": [
                     {
                         "name": it.name,
