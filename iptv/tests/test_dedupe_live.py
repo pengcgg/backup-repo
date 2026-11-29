@@ -114,6 +114,22 @@ def test_crossed():
     check("串台：名字里没语言词时不乱改", not cs.fix_crossed_names(plain) and plain[0].name == "浙江经济生活")
 
 
+def test_logo():
+    txt = (
+        "央视频道,#genre#\n"
+        "#EXTINF:-1 tvg-name=\"CGTN法语\" tvg-logo=\"https://x/tv/CGTN法语.png\",CGTN法语\n"
+        "http://espanol-liveali.cgtn.com/hls/a.m3u8\n"
+        "#EXTINF:-1 tvg-name=\"CGTN西语\" tvg-logo=\"https://x/tv/CGTN西语.png\",CGTN西语\n"
+        "http://espanol-liveali.cgtn.com/hls/a.m3u8\n"
+    )
+    items = cs.merge_items(cs.parse_m3u(txt))
+    check("台标：选中的名字配自己的台标，不挂错台", items[0].name == "CGTN西语"
+          and items[0].attrs.get("tvg-logo") == "https://x/tv/CGTN西语.png",
+          "%s | %s" % (items[0].name, items[0].attrs.get("tvg-logo")))
+    check("台标：对不上又无从判断时留空", cs.choose_logo("某某台", [("另一台", "https://x/a.png"),
+                                                              ("第三台", "https://x/b.png")]) == "")
+
+
 def test_live():
     # 抖音 CDN 上的静态 mp4：有时长 + 有静态体积 -> 判点播
     mp4 = ("https://txmov2.a.kwimgs.com/upic/2023/01/26/09/"
@@ -144,6 +160,8 @@ def main():
     test_merge_conflict()
     print("\n=== 串台纠正 ===")
     test_crossed()
+    print("\n=== 台标 ===")
+    test_logo()
     print("\n=== 第六关 直播流判定 ===")
     test_live()
     print("\nRESULT:", "ALL PASS" if fails == 0 else "%d FAILED" % fails)

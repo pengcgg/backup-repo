@@ -511,6 +511,33 @@ def same_station_group(names):
     return len(prefix) >= 3 and cjk >= 2
 
 
+def choose_logo(name, pairs):
+    """按最终选定的频道名挑台标，挑不到就留空，不挂一张张冠李戴的图。
+
+    pairs 是 [(频道名, 台标地址)]。上游常有"名字对了台标还是另一个台"的情况
+    （CGTN西语配着 CGTN法语.png），这种宁可不显示台标。
+    """
+    if not name:
+        return ""
+    exact = [lg for nm, lg in pairs if lg and nm == name]
+    if exact:
+        return exact[0]
+    logos = [lg for _, lg in pairs if lg]
+    if not logos:
+        return ""
+    stems = []
+    for lg in logos:
+        stem = os.path.splitext(os.path.basename(urlparse(lg).path))[0]
+        if stem:
+            stems.append((stem, lg))
+    for stem, lg in stems:
+        if stem in name or name in stem:
+            return lg
+    if len(set(logos)) == 1:
+        return logos[0]
+    return ""
+
+
 def pick_name(candidates, url):
     """同一个地址被挂了多个频道名时，挑最可信的一个。
 
@@ -600,6 +627,7 @@ def merge_items(*groups):
                     "urls": [it.url],
                     "groups": [it.group] if it.group else [],
                     "attrs": dict(it.attrs or {}),
+                    "pairs": [(it.name, (it.attrs or {}).get("tvg-logo", ""))],
                 }
                 order.append(key)
                 continue
@@ -609,6 +637,7 @@ def merge_items(*groups):
                 bucket["urls"].append(it.url)
             if it.group and it.group not in bucket["groups"]:
                 bucket["groups"].append(it.group)
+            bucket["pairs"].append((it.name, (it.attrs or {}).get("tvg-logo", "")))
             for ak, av in (it.attrs or {}).items():
                 bucket["attrs"].setdefault(ak, av)
 
@@ -663,8 +692,13 @@ def merge_items(*groups):
                    "url": best_url, "reason": "同台异名"}
             MERGE_STATS["multi_name"].append(rec)
             dropped_names += len(rec["dropped"])
-        item = Item(name, best_url, bucket["groups"][0] if bucket["groups"] else "",
-                    bucket["attrs"])
+        attrs = dict(bucket["attrs"])
+        logo = choose_logo(name, bucket["pairs"])
+        if logo:
+            attrs["tvg-logo"] = logo
+        else:
+            attrs.pop("tvg-logo", None)
+        item = Item(name, best_url, bucket["groups"][0] if bucket["groups"] else "", attrs)
         item.alts = [u for u in urls if u != best_url]
         merged.append(item)
     global MERGE_DROPPED_NAMES
