@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 08:22:19 CST",
-  "elapsed_seconds": 49.4,
+  "generated_at": "2026-11-29 08:28:31 CST",
+  "elapsed_seconds": 52.2,
   "sources": [
     {
       "url": "https://tzdr.com/iptv.txt",
@@ -88,19 +88,19 @@
     }
   ],
   "total": 1826,
-  "alive": 347,
-  "dead": 1479,
-  "alive_ratio": 0.19,
+  "alive": 341,
+  "dead": 1485,
+  "alive_ratio": 0.1867,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 335,
-  "output_entries": 347,
+  "channels": 329,
+  "output_entries": 341,
   "dead_reasons": {
-    "超时": 1245,
+    "超时": 1247,
     "HTTP 403": 194,
     "连接失败": 17,
     "HTTP 404": 16,
-    "子列表/分片不可用": 7
+    "子列表/分片不可用": 11
   },
   "config": {
     "connect_timeout": 5,
