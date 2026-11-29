@@ -454,9 +454,10 @@ def normalize_stream_key(url):
     return "%s%s?%s" % (netloc, path.rstrip("/") or "/", query)
 
 
+# 只收"通用后缀"（谁都能挂的那种）。新闻/民生/都市/生活 这些是区分不同台的词，
+# 不能当后缀剥掉，否则"浙江新闻"和"浙江民生"会被当成同一家台。
 STATION_SUFFIXES = (
-    "新闻综合", "综合频道", "新闻频道", "综合", "新闻", "都市", "生活", "影视",
-    "公共", "民生", "文艺", "体育", "法制", "法治", "少儿", "频道", "电视台", "台",
+    "新闻综合", "综合频道", "新闻频道", "综合", "频道", "电视台", "台",
 )
 
 
@@ -489,6 +490,25 @@ def same_station(name_a, name_b):
     if bag_a == bag_b:
         return True
     return a.startswith(b) or b.startswith(a)
+
+
+def same_station_group(names):
+    """一组名字是不是同一家台的不同写法。
+
+    两种情况算：两两之间满足 same_station（浙江经济 / 浙江经济生活），
+    或者整组共享 3 个字以上的台名前缀（浙江经济 / 浙江经济生活 / 浙江经视）。
+    3 个字的公共前缀基本只出现在"同一城市+同一台名"上，不会把两个不同的台并到一起。
+    """
+    names = [n for n in names if n]
+    if len(names) < 2:
+        return True
+    if all(same_station(names[0], n) for n in names[1:]):
+        return True
+    prefix = os.path.commonprefix(names)
+    # 前缀里至少要有两个汉字才认（"2018年春晚"/"2019年春晚" 的前缀 "201" 是数字，
+    # 不同年份的内容不是同一台，不能并）
+    cjk = sum(1 for ch in prefix if "\u4e00" <= ch <= "\u9fff")
+    return len(prefix) >= 3 and cjk >= 2
 
 
 def pick_name(candidates, url):
@@ -619,7 +639,7 @@ def merge_items(*groups):
 
         # 剩下的如果还是多个名字，判断是不是同一家台的不同写法
         if len(distinct_names) > 1:
-            same = all(same_station(distinct_names[0], n) for n in distinct_names[1:])
+            same = same_station_group(distinct_names)
             if not same:
                 # 两个不同的台共用一个地址 = 必定有一个名字是错的（串台）。
                 # 谁对谁错无法从数据里判定：默认整条丢掉，比留着继续串台强；

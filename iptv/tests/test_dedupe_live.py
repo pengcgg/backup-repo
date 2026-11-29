@@ -68,6 +68,11 @@ def test_merge_conflict():
           not cs.same_station("沐川综合", "营山电视台"))
     check("同台判断：1993年春晚 / 春晚1993 是同一条目的两种写法",
           cs.same_station("1993年春晚", "春晚1993"))
+    check("同台判断：浙江经济 / 浙江经济生活 / 浙江经视 算同一家台",
+          cs.same_station_group(["浙江经济", "浙江经济生活", "浙江经视"]))
+    check("同台判断：浙江新闻 / 浙江民生 是不同台", not cs.same_station_group(["浙江新闻", "浙江民生"]))
+    check("同台判断：2018年春晚 / 2019年春晚 不是同一条目",
+          not cs.same_station_group(["2018年春晚", "2019年春晚"]))
 
     txt = (
         "地方台,#genre#\n"
