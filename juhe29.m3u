@@ -311,8 +311,6 @@ http://8.155.43.98:35455/yy/1382736814
 http://8.155.43.98:35455/yy/1354933540
 #EXTINF:-1 tvg-name="大片合集" group-title="💫歪歪轮播_520",大片合集
 http://8.155.43.98:35455/yy/1382749895
-#EXTINF:-1 tvg-name="情满四合院" group-title="💫歪歪轮播_520",情满四合院
-http://8.155.43.98:35455/yy/1382735541
 #EXTINF:-1 tvg-name="赌神" group-title="💫歪歪轮播_520",赌神
 http://8.155.43.98:35455/yy/1354889044
 #EXTINF:-1 tvg-name="叶问" group-title="💫歪歪轮播_520",叶问
@@ -775,8 +773,6 @@ http://800128.xyz:62888/rtp/233.18.204.25:5140
 http://800128.xyz:62888/rtp/233.18.204.32:5140
 #EXTINF:-1 tvg-name="CCTV15" group-title="💫凤凰秀_520",CCTV15
 http://800128.xyz:62888/rtp/233.18.204.81:5140
-#EXTINF:-1 tvg-name="央广购物" group-title="💫凤凰秀_520",央广购物
-http://800128.xyz:62888/rtp/233.18.204.15:5140
 #EXTINF:-1 tvg-name="CETV1" group-title="💫凤凰秀_520",CETV1
 http://800128.xyz:62888/rtp/233.18.204.98:5140
 #EXTINF:-1 tvg-name="CETV早期教育" group-title="💫凤凰秀_520",CETV早期教育
@@ -787,18 +783,12 @@ http://800128.xyz:62888/rtp/233.18.204.95:5140
 http://800128.xyz:62888/rtp/233.18.204.135:5140
 #EXTINF:-1 tvg-name="云南卫视" group-title="💫凤凰秀_520",云南卫视
 http://800128.xyz:62888/rtp/233.18.204.106:5140
-#EXTINF:-1 tvg-name="东方购物" group-title="💫凤凰秀_520",东方购物
-http://800128.xyz:62888/rtp/233.18.204.10:5140
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="💫凤凰秀_520",卡酷少儿
 http://800128.xyz:62888/rtp/233.18.204.152:5140
-#EXTINF:-1 tvg-name="新闻综合" group-title="💫凤凰秀_520",新闻综合
-http://800128.xyz:62888/rtp/233.18.204.57:5140
 #EXTINF:-1 tvg-name="第一财经" group-title="💫凤凰秀_520",第一财经
 http://800128.xyz:62888/rtp/233.18.204.59:5140
 #EXTINF:-1 tvg-name="女性时尚" group-title="💫凤凰秀_520",女性时尚
 http://800128.xyz:62888/rtp/233.18.204.180:5140
-#EXTINF:-1 tvg-name="东方卫视4K50FPS" group-title="💫凤凰秀_520",东方卫视4K50FPS
-http://800128.xyz:62888/rtp/233.18.204.224:5140
 #EXTINF:-1 tvg-name="湖南卫视4K50FPS" group-title="💫凤凰秀_520",湖南卫视4K50FPS
 http://800128.xyz:62888/rtp/233.18.204.227:5140
 #EXTINF:-1 tvg-name="山东卫视4K50FPS" group-title="💫凤凰秀_520",山东卫视4K50FPS
@@ -919,8 +909,6 @@ http://www.frankgb.cn:4022/udp/239.49.8.51:9806
 http://www.frankgb.cn:4022/udp/239.49.8.76:8000
 #EXTINF:-1 tvg-name="CCTV7" group-title="💫央视",CCTV7
 http://www.frankgb.cn:4022/udp/239.49.0.126:8000
-#EXTINF:-1 tvg-name="CCTV8" group-title="💫央视",CCTV8
-http://www.frankgb.cn:4022/udp/239.49.8.77:8000
 #EXTINF:-1 tvg-name="广东卫视" group-title="💫卫视",广东卫视
 http://www.frankgb.cn:4022/udp/239.49.8.13:9422
 #EXTINF:-1 tvg-name="重庆卫视" group-title="💫卫视",重庆卫视
