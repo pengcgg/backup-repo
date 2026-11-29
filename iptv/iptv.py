@@ -53,6 +53,120 @@ def _env_bool(name: str, default: bool = True) -> bool:
     return _env(name, "1" if default else "0") not in ("0", "false", "False", "no", "off")
 
 
+# ---------------------------------------------------------------- 源清单 zb.txt
+# 仓库根目录的 zb.txt 是唯一源清单，一行一个源：`名称,源地址`
+# 增删源不用改代码：Actions → 添加直播源 → Run workflow 填名称和地址，会自动追加。
+# 也兼容老格式（只写地址、不写名称），此时名称自动取域名。
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DEFAULT_ZB_FILE = os.path.join(REPO_ROOT, "zb.txt")
+ZB_FILE = _env("ZB_FILE") or DEFAULT_ZB_FILE
+
+# zb.txt 缺失/为空时的兜底清单，避免误把线上列表清空（正常情况下用不到）
+DEFAULT_SOURCES = [
+    "https://tzdr.com/iptv.txt",
+    "https://live.kilvn.com/iptv.m3u",
+    "https://m3u.ibert.me/txt/fmml_itv.txt",
+    "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
+    "http://175.178.251.183:6689/live.m3u",
+    "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+    "https://m3u.ibert.me/ycl_iptv.m3u",
+    "https://tv.iill.top/m3u/Gather",
+    "https://live.zbds.org/tv/iptv4.m3u",
+    "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/IPTV.m3u",
+    "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+    "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
+    "https://raw.githubusercontent.com/zwc456baby/iptv_alive/refs/heads/master/live.m3u",
+    "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8",
+]
+
+
+def _guess_source_name(url: str) -> str:
+    """只写了地址没写名称时，用域名（或 IP:端口）当源名称。"""
+    try:
+        parsed = urlparse(url)
+        return parsed.netloc or parsed.path or url
+    except ValueError:
+        return url
+
+
+def parse_zb_lines(text: str) -> List[Dict[str, str]]:
+    """解析 zb.txt：每行 `名称,源地址`。
+
+    - 空行、以 # 开头的注释行跳过
+    - 半角/全角逗号都认；只有地址时名称自动取域名
+    - 同一个地址只保留第一条（去重时忽略末尾斜杠）
+    """
+    sources: List[Dict[str, str]] = []
+    seen: Set[str] = set()
+    for raw in str(text or "").splitlines():
+        line = raw.strip().lstrip("\ufeff")
+        if not line or line.startswith("#"):
+            continue
+        if "," in line or "，" in line:
+            name, url = re.split(r"[,，]", line, 1)
+        else:
+            name, url = "", line
+        url = url.strip()
+        if not url or not is_http_url(url):
+            print(f"  [zb.txt 跳过] {line} -> 不是 http(s) 地址")
+            continue
+        key = url.rstrip("/")
+        if key in seen:
+            print(f"  [zb.txt 跳过] {url} -> 地址重复")
+            continue
+        seen.add(key)
+        sources.append({"name": name.strip() or _guess_source_name(url), "url": url})
+    return sources
+
+
+def load_zb_sources(path: str = "") -> List[Dict[str, str]]:
+    """读仓库根目录的 zb.txt，返回 [{"name": ..., "url": ...}, ...]。"""
+    target = path or ZB_FILE
+    try:
+        with open(target, "r", encoding="utf-8", errors="replace") as fh:
+            text = fh.read()
+    except OSError as exc:
+        print(f"[zb.txt] 读取失败 {target} -> {exc}")
+        return []
+    sources = parse_zb_lines(text)
+    print(f"[zb.txt] {target} -> {len(sources)} 个源")
+    for item in sources:
+        print(f"  - {item['name']}: {item['url']}")
+    return sources
+
+
+def _looks_like_single_stream(content: str, url: str) -> bool:
+    """判断内容像不像「单条流」而不是「频道列表」。
+
+    zb.txt 里可以直接填一条流地址（m3u8/flv/ts/mp4），这时内容解析不出频道，
+    要把它当成一个频道，用 zb.txt 里填的名称命名，而不是丢掉。
+    但 rtp/rtsp 组播列表（有 #EXTINF 频道名、地址全是内网组播）不能这么处理——
+    那是列表，只是我们取不到 http 地址，应当如实记 0 条。
+    """
+    body = content or ""
+    head = body[:1024].lstrip()
+    path = urlparse(url).path.lower()
+
+    if path.endswith((".flv", ".ts", ".mp4", ".mpd")):
+        return True
+
+    if looks_like_web_page("", head):
+        return False
+
+    if head.startswith("#EXTM3U"):
+        # 媒体列表的 #EXTINF 只有时长（逗号后为空），频道列表的逗号后是台名
+        for line in body.splitlines():
+            line = line.strip()
+            if not line.startswith("#EXTINF:"):
+                continue
+            title = line.split(",", 1)[1].strip() if "," in line else ""
+            if title and not title.isdigit():
+                return False
+        return True
+
+    return path.endswith(".m3u8")
+
+
 # ---------------------------------------------------------------- 验真参数
 # 全部可用环境变量覆盖，方便在 workflow 里调，不用改代码。
 PROBE = {
@@ -1213,6 +1327,7 @@ async def read_and_test_file(
     session: aiohttp.ClientSession,
     file_path: str,
     is_m3u: bool = False,
+    source_name: str = "",
 ):
     ok, data = await fetch_bytes_limited(
         session,
@@ -1222,8 +1337,8 @@ async def read_and_test_file(
         limit=PROBE["max_bytes"],
     )
     if not ok:
-        print(f"  [源不可用] {file_path} -> {data}")
-        return [], {"url": file_path, "ok": False, "reason": data, "entries": 0}
+        print(f"  [源不可用] {source_name or ''} {file_path} -> {data}")
+        return [], {"url": file_path, "name": source_name, "ok": False, "reason": data, "entries": 0}
 
     content = decode_bytes(data)
     if is_m3u:
@@ -1231,8 +1346,25 @@ async def read_and_test_file(
     else:
         entries = extract_urls_from_txt(content)
     entries = deduplicate_candidate_entries(entries)
-    print(f"  [源可用] {file_path} -> {len(entries)} 条")
-    return entries, {"url": file_path, "ok": True, "reason": "ok", "entries": len(entries)}
+
+    if source_name:
+        # 只保留有真实频道名的条目：直接给一条流地址时，m3u 里每个分片都会被
+        # 当成 Unknown，这种要按单条流处理，用 zb.txt 里的名称当频道名。
+        named = [e for e in entries if str(e.get("channel") or "").strip() not in ("", "Unknown")]
+        if not named and _looks_like_single_stream(content, file_path):
+            entries = [{"channel": source_name, "url": file_path, "source_group_title": None}]
+            print(f"  [单条流] {source_name} -> 当频道「{source_name}」处理")
+        else:
+            entries = named
+
+    print(f"  [源可用] {source_name or ''} {file_path} -> {len(entries)} 条")
+    return entries, {
+        "url": file_path,
+        "name": source_name,
+        "ok": True,
+        "reason": "ok",
+        "entries": len(entries),
+    }
 
 
 
@@ -1374,6 +1506,29 @@ async def main(file_urls, cctv_channel_file, province_channel_files):
     """主函数处理多个文件：抓源 -> 全局去重 -> 两阶段验真 -> 多源选优 -> 输出"""
     started_at = time.time()
 
+    # 源既可以是纯地址字符串，也可以是 zb.txt 里的 {"name","url"}
+    sources: List[Dict[str, str]] = []
+    seen_urls: Set[str] = set()
+    for item in file_urls:
+        if isinstance(item, dict):
+            url = str(item.get("url") or "").strip()
+            name = str(item.get("name") or "").strip()
+        else:
+            url = str(item or "").strip()
+            name = ""
+        if not url or not is_http_url(url):
+            continue
+        key = url.rstrip("/")
+        if key in seen_urls:
+            continue
+        seen_urls.add(key)
+        sources.append({"name": name or _guess_source_name(url), "url": url})
+
+    if not sources:
+        print("没有可用的源地址，本轮不采集。")
+        return 1
+    print(f"本轮源清单：{len(sources)} 个")
+
     # 加载 CCTV 频道列表与省份频道列表
     cctv_channels = load_cctv_channels(cctv_channel_file)
     province_channels = load_province_channels(province_channel_files)
@@ -1400,15 +1555,22 @@ async def main(file_urls, cctv_channel_file, province_channel_files):
 
         # 并发拉取所有源（单个源挂掉不影响其它源）
         fetch_tasks = [
-            read_and_test_file(session, u, is_m3u=u.endswith(('.m3u', '.m3u8')))
-            for u in file_urls
+            read_and_test_file(
+                session,
+                s["url"],
+                is_m3u=urlparse(s["url"]).path.lower().endswith((".m3u", ".m3u8")),
+                source_name=s["name"],
+            )
+            for s in sources
         ]
         fetched = await asyncio.gather(*fetch_tasks, return_exceptions=True)
-        for file_url, item in zip(file_urls, fetched):
+        for src, item in zip(sources, fetched):
             if isinstance(item, Exception):
                 reason = type(item).__name__
-                print(f"  [源不可用] {file_url} -> {reason}")
-                source_stats.append({"url": file_url, "ok": False, "reason": reason, "entries": 0})
+                print(f"  [源不可用] {src['name']} {src['url']} -> {reason}")
+                source_stats.append(
+                    {"url": src["url"], "name": src["name"], "ok": False, "reason": reason, "entries": 0}
+                )
                 continue
             entries, stat = item
             all_entries.extend(entries)
@@ -1485,27 +1647,16 @@ async def main(file_urls, cctv_channel_file, province_channel_files):
 
 
 if __name__ == "__main__":
-    # IPTV 文件 URL（您可以添加自己的文件 URL 列表）
-    file_urls = [
-        "https://tzdr.com/iptv.txt",
-        "https://live.kilvn.com/iptv.m3u",
-        "https://m3u.ibert.me/txt/fmml_itv.txt",
-        "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-        "http://175.178.251.183:6689/live.m3u",
-        "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
-        "https://m3u.ibert.me/ycl_iptv.m3u",
-        "https://tv.iill.top/m3u/Gather",
-        "https://live.zbds.org/tv/iptv4.m3u",
-        "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/IPTV.m3u",
-        "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-        "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
-        "https://raw.githubusercontent.com/zwc456baby/iptv_alive/refs/heads/master/live.m3u",
-        "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8"
-    ]
+    # 第一项：源清单来自仓库根目录 zb.txt（每行 `名称,源地址`）
+    # 增删源不用改代码：Actions → 添加直播源 → Run workflow 填名称和地址即可。
+    file_urls = load_zb_sources()
+    if not file_urls:
+        print("[zb.txt] 没有可用的源，退回内置默认清单（避免把线上列表清空）")
+        file_urls = [{"name": _guess_source_name(u), "url": u} for u in DEFAULT_SOURCES]
 
     # 额外源：用环境变量 EXTRA_SOURCES 追加（逗号分隔），方便临时加源不用改代码
     extra = [u.strip() for u in _env("EXTRA_SOURCES").split(",") if u.strip()]
-    file_urls.extend(extra)
+    file_urls.extend({"name": _guess_source_name(u), "url": u} for u in extra)
 
     # CCTV 频道文件（例如 IPTV/CCTV.txt）
     cctv_channel_file = "IPTV/CCTV.txt"

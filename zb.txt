@@ -1,5 +1,24 @@
-http://luobuqingcai.hostingem.ru/zb/juhe29.txt
-https://raw.githubusercontent.com/xJEYDAin/iptv/main/output/all_merged.m3u
-https://raw.githubusercontent.com/JE668/m3u-checker-max/refs/heads/main/output/live.m3u
-https://gitee.com/main-stream/tv/raw/master/BOSS.json
+# 直播源清单（采集流水线的唯一入口）
+# 每行一个源，格式：名称,视频源链接
+# 名称只用来在日志/报告里区分源；如果填的是单条流地址（m3u8/flv/ts/mp4），名称会直接当频道名。
+# 增源：Actions → 添加直播源（写入 zb.txt）→ Run workflow，填名称和地址，会自动追加到这里。
+# 也可以直接编辑本文件；空行和 # 开头的行会被忽略，同一地址只认第一条。
 
+萝北青菜聚合,http://luobuqingcai.hostingem.ru/zb/juhe29.txt
+xJEYDAin聚合,https://raw.githubusercontent.com/xJEYDAin/iptv/main/output/all_merged.m3u
+JE668-m3u-checker,https://raw.githubusercontent.com/JE668/m3u-checker-max/refs/heads/main/output/live.m3u
+Gitee-main-stream,https://gitee.com/main-stream/tv/raw/master/BOSS.json
+tzdr,https://tzdr.com/iptv.txt
+kilvn,https://live.kilvn.com/iptv.m3u
+fmml_itv,https://m3u.ibert.me/txt/fmml_itv.txt
+vbskycn,https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u
+175.178.251.183,http://175.178.251.183:6689/live.m3u
+suxuang-myIPTV,https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u
+ycl_iptv,https://m3u.ibert.me/ycl_iptv.m3u
+tv.iill.top,https://tv.iill.top/m3u/Gather
+live.zbds.org,https://live.zbds.org/tv/iptv4.m3u
+YueChan-Live,https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/IPTV.m3u
+Kimentanm-aptv,https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+BurningC4-Chinese-IPTV,https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
+zwc456baby-iptv_alive,https://raw.githubusercontent.com/zwc456baby/iptv_alive/refs/heads/master/live.m3u
+hujingguang-ChinaIPTV,https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8

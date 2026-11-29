@@ -1,0 +1,105 @@
+name: 添加直播源（写入 zb.txt）
+
+# 手动触发：填「名称」和「视频源链接」，自动追加到仓库根目录 zb.txt，
+# 格式一行一个源：名称,视频源链接
+# 采集流水线（IPTV 采集+验真）每轮会直接读 zb.txt 里的源，不用再改代码。
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: '源名称（写进 zb.txt 用来区分源；填单条流地址时也会当频道名）'
+        required: true
+      url:
+        description: '视频源链接（txt / m3u / m3u8 列表，或单条 m3u8/flv/ts/mp4 流）'
+        required: true
+      run_now:
+        description: '写入后立即跑一轮采集验真'
+        required: false
+        type: choice
+        options:
+          - 'yes'
+          - 'no'
+        default: 'yes'
+
+permissions:
+  contents: write
+  actions: write
+
+env:
+  TZ: Asia/Shanghai
+
+jobs:
+  add-source:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: zb-add-source
+      cancel-in-progress: false
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 探测源地址（只做提示，不拦）
+        env:
+          ZB_URL: ${{ github.event.inputs.url }}
+        run: |
+          set +e
+          code=$(curl -s -o /dev/null -w '%{http_code}' -L --max-time 20 -A 'VLC/3.0.20' "$ZB_URL")
+          ctype=$(curl -s -o /dev/null -w '%{content_type}' -L --max-time 20 -A 'VLC/3.0.20' "$ZB_URL")
+          echo "HTTP $code，Content-Type: $ctype"
+          if [ "$code" != "200" ]; then
+            echo "::warning::这个地址当前返回 $code，先写进去也行，验真那一步会判掉它"
+          fi
+          exit 0
+
+      - name: 写入 zb.txt
+        env:
+          ZB_NAME: ${{ github.event.inputs.name }}
+          ZB_URL: ${{ github.event.inputs.url }}
+        run: |
+          python3 scripts/add_zb_source.py --name "$ZB_NAME" --url "$ZB_URL" --file zb.txt
+          echo "---- zb.txt 现有条目 ----"
+          grep -v '^#' zb.txt | grep -v '^$' || true
+
+      - name: Commit and push (with retry)
+        id: push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add zb.txt
+          if git diff --cached --quiet; then
+            echo "zb.txt 没有变化（该地址已在清单里），不提交"
+            echo "changed=false" >> $GITHUB_OUTPUT
+            exit 0
+          fi
+
+          git commit -m "添加直播源：${{ github.event.inputs.name }}"
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "PUSH_OK（第 $i 次）"
+              echo "changed=true" >> $GITHUB_OUTPUT
+              exit 0
+            fi
+            echo "推送冲突，第 $i 次：先同步远端再重推"
+            git fetch origin main
+            git merge -X ours --no-edit origin/main || true
+            sleep $((i * 3))
+          done
+          echo "PUSH_FAILED：三次重试仍未推上去"
+          exit 1
+
+      - name: 立即跑一轮采集
+        if: ${{ github.event.inputs.run_now == 'yes' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run iptv-merged.yml --ref main || echo "触发失败，按每 4 小时的定时任务跑也一样"
