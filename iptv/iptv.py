@@ -1209,6 +1209,9 @@ async def test_stream(session: aiohttp.ClientSession, semaphore: asyncio.Semapho
     use_range = True
 
     async with semaphore:
+        # 计时从拿到并发位开始：排在队列里的等待时间不能算进单条源的探测预算，
+        # 否则源清单一多，后面的条目还没探测就被当成超时判死（会大面积误杀）。
+        started = time.time()
         for attempt in range(PROBE["retries"] + 1):
             if time.time() - started > PROBE["sec_cap"]:
                 return "dead", None, "超时(%s)" % last
