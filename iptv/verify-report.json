@@ -1,64 +1,59 @@
 {
-  "total": 293,
-  "alive": 240,
-  "dead": 53,
-  "ratio": 0.8191,
+  "total": 275,
+  "alive": 247,
+  "dead": 28,
+  "ratio": 0.8982,
   "protected": false,
   "ffprobe": {
     "enabled": true,
-    "checked": 271,
-    "passed": 271,
+    "checked": 261,
+    "passed": 261,
     "dropped": 0,
     "skipped": 0,
     "protected": false,
     "resolutions": {
-      "1920x1080": 98,
-      "1280x720": 81,
-      "960x540": 1,
-      "3840x2160": 3,
+      "1920x1080": 91,
+      "1280x720": 69,
+      "3840x2160": 2,
       "320x240": 10,
-      "720x576": 22,
+      "720x576": 21,
+      "1024x576": 3,
       "1024x768": 2,
       "640x360": 3,
-      "720x540": 1,
       "1280x692": 2,
       "1920x1040": 1,
       "1280x688": 1,
-      "1024x576": 2,
       "1280x704": 1,
-      "1920x758": 1,
       "852x480": 1,
+      "1920x758": 1,
       "1280x714": 1,
       "640x480": 6,
       "640x432": 1,
-      "640x496": 1,
       "1024x554": 1,
-      "982x720": 12,
-      "786x576": 2,
-      "768x576": 1,
+      "640x496": 1,
       "960x720": 2,
-      "1274x670": 1,
       "1920x960": 1,
+      "720x400": 1,
+      "1274x670": 1,
       "1078x606": 1,
       "1920x1072": 1,
-      "720x400": 1,
-      "624x480": 1,
       "848x476": 1,
+      "624x480": 1,
       "640x464": 1,
       "1280x640": 1
     }
   },
   "live": {
     "enabled": true,
-    "checked": 103,
-    "passed": 72,
-    "dropped": 31,
-    "skipped": 168,
+    "checked": 85,
+    "passed": 71,
+    "dropped": 14,
+    "skipped": 176,
     "suspicious": 0,
     "protected": false
   },
   "merge": {
-    "dropped_names": 27,
+    "dropped_names": 12,
     "crossed": 0,
     "multi_name": [
       {
@@ -77,6 +72,15 @@
         ],
         "url": "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
         "reason": "地址语言不符"
+      },
+      {
+        "kept": "浙江经济生活",
+        "dropped": [
+          "浙江经济",
+          "浙江经视"
+        ],
+        "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+        "reason": "同台异名"
       },
       {
         "kept": "南国都市4K",
@@ -119,14 +123,6 @@
         "reason": "同台异名"
       },
       {
-        "kept": "浙江公共新闻",
-        "dropped": [
-          "浙江新闻"
-        ],
-        "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-        "reason": "同台异名"
-      },
-      {
         "kept": "浙江民生休闲",
         "dropped": [
           "浙江民生"
@@ -140,134 +136,6 @@
           "萧山综合"
         ],
         "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "1993年春晚",
-        "dropped": [
-          "春晚1993"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYwODJfMF8z_b_B647d10e431b4cc5e48e6c77347d69021.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "1994年春晚",
-        "dropped": [
-          "春晚1994"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYxMjNfMF8z_b_B3dde97f36273f04403d4dc5eec611a35.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "1995年春晚",
-        "dropped": [
-          "春晚1995"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQwNzVfMF8z_b_B811c0dec6b9a3d3074a18522c185010a.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "1996年春晚",
-        "dropped": [
-          "春晚1996"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYxNTJfMF8z_b_Bd841eae10ab1c9955ef55fbedfae6c45.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "2000年春晚",
-        "dropped": [
-          "春晚2000"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxMTNfMF8z_b_Bdddf4e7ef0ff6cfd477857bb40e78419.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "2001年春晚",
-        "dropped": [
-          "春晚2001"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMDFfMF8z_b_B70592cb7c4054e9cabb675e849bbf4bd.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "2002年春晚",
-        "dropped": [
-          "春晚2002"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxNDdfMF8z_b_Ba6271d10b7e6cfae83759033a091f257.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "2003年春晚",
-        "dropped": [
-          "春晚2003"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/14/23/BMjAyMzAxMTQyMzQxNDdfNDAzMDAxOTlfOTM2MTU0MTk1NDFfMF8z_b_B182749d2cd2ea9323639254af385f24b.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "2004年春晚",
-        "dropped": [
-          "春晚2004"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxOTVfMF8z_b_B86c4430b82ff5a7f4e8132f6ee558536.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "2005年春晚",
-        "dropped": [
-          "春晚2005"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMzhfMF8z_b_B35ad7cc86aec8fc9e5ddfb31fc7bed63.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "2006年春晚",
-        "dropped": [
-          "春晚2006"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyNzlfMF8z_b_Bbc3703fc331dc994c50859c19aad28ff.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "2007年春晚",
-        "dropped": [
-          "春晚2007"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzMjNfMF8z_b_B00b069c7899976459ceeaa99353dfefe.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "2009年春晚",
-        "dropped": [
-          "春晚2009"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzOTBfMF8z_b_B29a36a85e0277f6c2a1f033ef7c10708.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "2010年春晚",
-        "dropped": [
-          "春晚2010"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ0MjlfMF8z_b_B8818807a00eed329a69fb494f405bd43.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "2013年春晚",
-        "dropped": [
-          "春晚2013"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ1NjNfMF8z_b_B4fea55408dca4471a68a963ae096be59.mp4",
-        "reason": "同台异名"
-      },
-      {
-        "kept": "2014年春晚",
-        "dropped": [
-          "春晚2014"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTNfNDAzMDAxOTlfOTI4OTY2ODAzNjlfMF8z_b_Bdee65c77f9e7b2120a185c919dad81d2.mp4",
         "reason": "同台异名"
       }
     ],
@@ -298,11 +166,10 @@
       },
       {
         "names": [
-          "浙江经济",
-          "浙江经济生活",
-          "浙江经视"
+          "浙江公共新闻",
+          "浙江新闻"
         ],
-        "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+        "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
         "kept": ""
       },
       {
@@ -320,20 +187,17 @@
         ],
         "url": "https://stream.hrbtv.net/zxpd/sd/live.m3u8",
         "kept": ""
-      },
-      {
-        "names": [
-          "2018年春晚",
-          "2019年春晚",
-          "春晚2018",
-          "春晚2019"
-        ],
-        "url": "https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTRfNDAzMDAxOTlfOTI4OTY2ODE2MTBfMF8z_b_B11a778e34390a21de42d407e94f45b91.mp4",
-        "kept": ""
       }
     ]
   },
   "items": [
+    {
+      "name": "CCTV3",
+      "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "group": "央视频道",
+      "ok": true,
+      "reason": "ok"
+    },
     {
       "name": "CCTV13",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
@@ -363,22 +227,8 @@
       "reason": "ok"
     },
     {
-      "name": "CGTN英语",
-      "url": "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8",
-      "group": "央视频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "CGTN西语",
       "url": "https://0472.org/hls/cgtnx.m3u8",
-      "group": "央视频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "CGTN记录",
-      "url": "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8",
       "group": "央视频道",
       "ok": true,
       "reason": "ok"
@@ -419,8 +269,15 @@
       "reason": "ok"
     },
     {
-      "name": "河北卫视",
-      "url": "http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8",
+      "name": "天津卫视",
+      "url": "http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "group": "卫视频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "name": "江西卫视",
+      "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
       "group": "卫视频道",
       "ok": true,
       "reason": "ok"
@@ -435,13 +292,6 @@
     {
       "name": "湖南卫视",
       "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-      "group": "卫视频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "湖南卫视4K",
-      "url": "http://8.138.7.223/tv/api.php?id=hnws4k",
       "group": "卫视频道",
       "ok": true,
       "reason": "ok"
@@ -657,6 +507,13 @@
       "reason": "ok"
     },
     {
+      "name": "金川乡村",
+      "url": "http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd",
+      "group": "四川频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
       "name": "金川新闻综合",
       "url": "http://139.203.180.9:90/live/zhxw.m3u8",
       "group": "四川频道",
@@ -674,13 +531,6 @@
       "name": "青川综合",
       "url": "http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8",
       "group": "四川频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "晋江电视台",
-      "url": "http://stream.jinjiang.tv/1/sd/live.m3u8?zfud",
-      "group": "宁夏频道",
       "ok": true,
       "reason": "ok"
     },
@@ -721,6 +571,13 @@
     },
     {
       "name": "浙江经济生活",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "group": "安徽频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "name": "浙江经济生活",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
       "group": "安徽频道",
       "ok": true,
@@ -734,8 +591,43 @@
       "reason": "ok"
     },
     {
+      "name": "万荣综合",
+      "url": "http://60.222.246.220:19433/hls1.m3u8",
+      "group": "山西频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "name": "古县综合",
+      "url": "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd",
+      "group": "山西频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
       "name": "太谷新闻综合",
       "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0",
+      "group": "山西频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "name": "定襄综合",
+      "url": "http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8?zshanxd",
+      "group": "山西频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "name": "平遥新闻综合",
+      "url": "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd",
+      "group": "山西频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "name": "怀仁综合",
+      "url": "https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8",
       "group": "山西频道",
       "ok": true,
       "reason": "ok"
@@ -778,13 +670,6 @@
     {
       "name": "南宁影视娱乐",
       "url": "http://hls.nntv.cn/nnlive/YSYL_244.m3u8",
-      "group": "广西频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "来宾综合",
-      "url": "http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8",
       "group": "广西频道",
       "ok": true,
       "reason": "ok"
@@ -888,13 +773,6 @@
       "reason": "ok"
     },
     {
-      "name": "苏州4K",
-      "url": "https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8",
-      "group": "江苏频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "苏州文化生活",
       "url": "https://live-auth.51kandianshi.com/szgd/csztv3.m3u8",
       "group": "江苏频道",
@@ -923,6 +801,20 @@
       "reason": "ok"
     },
     {
+      "name": "镇江新闻综合",
+      "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8",
+      "group": "江苏频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "name": "任丘综合",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8",
+      "group": "河北频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
       "name": "兴隆综合",
       "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
       "group": "河北频道",
@@ -939,13 +831,6 @@
     {
       "name": "昌黎综合",
       "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8",
-      "group": "河北频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "河北4K",
-      "url": "https://event.pull.hebtv.com:443/live/live101.m3u8",
       "group": "河北频道",
       "ok": true,
       "reason": "ok"
@@ -1245,13 +1130,6 @@
       "reason": "ok"
     },
     {
-      "name": "浙江公共新闻",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-      "group": "浙江频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "浙江新闻",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8",
       "group": "浙江频道",
@@ -1289,6 +1167,27 @@
     {
       "name": "海宁新闻综合",
       "url": "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8",
+      "group": "浙江频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "name": "湖州公共民生",
+      "url": "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e",
+      "group": "浙江频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "name": "湖州文化娱乐",
+      "url": "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887",
+      "group": "浙江频道",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "name": "湖州新闻综合",
+      "url": "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865",
       "group": "浙江频道",
       "ok": true,
       "reason": "ok"
@@ -1791,6 +1690,13 @@
       "reason": "ok"
     },
     {
+      "name": "海绵宝宝",
+      "url": "https://live.metshop.top/douyu/3949681",
+      "group": "少儿动漫",
+      "ok": true,
+      "reason": "ok"
+    },
+    {
       "name": "韩国EBS少儿",
       "url": "http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8",
       "group": "少儿动漫",
@@ -2015,13 +1921,6 @@
       "reason": "ok"
     },
     {
-      "name": "CCTV3",
-      "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "group": "央视频道",
-      "ok": false,
-      "reason": "子列表/分片不可用(HTTP 404)"
-    },
-    {
       "name": "CCTV17",
       "url": "https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
       "group": "央视频道",
@@ -2064,25 +1963,11 @@
       "reason": "点播文件冒充直播(时长 0:00:07)"
     },
     {
-      "name": "吉林卫视",
-      "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "group": "卫视频道",
-      "ok": false,
-      "reason": "子列表/分片不可用(HTTP 404)"
-    },
-    {
       "name": "四川卫视",
       "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
       "group": "卫视频道",
       "ok": false,
       "reason": "点播文件冒充直播(时长 0:00:07)"
-    },
-    {
-      "name": "天津卫视",
-      "url": "http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "group": "卫视频道",
-      "ok": false,
-      "reason": "子列表/分片不可用(HTTP 404)"
     },
     {
       "name": "宁夏卫视",
@@ -2152,14 +2037,14 @@
       "url": "http://live.spccmc.com:90/live/spxwzh.m3u8",
       "group": "四川频道",
       "ok": false,
-      "reason": "子列表/分片不可用(HTTP 404)"
+      "reason": "子列表/分片不可用(连接失败)"
     },
     {
-      "name": "金川乡村",
-      "url": "http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd",
-      "group": "四川频道",
+      "name": "晋江电视台",
+      "url": "http://stream.jinjiang.tv/1/sd/live.m3u8?zfud",
+      "group": "宁夏频道",
       "ok": false,
-      "reason": "子列表/分片不可用(HTTP 404)"
+      "reason": "子列表/分片不可用(超时)"
     },
     {
       "name": "固镇新闻",
@@ -2167,20 +2052,6 @@
       "group": "安徽频道",
       "ok": false,
       "reason": "子列表/分片不可用(HTTP 404)"
-    },
-    {
-      "name": "万荣综合",
-      "url": "http://60.222.246.220:19433/hls1.m3u8",
-      "group": "山西频道",
-      "ok": false,
-      "reason": "子列表/分片不可用(HTTP 404)"
-    },
-    {
-      "name": "古县综合",
-      "url": "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd",
-      "group": "山西频道",
-      "ok": false,
-      "reason": "超时"
     },
     {
       "name": "南宁都市生活",
@@ -2204,32 +2075,11 @@
       "reason": "子列表/分片不可用(HTTP 404)"
     },
     {
-      "name": "湖州公共民生",
-      "url": "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e",
+      "name": "松阳综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed?",
       "group": "浙江频道",
       "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "湖州文化娱乐",
-      "url": "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887",
-      "group": "浙江频道",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "湖州新闻综合",
-      "url": "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865",
-      "group": "浙江频道",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "江夏新闻综合",
-      "url": "http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd",
-      "group": "湖北频道",
-      "ok": false,
-      "reason": "子列表/分片不可用(HTTP 404)"
+      "reason": "子列表/分片不可用(响应过大(>8MB))"
     },
     {
       "name": "福建公共",
@@ -2260,130 +2110,11 @@
       "reason": "子列表/分片不可用(HTTP 404)"
     },
     {
-      "name": "海绵宝宝",
-      "url": "https://live.metshop.top/douyu/3949681",
-      "group": "少儿动漫",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 0:02:14)"
-    },
-    {
       "name": "风云音乐",
       "url": "https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
       "group": "音乐频道",
       "ok": false,
       "reason": "点播文件冒充直播(时长 0:00:07)"
-    },
-    {
-      "name": "1993年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYwODJfMF8z_b_B647d10e431b4cc5e48e6c77347d69021.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 3:28:54)"
-    },
-    {
-      "name": "1994年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYxMjNfMF8z_b_B3dde97f36273f04403d4dc5eec611a35.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 4:02:25)"
-    },
-    {
-      "name": "1995年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQwNzVfMF8z_b_B811c0dec6b9a3d3074a18522c185010a.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 3:45:25)"
-    },
-    {
-      "name": "1996年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYxNTJfMF8z_b_Bd841eae10ab1c9955ef55fbedfae6c45.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 3:30:43)"
-    },
-    {
-      "name": "2000年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxMTNfMF8z_b_Bdddf4e7ef0ff6cfd477857bb40e78419.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 2:44:28)"
-    },
-    {
-      "name": "2001年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMDFfMF8z_b_B70592cb7c4054e9cabb675e849bbf4bd.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 3:20:51)"
-    },
-    {
-      "name": "2002年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxNDdfMF8z_b_Ba6271d10b7e6cfae83759033a091f257.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 2:52:25)"
-    },
-    {
-      "name": "2003年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/14/23/BMjAyMzAxMTQyMzQxNDdfNDAzMDAxOTlfOTM2MTU0MTk1NDFfMF8z_b_B182749d2cd2ea9323639254af385f24b.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 3:16:40)"
-    },
-    {
-      "name": "2004年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxOTVfMF8z_b_B86c4430b82ff5a7f4e8132f6ee558536.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 3:11:01)"
-    },
-    {
-      "name": "2005年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMzhfMF8z_b_B35ad7cc86aec8fc9e5ddfb31fc7bed63.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 1:16:45)"
-    },
-    {
-      "name": "2006年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyNzlfMF8z_b_Bbc3703fc331dc994c50859c19aad28ff.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 3:16:43)"
-    },
-    {
-      "name": "2007年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzMjNfMF8z_b_B00b069c7899976459ceeaa99353dfefe.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 2:59:47)"
-    },
-    {
-      "name": "2009年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzOTBfMF8z_b_B29a36a85e0277f6c2a1f033ef7c10708.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 3:28:31)"
-    },
-    {
-      "name": "2010年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ0MjlfMF8z_b_B8818807a00eed329a69fb494f405bd43.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 2:54:27)"
-    },
-    {
-      "name": "2013年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ1NjNfMF8z_b_B4fea55408dca4471a68a963ae096be59.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 3:39:44)"
-    },
-    {
-      "name": "2014年春晚",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTNfNDAzMDAxOTlfOTI4OTY2ODAzNjlfMF8z_b_Bdee65c77f9e7b2120a185c919dad81d2.mp4",
-      "group": "其他频道",
-      "ok": false,
-      "reason": "点播文件冒充直播(时长 3:41:17)"
     }
   ]
 }
