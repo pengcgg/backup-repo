@@ -149,6 +149,8 @@ LIVE_HLS_ENDLIST = env("LIVE_HLS_ENDLIST", "0") not in ("0", "false", "False", "
 # 同址归并 / 串台纠正
 NAME_DEDUPE = env("NAME_DEDUPE", "1") not in ("0", "false", "False", "no")
 NAME_LANG_FIX = env("NAME_LANG_FIX", "1") not in ("0", "false", "False", "no")
+# 不同台共用一个地址时：0=整条丢弃（默认，避免串台）；1=保留第一个名字（不丢频道）
+NAME_CONFLICT_KEEP = env("NAME_CONFLICT_KEEP", "0") not in ("0", "false", "False", "no")
 
 # ------------------------------------------------------------------ 工具
 
@@ -480,6 +482,12 @@ def same_station(name_a, name_b):
         return True
     if a == b:
         return True
+    # "1993年春晚" 和 "春晚1993" 是同一条目的两种写法：字一样，只是顺序/个别虚字不同
+    filler = set("年·・-—_ ")
+    bag_a = sorted(c for c in a if c not in filler)
+    bag_b = sorted(c for c in b if c not in filler)
+    if bag_a == bag_b:
+        return True
     return a.startswith(b) or b.startswith(a)
 
 
@@ -614,12 +622,18 @@ def merge_items(*groups):
             same = all(same_station(distinct_names[0], n) for n in distinct_names[1:])
             if not same:
                 # 两个不同的台共用一个地址 = 必定有一个名字是错的（串台）。
-                # 谁对谁错无法从数据里判定，整条丢掉比留着继续串台强。
+                # 谁对谁错无法从数据里判定：默认整条丢掉，比留着继续串台强；
+                # NAME_CONFLICT_KEEP=1 时改成保留第一个名字（不丢频道，但可能串台）。
                 MERGE_STATS["conflicts"].append({
                     "names": distinct_names, "url": best_url,
+                    "kept": pick_name(distinct_names, best_url) if NAME_CONFLICT_KEEP else "",
                 })
-                continue
-            pending_alias = distinct_names
+                if not NAME_CONFLICT_KEEP:
+                    continue
+                # 保留模式：只留选中的那个名字继续发布
+                distinct_names = [MERGE_STATS["conflicts"][-1]["kept"]]
+            else:
+                pending_alias = distinct_names
 
         name = pick_name(distinct_names, best_url) if distinct_names else ""
         if not name:

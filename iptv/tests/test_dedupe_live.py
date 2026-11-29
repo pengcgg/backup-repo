@@ -66,6 +66,8 @@ def test_merge_conflict():
           cs.same_station("浙江经济", "浙江经济生活"))
     check("同台判断：沐川综合 / 营山电视台 不是同一家台",
           not cs.same_station("沐川综合", "营山电视台"))
+    check("同台判断：1993年春晚 / 春晚1993 是同一条目的两种写法",
+          cs.same_station("1993年春晚", "春晚1993"))
 
     txt = (
         "地方台,#genre#\n"
@@ -79,6 +81,16 @@ def test_merge_conflict():
     check("归并：不同台共用地址的整条丢弃", names == ["浙江经济生活"], str(names))
     check("归并：丢弃记录进报告", len(cs.MERGE_STATS["conflicts"]) == 1,
           str(cs.MERGE_STATS["conflicts"]))
+
+    # NAME_CONFLICT_KEEP=1 时改成保留一个名字（不丢频道，可能串台）
+    keep_txt = "地方台,#genre#\n东方卫视,http://a.com/x.m3u8\n新纪实,http://a.com/x.m3u8\n"
+    cs.NAME_CONFLICT_KEEP = True
+    try:
+        kept = cs.merge_items(cs.parse_txt(keep_txt))
+    finally:
+        cs.NAME_CONFLICT_KEEP = False
+    check("归并：保留模式下冲突条目仍发布（名字二选一）",
+          len(kept) == 1 and kept[0].name == "东方卫视", str([i.name for i in kept]))
 
 
 def test_crossed():

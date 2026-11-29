@@ -45,6 +45,7 @@ env:
   # 同址归并 / 串台纠正
   NAME_DEDUPE: '1'            # 同一个流地址只挂一个频道名
   NAME_LANG_FIX: '1'          # 频道名语言和地址语言冲突时按地址纠正
+  NAME_CONFLICT_KEEP: '0'     # 不同台共用同一地址时：0=整条丢弃，1=保留一个名字
 
 jobs:
   scrape-and-update:
