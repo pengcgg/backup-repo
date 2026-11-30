@@ -38,10 +38,8 @@ CCTV1,http://17782331118.top:8188/rtp/235.254.199.51:7980
 猫和老鼠,http://cfss.cc/cdn/huya/11352879.flv
 不良人,http://cfss.cc/cdn/huya/30080218.flv
 哪吒传奇,http://cfss.cc/cdn/huya/26355782.flv
-Q版三国,http://cfss.cc/cdn/huya/29465871.flv
 瑞克莫迪,http://cfss.cc/cdn/huya/29982655.flv
 总动员电影,http://cfss.cc/cdn/huya/30080256.flv
-蜡笔小新1,http://cfss.cc/cdn/huya/11352970.flv
 柯南,http://cfss.cc/cdn/huya/30080148.flv
 四驱兄弟,http://cfss.cc/cdn/huya/11352922.flv
 龙叔,http://cfss.cc/cdn/huya/11352946.flv
@@ -227,9 +225,7 @@ YY轮播17,http://8.155.43.98:35455/yy/1382745088
 💫电影频道_520,#genre#
 经典女神频道,http://222.186.39.21:35466/huya/11352909
 搞笑恐怖频道,http://cfss.cc/cdn/huya/11601960.flv
-古墓系列频道,http://222.186.39.21:35466/huya/11352913
 国产悬疑频道,http://cfss.cc/cdn/huya/11342395.flv
-快意江湖频道,http://222.186.39.21:35466/huya/11342435
 梦华录轮播,http://222.186.39.21:35466/huya/11336590
 乡村爱情,http://cfss.cc/cdn/huya/30080255.flv
 
@@ -274,9 +270,6 @@ BBC地球无限,http://8.155.43.98:35455/yy/1382735625
 荒野垂钓,http://8.155.43.98:35455/yy/1382745111
 海洋幻梦泰剧,http://8.155.43.98:35455/yy/1382749889
 未来中国,http://8.155.43.98:35455/yy/1354932429
-
-💫临时频道_520,#genre#
-天映经典,http://cdn3.123.rr.kg/stream/live/ccm/
 
 💫老电影,#genre#
 地雷战,http://newcntv.qcloudcdn.com/asp/hls/2000/0303000a/3/default/a90c788a458e40508615d711b8aae1af/2000.m3u8#http://bktv.shizidianshi.xin:929/TV189/189.php?id=C43600015
@@ -438,21 +431,10 @@ BesTV4K电影,http://800128.xyz:62888/rtp/233.18.204.169:5140
 浙江国际,http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
 浙江国际,http://ali-xwl.cztv.com/live/channel10720Plxw.m3u8
 嵊州综合,http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
-象山综合,http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
-新昌综合,http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
 平湖新闻综合,http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8
-平湖民生休闲,http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8
-青田电视台,http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
 余姚新闻综合,http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
-萧山生活,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
-上虞新闻综合,http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
-上虞文化影视,http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 普陀电视台,http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
-庆元电视台,http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
-东阳影视生活,http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
 兰溪新闻综合,http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
-缙云新闻综合,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
-龙泉电视台,http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
 
 💫江苏地区,#genre#
 南京新闻综合,http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
@@ -530,7 +512,6 @@ tvbs,http://61.221.215.25:8800/hls/9/index.m3u8
 电影_黑帮斗争,http://cfss.cc/cdn/huya/11342419.flv
 电影_喜乐影院,http://cfss.cc/cdn/huya/21059580.flv
 丧尸来啦,http://cfss.cc/cdn/huya/11342422.flv
-si神来了,http://cfss.cc/cdn/huya/11352903.flv
 诺兰,http://cfss.cc/cdn/huya/30080257.flv
 情人节,http://cfss.cc/cdn/huya/11352915.flv
 女神系列,http://cfss.cc/cdn/huya/11336571.flv
@@ -585,7 +566,6 @@ CCTV16,https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8
 黑龙江卫视,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 内蒙古卫视,https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 深圳卫视,http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
-延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 
 🌐电影经典,#genre#
@@ -1183,11 +1163,9 @@ Extrema TV (720p),http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 宁波余姚生活,http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 金华武义,http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
 衢州开化国家公园,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
-衢州开化综合,http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8
 衢州衢江综合,http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
 丽水遂昌综合,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
 丽水云和综合,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
-萧山综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan3/720p.m3u8
 余杭综合,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
 余杭平安,http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8
 诸暨新闻,http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
@@ -1196,7 +1174,6 @@ Extrema TV (720p),http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 洞头综合,http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8
 文成综合,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
 永嘉新闻,http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8
-文成二套,http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8
 舟山嵊泗综合,http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
 苍南新闻综合,http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed
 缙云综合频道,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed
@@ -1220,8 +1197,6 @@ Extrema TV (720p),http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 田电视台,http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed
 文成综合频道,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed
 萧山生活频道,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
-萧山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
-永嘉新闻综合,http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8?zzhed
 余杭综合频道,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed
 云和新闻综合,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed
 诸暨新闻综合,http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed#EXTINF:-1%20group-title=%22%E2%80%A2%E9%9F%B3%E4%B9%90%22%E9%9F%B3%E4%B9%90%E7%9F%B3%E6%A6%B4

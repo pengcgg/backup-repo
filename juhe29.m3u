@@ -69,14 +69,10 @@ http://cfss.cc/cdn/huya/11352879.flv
 http://cfss.cc/cdn/huya/30080218.flv
 #EXTINF:-1 tvg-name="哪吒传奇" group-title="💫少儿频道",哪吒传奇
 http://cfss.cc/cdn/huya/26355782.flv
-#EXTINF:-1 tvg-name="Q版三国" group-title="💫少儿频道",Q版三国
-http://cfss.cc/cdn/huya/29465871.flv
 #EXTINF:-1 tvg-name="瑞克莫迪" group-title="💫少儿频道",瑞克莫迪
 http://cfss.cc/cdn/huya/29982655.flv
 #EXTINF:-1 tvg-name="总动员电影" group-title="💫少儿频道",总动员电影
 http://cfss.cc/cdn/huya/30080256.flv
-#EXTINF:-1 tvg-name="蜡笔小新1" group-title="💫少儿频道",蜡笔小新1
-http://cfss.cc/cdn/huya/11352970.flv
 #EXTINF:-1 tvg-name="柯南" group-title="💫少儿频道",柯南
 http://cfss.cc/cdn/huya/30080148.flv
 #EXTINF:-1 tvg-name="四驱兄弟" group-title="💫少儿频道",四驱兄弟
@@ -423,12 +419,8 @@ http://cfss.cc/cdn/huya/21059585.flv
 http://222.186.39.21:35466/huya/11352909
 #EXTINF:-1 tvg-name="搞笑恐怖频道" group-title="💫电影频道_520",搞笑恐怖频道
 http://cfss.cc/cdn/huya/11601960.flv
-#EXTINF:-1 tvg-name="古墓系列频道" group-title="💫电影频道_520",古墓系列频道
-http://222.186.39.21:35466/huya/11352913
 #EXTINF:-1 tvg-name="国产悬疑频道" group-title="💫电影频道_520",国产悬疑频道
 http://cfss.cc/cdn/huya/11342395.flv
-#EXTINF:-1 tvg-name="快意江湖频道" group-title="💫电影频道_520",快意江湖频道
-http://222.186.39.21:35466/huya/11342435
 #EXTINF:-1 tvg-name="梦华录轮播" group-title="💫电影频道_520",梦华录轮播
 http://222.186.39.21:35466/huya/11336590
 #EXTINF:-1 tvg-name="乡村爱情" group-title="💫电影频道_520",乡村爱情
@@ -513,8 +505,6 @@ http://8.155.43.98:35455/yy/1382745111
 http://8.155.43.98:35455/yy/1382749889
 #EXTINF:-1 tvg-name="未来中国" group-title="💫综艺频道",未来中国
 http://8.155.43.98:35455/yy/1354932429
-#EXTINF:-1 tvg-name="天映经典" group-title="💫临时频道_520",天映经典
-http://cdn3.123.rr.kg/stream/live/ccm/
 #EXTINF:-1 tvg-name="地雷战" group-title="💫老电影",地雷战
 http://newcntv.qcloudcdn.com/asp/hls/2000/0303000a/3/default/a90c788a458e40508615d711b8aae1af/2000.m3u8#http://bktv.shizidianshi.xin:929/TV189/189.php?id=C43600015
 #EXTINF:-1 tvg-name="地道战" group-title="💫老电影",地道战
@@ -825,36 +815,14 @@ http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
 http://ali-xwl.cztv.com/live/channel10720Plxw.m3u8
 #EXTINF:-1 tvg-name="嵊州综合" group-title="💫浙江地区",嵊州综合
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
-#EXTINF:-1 tvg-name="象山综合" group-title="💫浙江地区",象山综合
-http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
-#EXTINF:-1 tvg-name="新昌综合" group-title="💫浙江地区",新昌综合
-http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
 #EXTINF:-1 tvg-name="平湖新闻综合" group-title="💫浙江地区",平湖新闻综合
 http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8
-#EXTINF:-1 tvg-name="平湖民生休闲" group-title="💫浙江地区",平湖民生休闲
-http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8
-#EXTINF:-1 tvg-name="青田电视台" group-title="💫浙江地区",青田电视台
-http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
 #EXTINF:-1 tvg-name="余姚新闻综合" group-title="💫浙江地区",余姚新闻综合
 http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
-#EXTINF:-1 tvg-name="萧山生活" group-title="💫浙江地区",萧山生活
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
-#EXTINF:-1 tvg-name="上虞新闻综合" group-title="💫浙江地区",上虞新闻综合
-http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
-#EXTINF:-1 tvg-name="上虞文化影视" group-title="💫浙江地区",上虞文化影视
-http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 tvg-name="普陀电视台" group-title="💫浙江地区",普陀电视台
 http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
-#EXTINF:-1 tvg-name="庆元电视台" group-title="💫浙江地区",庆元电视台
-http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
-#EXTINF:-1 tvg-name="东阳影视生活" group-title="💫浙江地区",东阳影视生活
-http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
 #EXTINF:-1 tvg-name="兰溪新闻综合" group-title="💫浙江地区",兰溪新闻综合
 http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
-#EXTINF:-1 tvg-name="缙云新闻综合" group-title="💫浙江地区",缙云新闻综合
-http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
-#EXTINF:-1 tvg-name="龙泉电视台" group-title="💫浙江地区",龙泉电视台
-http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
 #EXTINF:-1 tvg-name="南京新闻综合" group-title="💫江苏地区",南京新闻综合
 http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
 #EXTINF:-1 tvg-name="南京教科" group-title="💫江苏地区",南京教科
@@ -973,8 +941,6 @@ http://cfss.cc/cdn/huya/11342419.flv
 http://cfss.cc/cdn/huya/21059580.flv
 #EXTINF:-1 tvg-name="丧尸来啦" group-title="🌐明星剧场",丧尸来啦
 http://cfss.cc/cdn/huya/11342422.flv
-#EXTINF:-1 tvg-name="si神来了" group-title="🌐明星剧场",si神来了
-http://cfss.cc/cdn/huya/11352903.flv
 #EXTINF:-1 tvg-name="诺兰" group-title="🌐明星剧场",诺兰
 http://cfss.cc/cdn/huya/30080257.flv
 #EXTINF:-1 tvg-name="情人节" group-title="🌐明星剧场",情人节
@@ -1067,8 +1033,6 @@ http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" group-title="🌐卫视节目",深圳卫视
 http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
-#EXTINF:-1 tvg-name="延边卫视" group-title="🌐卫视节目",延边卫视
-http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="🌐卫视节目",浙江卫视
 http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 #EXTINF:-1 tvg-name="虎牙_警匪" group-title="🌐电影经典",虎牙_警匪
@@ -2227,16 +2191,12 @@ http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
 #EXTINF:-1 tvg-name="衢州开化国家公园" group-title="🌐浙江地方",衢州开化国家公园
 http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
-#EXTINF:-1 tvg-name="衢州开化综合" group-title="🌐浙江地方",衢州开化综合
-http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8
 #EXTINF:-1 tvg-name="衢州衢江综合" group-title="🌐浙江地方",衢州衢江综合
 http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
 #EXTINF:-1 tvg-name="丽水遂昌综合" group-title="🌐浙江地方",丽水遂昌综合
 http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
 #EXTINF:-1 tvg-name="丽水云和综合" group-title="🌐浙江地方",丽水云和综合
 http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
-#EXTINF:-1 tvg-name="萧山综合" group-title="🌐浙江地方",萧山综合
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan3/720p.m3u8
 #EXTINF:-1 tvg-name="余杭综合" group-title="🌐浙江地方",余杭综合
 http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
 #EXTINF:-1 tvg-name="余杭平安" group-title="🌐浙江地方",余杭平安
@@ -2253,8 +2213,6 @@ http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
 #EXTINF:-1 tvg-name="永嘉新闻" group-title="🌐浙江地方",永嘉新闻
 http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8
-#EXTINF:-1 tvg-name="文成二套" group-title="🌐浙江地方",文成二套
-http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8
 #EXTINF:-1 tvg-name="舟山嵊泗综合" group-title="🌐浙江地方",舟山嵊泗综合
 http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
 #EXTINF:-1 tvg-name="苍南新闻综合" group-title="🌐浙江地方",苍南新闻综合
@@ -2301,10 +2259,6 @@ http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed
 http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="萧山生活频道" group-title="🌐浙江地方",萧山生活频道
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="萧山新闻综合" group-title="🌐浙江地方",萧山新闻综合
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="永嘉新闻综合" group-title="🌐浙江地方",永嘉新闻综合
-http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="余杭综合频道" group-title="🌐浙江地方",余杭综合频道
 http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="云和新闻综合" group-title="🌐浙江地方",云和新闻综合
