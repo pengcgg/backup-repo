@@ -297,6 +297,7 @@
     grid-template-columns:46px 54px 1fr 92px 128px;
     gap:10px;align-items:center;
     padding:10px 16px;
+    min-height:60px;
     border-bottom:1px solid rgba(255,255,255,.045);
     transition:background .15s;
   }
@@ -314,7 +315,10 @@
   }
   .logo img{max-width:36px;max-height:26px;object-fit:contain;display:block;opacity:0;transition:opacity .22s ease}
   .logo img.ok{opacity:1}
-  .logo .no-logo{font-size:10px;color:var(--muted-2)}
+  .logo .no-logo{
+    font-size:13px;font-weight:700;color:#7b8aa6;
+    letter-spacing:0;user-select:none;
+  }
   .name-wrap{min-width:0}
   .name{
     font-size:14px;font-weight:600;color:#e9eefb;
@@ -323,6 +327,7 @@
   }
   .meta{display:flex;align-items:center;gap:7px;margin-top:3px;flex-wrap:wrap}
   .tag{
+    display:none;
     font-size:11px;color:#b9a7ff;
     background:rgba(168,85,247,.13);
     border:1px solid rgba(168,85,247,.2);
@@ -459,7 +464,7 @@
     .row .meta{grid-area:meta;margin-top:0}
     .row .cat-cell{display:none}
     .row .act{grid-area:act}
-    .tag{display:none}
+    .tag{display:inline-block}
     .btn-copy{padding:7px 10px}
     .hero{padding:32px 0 20px}
     .toolbar{margin:0 -18px 12px}
@@ -729,6 +734,15 @@
     return urls.filter(function (u, i) { return urls.indexOf(u) === i; });
   }
 
+  function setLogoPlaceholder(box, channel) {
+    const initial = (channel.name || '').trim().charAt(0) || '·';
+    const span = document.createElement('span');
+    span.className = 'no-logo';
+    span.textContent = initial;
+    box.innerHTML = '';
+    box.appendChild(span);
+  }
+
   function createLogoCell(channel) {
     const cell = document.createElement('div');
     cell.className = 'logo-cell';
@@ -738,7 +752,7 @@
 
     const urls = buildLogoUrls(channel);
     if (!urls.length) {
-      box.innerHTML = '<span class="no-logo">无</span>';
+      setLogoPlaceholder(box, channel);
       return cell;
     }
 
@@ -753,7 +767,7 @@
       if (i < urls.length) {
         img.src = urls[i];
       } else {
-        box.innerHTML = '<span class="no-logo">无</span>';
+        setLogoPlaceholder(box, channel);
       }
     });
     img.addEventListener('load', function () { img.classList.add('ok'); });
