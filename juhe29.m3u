@@ -7,8 +7,6 @@ https://p2hs.vzan.com/slowlive/692736859757132846/live.m3u8
 https://p2hs.vzan.com/slowlive/856224149274600377/live.m3u8
 #EXTINF:-1 tvg-name="喜洋洋" group-title="💫少儿频道",喜洋洋
 http://cfss.cc/cdn/huya/23865080.flv
-#EXTINF:-1 tvg-name="国际少儿" group-title="💫少儿频道",国际少儿
-http://110.42.62.252:8080/live/sews.m3u8
 #EXTINF:-1 tvg-name="河北少儿科教" group-title="💫少儿频道",河北少儿科教
 http://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893427200&k=d4a455b288ebbc0f53903f4750372b0f
 #EXTINF:-1 tvg-name="浙江少儿" group-title="💫少儿频道",浙江少儿
@@ -783,10 +781,6 @@ http://800128.xyz:62888/rtp/233.18.204.95:5140
 http://800128.xyz:62888/rtp/233.18.204.135:5140
 #EXTINF:-1 tvg-name="云南卫视" group-title="💫凤凰秀_520",云南卫视
 http://800128.xyz:62888/rtp/233.18.204.106:5140
-#EXTINF:-1 tvg-name="卡酷少儿" group-title="💫凤凰秀_520",卡酷少儿
-http://800128.xyz:62888/rtp/233.18.204.152:5140
-#EXTINF:-1 tvg-name="第一财经" group-title="💫凤凰秀_520",第一财经
-http://800128.xyz:62888/rtp/233.18.204.59:5140
 #EXTINF:-1 tvg-name="女性时尚" group-title="💫凤凰秀_520",女性时尚
 http://800128.xyz:62888/rtp/233.18.204.180:5140
 #EXTINF:-1 tvg-name="湖南卫视4K50FPS" group-title="💫凤凰秀_520",湖南卫视4K50FPS
@@ -803,8 +797,6 @@ http://800128.xyz:62888/rtp/233.18.204.115:5140
 http://800128.xyz:62888/rtp/233.18.204.116:5140
 #EXTINF:-1 tvg-name="BesTV4K电影" group-title="💫凤凰秀_520",BesTV4K电影
 http://800128.xyz:62888/rtp/233.18.204.169:5140
-#EXTINF:-1 tvg-name="BesTV4K动画" group-title="💫凤凰秀_520",BesTV4K动画
-http://800128.xyz:62888/rtp/233.18.204.171:5140
 #EXTINF:-1 tvg-name="浙江少儿" group-title="💫浙江地区",浙江少儿
 http://ali-xwl.cztv.com/live/channel08720Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江钱江都市" group-title="💫浙江地区",浙江钱江都市
@@ -899,24 +891,6 @@ https://play.kankanlive.com/live/1656487214793905.m3u8
 https://play.kankanlive.com/live/1652755738635915.m3u8
 #EXTINF:-1 tvg-name="天祝电视台" group-title="💫甘肃地区",天祝电视台
 http://play.kankanlive.com/live/1656487214793905.flv
-#EXTINF:-1 tvg-name="CCTV1" group-title="💫央视",CCTV1
-http://www.frankgb.cn:4022/udp/239.49.8.19:9614
-#EXTINF:-1 tvg-name="CCTV2" group-title="💫央视",CCTV2
-http://www.frankgb.cn:4022/udp/239.49.8.50:9802
-#EXTINF:-1 tvg-name="CCTV4" group-title="💫央视",CCTV4
-http://www.frankgb.cn:4022/udp/239.49.8.51:9806
-#EXTINF:-1 tvg-name="CCTV6" group-title="💫央视",CCTV6
-http://www.frankgb.cn:4022/udp/239.49.8.76:8000
-#EXTINF:-1 tvg-name="CCTV7" group-title="💫央视",CCTV7
-http://www.frankgb.cn:4022/udp/239.49.0.126:8000
-#EXTINF:-1 tvg-name="广东卫视" group-title="💫卫视",广东卫视
-http://www.frankgb.cn:4022/udp/239.49.8.13:9422
-#EXTINF:-1 tvg-name="重庆卫视" group-title="💫卫视",重庆卫视
-http://www.frankgb.cn:4022/udp/239.49.8.57:9830
-#EXTINF:-1 tvg-name="青海卫视" group-title="💫卫视",青海卫视
-http://www.frankgb.cn:4022/udp/239.49.0.81:8000
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="💫卫视",宁夏卫视
-http://www.frankgb.cn:4022/udp/239.49.1.60:8000
 #EXTINF:-1 tvg-name="电影刘德华" group-title="💫电影",电影刘德华
 http://live.metshop.top/huya/11342424?cdn=alicdn,电影刘德华
 #EXTINF:-1 tvg-name="电影功夫片" group-title="💫电影",电影功夫片
@@ -1099,8 +1073,6 @@ http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 #EXTINF:-1 tvg-name="虎牙_警匪" group-title="🌐电影经典",虎牙_警匪
 https://isus.cc/php/huya.php?id=11352886
-#EXTINF:-1 tvg-name="大宋提刑官" group-title="🌐电影经典",大宋提刑官
-http://8.155.43.98:35455/huya/26355856
 #EXTINF:-1 tvg-name="亮剑" group-title="🌐电影经典",亮剑
 http://222.186.39.21:35466/huya/30080238
 #EXTINF:-1 tvg-name="大宋提刑官" group-title="🌐电影经典",大宋提刑官
