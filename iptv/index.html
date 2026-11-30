@@ -1,418 +1,1271 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IPTV直播源监控 | 自动更新每4小时</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
-    <script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
-    <script>LA.init({id:"3NGg3QcrPGDkrBIP",ck:"3NGg3QcrPGDkrBIP",autoTrack:true})</script>
-    <style>
-        .fade-in { animation: fadeIn 0.3s ease-in-out; }
-        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-        .copy-btn:active { transform: scale(0.95); }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#080b12">
+<meta name="description" content="IPTV 直播源监控：每 4 小时自动采集与验真，支持分类筛选、关键词搜索、一键复制，可直接订阅到播放器。">
+<title>IPTV 直播源监控 | 每 4 小时自动更新</title>
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+<script>LA.init({id:"3NGg3QcrPGDkrBIP",ck:"3NGg3QcrPGDkrBIP",autoTrack:true})</script>
+<style>
+  :root{
+    --bg:#070a11;
+    --bg-soft:#0b0f18;
+    --panel:rgba(255,255,255,.032);
+    --panel-solid:#0f1522;
+    --line:rgba(255,255,255,.075);
+    --line-2:rgba(255,255,255,.14);
+    --text:#e9eefb;
+    --muted:#8a99b4;
+    --muted-2:#5f6c85;
+    --brand:#5b8dff;
+    --brand-2:#a855f7;
+    --cyan:#26d4ec;
+    --ok:#3ddc97;
+    --warn:#fbbf24;
+    --danger:#fb7185;
+    --r-lg:18px;
+    --r-md:12px;
+    --r-sm:9px;
+    --shadow:0 18px 44px -22px rgba(0,0,0,.9);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    padding:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    font-size:15px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:-2;
+    background:
+      radial-gradient(720px 420px at 12% -8%, rgba(91,141,255,.22), transparent 70%),
+      radial-gradient(680px 400px at 92% -14%, rgba(168,85,247,.18), transparent 72%),
+      radial-gradient(900px 520px at 50% 110%, rgba(38,212,236,.08), transparent 70%);
+    pointer-events:none;
+  }
+  body::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:-1;
+    background-image:
+      linear-gradient(rgba(255,255,255,.022) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.022) 1px, transparent 1px);
+    background-size:64px 64px;
+    mask-image:radial-gradient(circle at 50% 0%, #000 0%, transparent 72%);
+    -webkit-mask-image:radial-gradient(circle at 50% 0%, #000 0%, transparent 72%);
+    pointer-events:none;
+  }
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 18px 72px}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:44px 0 26px;text-align:center}
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:6px 13px;border-radius:999px;
+    border:1px solid rgba(61,220,151,.28);
+    background:rgba(61,220,151,.08);
+    color:#8cf0bd;font-size:12.5px;letter-spacing:.2px;
+    margin-bottom:18px;
+  }
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(61,220,151,.6);animation:pulse 2.2s infinite}
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(61,220,151,.55)}
+    70%{box-shadow:0 0 0 9px rgba(61,220,151,0)}
+    100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}
+  }
+  .hero h1{
+    margin:0 0 12px;
+    font-size:clamp(26px,5vw,40px);
+    line-height:1.2;
+    font-weight:800;
+    letter-spacing:-.6px;
+    background:linear-gradient(96deg,#ffffff 8%,#c3d4ff 42%,#b58bff 78%,#5be3f5 100%);
+    -webkit-background-clip:text;background-clip:text;
+    color:transparent;
+  }
+  .hero p{
+    margin:0 auto;max-width:640px;
+    color:var(--muted);font-size:14px;
+  }
+  .hero p b{color:#c8d6f2;font-weight:600}
+
+  /* ---------- Cards ---------- */
+  .card{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:var(--r-lg);
+    box-shadow:var(--shadow);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+  }
+
+  /* ---------- Stats ---------- */
+  .stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .stat{
+    padding:16px 18px;
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:var(--r-md);
+    position:relative;
+    overflow:hidden;
+  }
+  .stat::after{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:2px;
+    background:linear-gradient(180deg,var(--brand),transparent);
+    opacity:.75;
+  }
+  .stat .k{font-size:12px;color:var(--muted-2);letter-spacing:.4px;margin-bottom:4px}
+  .stat .v{
+    font-size:22px;font-weight:700;letter-spacing:-.4px;
+    font-variant-numeric:tabular-nums;
+    display:flex;align-items:baseline;gap:5px;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .stat .v small{font-size:12px;font-weight:500;color:var(--muted)}
+  .stat.time .v{font-size:14px;font-weight:600;letter-spacing:0}
+
+  /* ---------- Subscribe ---------- */
+  .sub-card{padding:18px 18px 16px;margin-bottom:14px}
+  .sub-head{
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+    margin-bottom:14px;
+  }
+  .sub-head h2{margin:0;font-size:14.5px;font-weight:700;letter-spacing:.2px}
+  .sub-head .hint{font-size:12px;color:var(--muted-2)}
+  .sub-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .sub-item{
+    display:flex;align-items:center;gap:10px;
+    background:rgba(255,255,255,.028);
+    border:1px solid var(--line);
+    border-radius:var(--r-md);
+    padding:9px 10px 9px 13px;
+    min-width:0;
+  }
+  .fmt{
+    flex:none;font-size:11px;font-weight:700;letter-spacing:.5px;
+    padding:3px 7px;border-radius:6px;
+    background:rgba(91,141,255,.16);color:#9db9ff;
+    border:1px solid rgba(91,141,255,.25);
+  }
+  .sub-item:nth-child(2) .fmt{background:rgba(168,85,247,.16);color:#cba8ff;border-color:rgba(168,85,247,.25)}
+  .sub-url{
+    flex:1;min-width:0;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:11.5px;color:var(--muted);
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .ico-btn{
+    flex:none;display:inline-flex;align-items:center;gap:5px;
+    border:1px solid var(--line-2);
+    background:rgba(255,255,255,.05);
+    color:#cfdcf7;font-size:12px;
+    padding:6px 10px;border-radius:8px;cursor:pointer;
+    transition:.16s ease;
+  }
+  .ico-btn:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.24);transform:translateY(-1px)}
+  .ico-btn:active{transform:translateY(0) scale(.98)}
+  .ico-btn svg{width:13px;height:13px}
+  .ico-btn.good{color:#7df0b6;border-color:rgba(61,220,151,.45);background:rgba(61,220,151,.12)}
+  .ico-btn.bad{color:#ffb1bb;border-color:rgba(251,113,133,.45);background:rgba(251,113,133,.12)}
+
+  /* ---------- Toolbar ---------- */
+  .toolbar{
+    position:sticky;top:0;z-index:30;
+    margin:0 -18px 14px;
+    padding:12px 18px;
+    background:rgba(7,10,17,.82);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--line);
+  }
+  .tb-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .search{
+    position:relative;flex:1;min-width:210px;
+  }
+  .search svg{
+    position:absolute;left:12px;top:50%;transform:translateY(-50%);
+    width:15px;height:15px;color:var(--muted-2);pointer-events:none;
+  }
+  .search input{
+    width:100%;height:42px;
+    padding:0 62px 0 36px;
+    background:rgba(255,255,255,.04);
+    border:1px solid var(--line);
+    border-radius:10px;
+    color:var(--text);font-size:14px;
+    outline:none;transition:.18s;
+  }
+  .search input::placeholder{color:var(--muted-2)}
+  .search input:focus{
+    border-color:rgba(91,141,255,.6);
+    background:rgba(91,141,255,.07);
+    box-shadow:0 0 0 3px rgba(91,141,255,.13);
+  }
+  .kbd{
+    position:absolute;right:10px;top:50%;transform:translateY(-50%);
+    font-size:10.5px;color:var(--muted-2);
+    border:1px solid var(--line-2);border-radius:5px;
+    padding:2px 5px;pointer-events:none;background:rgba(255,255,255,.03);
+  }
+  .seg{
+    display:inline-flex;padding:3px;gap:3px;
+    background:rgba(255,255,255,.04);
+    border:1px solid var(--line);
+    border-radius:10px;height:42px;align-items:center;
+  }
+  .seg button{
+    border:0;background:transparent;color:var(--muted);
+    font-size:13px;font-weight:600;padding:6px 13px;border-radius:7px;
+    cursor:pointer;transition:.16s;white-space:nowrap;
+  }
+  .seg button.on{
+    background:linear-gradient(135deg,rgba(91,141,255,.95),rgba(124,108,255,.95));
+    color:#fff;box-shadow:0 6px 16px -8px rgba(91,141,255,.9);
+  }
+  .ghost{
+    height:42px;padding:0 14px;display:inline-flex;align-items:center;gap:7px;
+    background:rgba(255,255,255,.04);border:1px solid var(--line);
+    color:#cfdcf7;font-size:13px;border-radius:10px;cursor:pointer;transition:.16s;
+  }
+  .ghost:hover{background:rgba(255,255,255,.08);border-color:var(--line-2)}
+  .ghost:disabled{opacity:.5;cursor:not-allowed}
+  .ghost svg{width:14px;height:14px}
+  .ghost.spin svg{animation:spin .9s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* ---------- Category chips ---------- */
+  .chips{
+    display:flex;gap:7px;overflow-x:auto;
+    padding:11px 0 2px;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;
+    mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);
+    -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);
+  }
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:none;border:1px solid var(--line);
+    background:rgba(255,255,255,.03);
+    color:var(--muted);
+    font-size:12.5px;padding:5px 11px;border-radius:999px;
+    cursor:pointer;transition:.16s;white-space:nowrap;
+    display:inline-flex;align-items:center;gap:5px;
+  }
+  .chip:hover{color:#dbe6fb;border-color:var(--line-2)}
+  .chip .n{color:var(--muted-2);font-size:11px;font-variant-numeric:tabular-nums}
+  .chip.on{
+    color:#fff;border-color:transparent;
+    background:linear-gradient(135deg,rgba(91,141,255,.9),rgba(168,85,247,.9));
+  }
+  .chip.on .n{color:rgba(255,255,255,.75)}
+
+  /* ---------- List ---------- */
+  .list-card{overflow:hidden}
+  .list-head{
+    display:grid;
+    grid-template-columns:46px 54px 1fr 92px 128px;
+    gap:10px;align-items:center;
+    padding:10px 16px;
+    font-size:11.5px;letter-spacing:.5px;color:var(--muted-2);
+    background:rgba(255,255,255,.022);
+    border-bottom:1px solid var(--line);
+    text-transform:uppercase;
+  }
+  .list-head .r{text-align:right}
+  #list{position:relative}
+  .row{
+    display:grid;
+    grid-template-columns:46px 54px 1fr 92px 128px;
+    gap:10px;align-items:center;
+    padding:10px 16px;
+    border-bottom:1px solid rgba(255,255,255,.045);
+    transition:background .15s;
+  }
+  .row:last-child{border-bottom:0}
+  .row:hover{background:rgba(255,255,255,.035)}
+  .idx{
+    font-size:12px;color:var(--muted-2);
+    font-variant-numeric:tabular-nums;
+  }
+  .logo{
+    width:40px;height:30px;border-radius:6px;
+    background:rgba(255,255,255,.055);
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;flex:none;border:1px solid rgba(255,255,255,.05);
+  }
+  .logo img{max-width:36px;max-height:26px;object-fit:contain;display:block;opacity:0;transition:opacity .22s ease}
+  .logo img.ok{opacity:1}
+  .logo .no-logo{font-size:10px;color:var(--muted-2)}
+  .name-wrap{min-width:0}
+  .name{
+    font-size:14px;font-weight:600;color:#e9eefb;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    letter-spacing:.1px;
+  }
+  .meta{display:flex;align-items:center;gap:7px;margin-top:3px;flex-wrap:wrap}
+  .tag{
+    font-size:11px;color:#b9a7ff;
+    background:rgba(168,85,247,.13);
+    border:1px solid rgba(168,85,247,.2);
+    padding:1px 7px;border-radius:5px;
+    max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  }
+  .src{
+    font-size:11px;color:#7fe3c0;
+    background:rgba(61,220,151,.1);
+    border:1px solid rgba(61,220,151,.18);
+    padding:1px 6px;border-radius:5px;
+  }
+  .cat-cell{
+    font-size:12px;color:#b9a7ff;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .act{display:flex;justify-content:flex-end}
+  .btn-copy{
+    display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    border:1px solid rgba(91,141,255,.28);
+    background:rgba(91,141,255,.12);
+    color:#a9c2ff;font-size:12.5px;font-weight:600;
+    padding:6px 11px;border-radius:8px;cursor:pointer;
+    transition:.16s;white-space:nowrap;
+  }
+  .btn-copy svg{width:13px;height:13px}
+  .btn-copy:hover{background:rgba(91,141,255,.22);color:#d3e0ff;border-color:rgba(91,141,255,.45)}
+  .btn-copy:active{transform:scale(.96)}
+  .btn-copy.done{background:rgba(61,220,151,.16);border-color:rgba(61,220,151,.4);color:#86f2c1}
+  .btn-copy.err{background:rgba(251,113,133,.16);border-color:rgba(251,113,133,.4);color:#ffb4bf}
+  .btn-copy:disabled{opacity:.4;cursor:not-allowed}
+
+  /* ---------- Pager ---------- */
+  .pager{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:12px;flex-wrap:wrap;
+    padding:13px 16px;
+    border-top:1px solid var(--line);
+    background:rgba(255,255,255,.018);
+  }
+  .pager .info{font-size:12.5px;color:var(--muted-2)}
+  .pager .pages{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+  .pg{
+    min-width:32px;height:32px;padding:0 9px;
+    display:inline-flex;align-items:center;justify-content:center;
+    border:1px solid var(--line);background:rgba(255,255,255,.03);
+    color:var(--muted);font-size:12.5px;border-radius:8px;
+    cursor:pointer;transition:.15s;
+  }
+  .pg:hover:not(:disabled):not(.on){color:#e3ecff;border-color:var(--line-2)}
+  .pg.on{
+    background:linear-gradient(135deg,rgba(91,141,255,.92),rgba(168,85,247,.92));
+    color:#fff;border-color:transparent;font-weight:700;
+  }
+  .pg:disabled{opacity:.35;cursor:not-allowed}
+  .pg.dots{border-color:transparent;background:transparent;cursor:default}
+  .size-sel{
+    height:32px;background:rgba(255,255,255,.04);
+    border:1px solid var(--line);border-radius:8px;
+    color:var(--muted);font-size:12.5px;padding:0 6px;outline:none;cursor:pointer;
+  }
+  .size-sel option{background:#101724;color:#dfe8fa}
+
+  /* ---------- Skeleton / states ---------- */
+  .sk-row{
+    display:grid;grid-template-columns:46px 54px 1fr 100px;
+    gap:10px;align-items:center;padding:14px 16px;
+    border-bottom:1px solid rgba(255,255,255,.045);
+  }
+  .sk{
+    height:12px;border-radius:6px;
+    background:linear-gradient(90deg,rgba(255,255,255,.05) 25%,rgba(255,255,255,.11) 37%,rgba(255,255,255,.05) 63%);
+    background-size:400% 100%;
+    animation:shimmer 1.4s ease infinite;
+  }
+  @keyframes shimmer{0%{background-position:100% 0}100%{background-position:-100% 0}}
+  .sk.logo-sk{width:40px;height:30px;border-radius:6px}
+  .state{
+    padding:52px 22px;text-align:center;
+  }
+  .state .ico{
+    width:52px;height:52px;margin:0 auto 14px;
+    border-radius:14px;display:flex;align-items:center;justify-content:center;
+    background:rgba(255,255,255,.045);border:1px solid var(--line);
+  }
+  .state .ico svg{width:24px;height:24px;color:var(--muted-2)}
+  .state h3{margin:0 0 6px;font-size:15px;font-weight:600}
+  .state p{margin:0;font-size:13px;color:var(--muted-2)}
+  .state.err .ico{background:rgba(251,113,133,.1);border-color:rgba(251,113,133,.25)}
+  .state.err .ico svg{color:var(--danger)}
+  .state .btn-copy{margin-top:16px}
+
+  /* ---------- Footer ---------- */
+  footer{
+    margin-top:36px;padding-top:20px;
+    border-top:1px solid var(--line);
+    display:flex;align-items:center;justify-content:space-between;
+    gap:12px;flex-wrap:wrap;
+    font-size:12.5px;color:var(--muted-2);
+  }
+  footer a{color:var(--muted);display:inline-flex;align-items:center;gap:6px;transition:.16s}
+  footer a:hover{color:#cfe0ff}
+  footer svg{width:14px;height:14px}
+
+  .to-top{
+    position:fixed;right:18px;bottom:22px;z-index:40;
+    width:42px;height:42px;border-radius:12px;
+    display:flex;align-items:center;justify-content:center;
+    background:rgba(20,27,42,.92);border:1px solid var(--line-2);
+    color:#cfdcf7;cursor:pointer;
+    box-shadow:0 10px 28px -12px rgba(0,0,0,.9);
+    opacity:0;visibility:hidden;transform:translateY(8px);
+    transition:.22s;
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+  .to-top svg{width:16px;height:16px}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:860px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .sub-grid{grid-template-columns:1fr}
+    .list-head{display:none}
+    .row{
+      grid-template-columns:38px 46px 1fr auto;
+      grid-template-areas:
+        "idx logo name act"
+        ".   .    meta meta";
+      row-gap:4px;
+      padding:12px 14px;
+    }
+    .row .idx{grid-area:idx}
+    .row .logo-cell{grid-area:logo}
+    .row .name-wrap{grid-area:name}
+    .row .meta{grid-area:meta;margin-top:0}
+    .row .cat-cell{display:none}
+    .row .act{grid-area:act}
+    .tag{display:none}
+    .btn-copy{padding:7px 10px}
+    .hero{padding:32px 0 20px}
+    .toolbar{margin:0 -18px 12px}
+  }
+  @media (max-width:520px){
+    .wrap{padding:0 12px 60px}
+    .toolbar{margin:0 -12px 12px;padding:10px 12px}
+    .stats{gap:9px}
+    .stat{padding:13px 13px}
+    .stat .v{font-size:19px}
+    .search{min-width:100%;order:-1}
+    .kbd{display:none}
+    .search input{padding-right:14px}
+    .seg{flex:1}
+    .seg button{flex:1;padding:6px 8px}
+    .ghost{padding:0 11px}
+    .ghost span{display:none}
+    .pager{justify-content:center}
+    .pager .info{width:100%;text-align:center;order:3}
+    .btn-copy .txt{display:none}
+    .btn-copy{padding:8px}
+    .row{padding:11px 12px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+  }
+</style>
 </head>
-<body class="bg-gray-50 min-h-screen">
-    <div class="container mx-auto px-4 py-8 max-w-7xl">
-        <header class="mb-8 text-center">
-            <h1 class="text-3xl font-bold text-gray-800 mb-2">📡 IPTV直播源监控</h1>
-            <p class="text-gray-600">节目源每4小时自动更新 | 实时筛选 & 一键复制链接</p>
-        </header>
+<body>
 
-        <div class="bg-white rounded-lg shadow-sm p-6 mb-6 fade-in">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="flex flex-col md:flex-row gap-4 md:col-span-2">
-                    <select id="formatFilter" class="w-full md:w-48 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
-                        <option value="m3u" selected>M3U 格式</option>
-                        <option value="m3u8">M3U8 格式</option>
-                    </select>
-                    <select id="categoryFilter" class="w-full md:w-56 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
-                        <option value="">📁 所有分类</option>
-                    </select>
-                    <div class="flex flex-1 gap-3">
-                        <div class="relative flex-1">
-                            <span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">
-                                <i class="fa fa-search"></i>
-                            </span>
-                            <input type="text" id="searchInput" placeholder="🔍 搜索频道名称..." class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
-                        </div>
-                        <button onclick="loadData()" class="px-5 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 active:bg-blue-800 transition-colors whitespace-nowrap flex items-center gap-2">
-                            <i class="fa fa-refresh"></i> 刷新
-                        </button>
-                    </div>
-                </div>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-badge"><span class="dot"></span><span>数据管道运行中 · 每 4 小时自动更新</span></div>
+    <h1>IPTV 直播源监控</h1>
+    <p>公开聚合源采集 → 两阶段验真 → 同址归并按延迟排序；<b>支持分类筛选、关键词搜索、一键复制</b>，直接贴进播放器就能用。</p>
+  </header>
 
-                <div class="flex flex-wrap items-center gap-4 md:col-span-2 text-sm text-gray-600">
-                    <div class="flex items-center gap-2">
-                        <i class="fa fa-clock-o text-blue-500"></i>
-                        <span>当前时间：<span id="currentTime" class="font-medium text-blue-600">加载中...</span></span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                        <i class="fa fa-history text-green-500"></i>
-                        <span>数据版本：<span id="githubUpdateTime" class="font-medium text-green-600">加载中...</span></span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                        <i class="fa fa-list text-purple-500"></i>
-                        <span>频道总数：<span id="channelCount" class="font-medium text-purple-600">-</span></span>
-                    </div>
-                    <a id="repoLink" href="https://github.com/pengcgg/collect-iptv-fu" target="_blank" class="ml-auto flex items-center gap-1 hover:text-blue-600 transition-colors">
-                        <i class="fa fa-github"></i> GitHub项目 <i class="fa fa-external-link"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <div id="loadingTip" class="bg-white rounded-lg shadow-sm p-8 text-center mb-6">
-            <div class="inline-block w-10 h-10 border-4 border-blue-200 border-t-blue-600 rounded-full animate-spin mb-4"></div>
-            <p class="text-gray-600">正在加载最新的直播源数据...</p>
-        </div>
-
-        <div id="emptyTip" class="bg-white rounded-lg shadow-sm p-8 text-center mb-6 hidden">
-            <i class="fa fa-inbox text-4xl text-gray-300 mb-4"></i>
-            <p class="text-gray-500">暂无匹配的频道数据</p>
-        </div>
-
-        <div id="errorTip" class="bg-red-50 border border-red-200 rounded-lg p-6 mb-6 hidden">
-            <div class="flex items-start gap-3">
-                <i class="fa fa-exclamation-circle text-red-500 text-xl mt-1"></i>
-                <div>
-                    <h3 class="font-medium text-red-800">数据加载失败</h3>
-                    <p id="errorMsg" class="text-sm text-red-700 mt-1">请稍后重试或检查网络连接</p>
-                </div>
-            </div>
-        </div>
-
-        <div id="channelTable" class="bg-white rounded-lg shadow-sm overflow-hidden fade-in hidden">
-            <div class="overflow-x-auto">
-                <table class="min-w-full">
-                    <thead class="bg-gray-100">
-                        <tr>
-                            <th class="px-6 py-3 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider w-16">#ID</th>
-                            <th class="px-6 py-3 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider w-24">台标</th>
-                            <th class="px-6 py-3 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">频道名称</th>
-                            <th class="px-6 py-3 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">分类</th>
-                            <th class="px-6 py-3 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">操作</th>
-                        </tr>
-                    </thead>
-                    <tbody id="channelList" class="divide-y divide-gray-200 bg-white"></tbody>
-                </table>
-            </div>
-        </div>
-
-        <footer class="mt-12 text-center text-sm text-gray-500">
-            <p>© 2026 Collect-IPTV | 数据每4小时自动更新</p>
-        </footer>
+  <section class="stats" aria-label="数据概览">
+    <div class="stat">
+      <div class="k">频道总数</div>
+      <div class="v"><span id="statChannels">—</span><small>个</small></div>
     </div>
+    <div class="stat">
+      <div class="k">备用源总计</div>
+      <div class="v"><span id="statSources">—</span><small>条</small></div>
+    </div>
+    <div class="stat">
+      <div class="k">频道分类</div>
+      <div class="v"><span id="statCats">—</span><small>类</small></div>
+    </div>
+    <div class="stat time">
+      <div class="k">数据版本</div>
+      <div class="v" id="statVersion" title="数据版本">加载中…</div>
+    </div>
+  </section>
 
-    <script>
-        // 自动识别当前仓库：fork 之后网页读的是自己仓库的数据，不会串到上游
-        const IS_GH_PAGES = location.hostname.endsWith('github.io');
-        const GH_OWNER = IS_GH_PAGES ? location.hostname.split('.')[0] : 'pengcgg';
-        const _segs = location.pathname.split('/').filter(Boolean);
-        const GH_REPO = (_segs.length && !_segs[0].includes('.')) ? _segs[0] : 'backup-repo';
-        // GitHub Pages 上走 raw 地址；本地/自建托管用同目录相对文件
-        const RAW_BASE = IS_GH_PAGES
-            ? `https://raw.githubusercontent.com/${GH_OWNER}/${GH_REPO}/refs/heads/main/iptv`
-            : '.';
-        const README_URL = `${RAW_BASE}/README.md`;
-        const repoLinkEl = document.getElementById('repoLink');
-        if (repoLinkEl) repoLinkEl.href = `https://github.com/${GH_OWNER}/${GH_REPO}`;
-        let currentM3UUrl = '';
-        let allChannels = [];
+  <section class="card sub-card">
+    <div class="sub-head">
+      <h2>订阅地址</h2>
+      <span class="hint">复制后贴到 TVBox / DIYP / 播放器的订阅框里即可</span>
+    </div>
+    <div class="sub-grid">
+      <div class="sub-item">
+        <span class="fmt">M3U</span>
+        <code class="sub-url" id="subM3u">加载中…</code>
+        <button class="ico-btn" type="button" data-copy-target="subM3u" data-copy-label="M3U">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          复制
+        </button>
+      </div>
+      <div class="sub-item">
+        <span class="fmt">M3U8</span>
+        <code class="sub-url" id="subM3u8">加载中…</code>
+        <button class="ico-btn" type="button" data-copy-target="subM3u8" data-copy-label="M3U8">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          复制
+        </button>
+      </div>
+    </div>
+  </section>
 
-        const el = {
-            formatFilter: document.getElementById('formatFilter'),
-            categoryFilter: document.getElementById('categoryFilter'),
-            searchInput: document.getElementById('searchInput'),
-            currentTime: document.getElementById('currentTime'),
-            githubUpdateTime: document.getElementById('githubUpdateTime'),
-            channelCount: document.getElementById('channelCount'),
-            channelList: document.getElementById('channelList'),
-            loadingTip: document.getElementById('loadingTip'),
-            emptyTip: document.getElementById('emptyTip'),
-            channelTable: document.getElementById('channelTable'),
-            errorTip: document.getElementById('errorTip'),
-            errorMsg: document.getElementById('errorMsg')
+  <div class="toolbar">
+    <div class="tb-row">
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+        <input type="text" id="searchInput" placeholder="搜索频道或分类，例如 CCTV / 卫视 / 体育" autocomplete="off" spellcheck="false" aria-label="搜索频道">
+        <span class="kbd">Ctrl K</span>
+      </div>
+      <div class="seg" role="tablist" aria-label="列表格式">
+        <button type="button" data-fmt="m3u" class="on" role="tab" aria-selected="true">M3U</button>
+        <button type="button" data-fmt="m3u8" role="tab" aria-selected="false">M3U8</button>
+      </div>
+      <button class="ghost" type="button" id="refreshBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+        <span>刷新</span>
+      </button>
+    </div>
+    <div class="chips" id="chips" role="tablist" aria-label="分类筛选"></div>
+  </div>
+
+  <section class="card list-card">
+    <div class="list-head">
+      <div>#</div>
+      <div>台标</div>
+      <div>频道名称</div>
+      <div>分类</div>
+      <div class="r">操作</div>
+    </div>
+    <div id="list" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <span>© 2026 Collect-IPTV · 数据每 4 小时自动更新</span>
+    <a id="repoLink" href="https://github.com/pengcgg/backup-repo" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.09 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"/></svg>
+      GitHub 项目
+    </a>
+  </footer>
+</div>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+</button>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ================= 仓库 / 数据地址自动识别 ================= */
+  const IS_GH_PAGES = location.hostname.endsWith('github.io');
+  const GH_OWNER = IS_GH_PAGES ? location.hostname.split('.')[0] : 'pengcgg';
+  const _segs = location.pathname.split('/').filter(Boolean);
+  const GH_REPO = (_segs.length && !_segs[0].includes('.')) ? _segs[0] : 'backup-repo';
+
+  const RAW_BASE = IS_GH_PAGES
+    ? `https://raw.githubusercontent.com/${GH_OWNER}/${GH_REPO}/refs/heads/main/iptv`
+    : '.';
+  const README_URL = `${RAW_BASE}/README.md`;
+  const REPO_HOME = `https://github.com/${GH_OWNER}/${GH_REPO}`;
+
+  const repoLinkEl = document.getElementById('repoLink');
+  if (repoLinkEl) repoLinkEl.href = REPO_HOME;
+
+  /* ================= 状态 ================= */
+  const state = {
+    all: [],
+    filtered: [],
+    category: '',
+    keyword: '',
+    page: 1,
+    pageSize: 60,
+    format: 'm3u',
+    m3uUrl: '',
+    m3u8Url: '',
+    loading: false
+  };
+
+  const el = {
+    list: document.getElementById('list'),
+    chips: document.getElementById('chips'),
+    search: document.getElementById('searchInput'),
+    refresh: document.getElementById('refreshBtn'),
+    statChannels: document.getElementById('statChannels'),
+    statSources: document.getElementById('statSources'),
+    statCats: document.getElementById('statCats'),
+    statVersion: document.getElementById('statVersion'),
+    subM3u: document.getElementById('subM3u'),
+    subM3u8: document.getElementById('subM3u8'),
+    toTop: document.getElementById('toTop')
+  };
+
+  const ICON_COPY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+  const ICON_OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg>';
+  const ICON_NO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>';
+
+  /* ================= 工具 ================= */
+  function fmtNum(n) {
+    return (n || 0).toLocaleString('zh-CN');
+  }
+
+  // 统一走北京时间（UTC+8），不受访问者本地时区影响
+  function beijingNow() {
+    const now = new Date();
+    return new Date(now.getTime() + (now.getTimezoneOffset() + 480) * 60000);
+  }
+  function pad(n) { return String(n).padStart(2, '0'); }
+
+  function writeClipboard(text) {
+    const legacyCopy = function () {
+      return new Promise(function (resolve, reject) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.cssText = 'position:fixed;top:-9999px;left:-9999px;opacity:0';
+          document.body.appendChild(ta);
+          ta.select();
+          ta.setSelectionRange(0, ta.value.length);
+          const ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          ok ? resolve() : reject(new Error('copy failed'));
+        } catch (e) { reject(e); }
+      });
+    };
+
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).catch(legacyCopy);
+    }
+    return legacyCopy();
+  }
+
+  function flashButton(btn, ok, okText, errText, restoreHtml) {
+    btn.classList.remove('good', 'bad', 'done', 'err');
+    btn.classList.add(ok ? 'good' : 'bad');
+    btn.innerHTML = (ok ? ICON_OK : ICON_NO) + '<span class="lbl">' + (ok ? okText : errText) + '</span>';
+    window.setTimeout(function () {
+      btn.classList.remove('good', 'bad', 'done', 'err');
+      btn.innerHTML = restoreHtml;
+    }, 1500);
+  }
+
+  /* ================= 台标：三级回退（CDN → 原始库 → 纯文本） ================= */
+  const LOGO_HOSTS = [
+    'https://live.fanmingming.cn/tv/',
+    'https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/'
+  ];
+
+  // 频道名归一：把 CCTV-1 / CCTV1SD / CCTV4-4K / CCTV1综合 这类都收敛到台标库里真实存在的名字
+  function logoNameVariants(raw) {
+    const out = [];
+    const push = function (s) {
+      s = (s || '').replace(/\s+/g, ' ').trim();
+      if (s && out.indexOf(s) === -1) out.push(s);
+    };
+
+    const clean = raw.replace(/\[[^\]]*\]|\([^)]*\)/g, '').trim() || raw;
+    push(clean);
+    push(clean.replace(/[-\s]?TAG$/i, ''));
+
+    // CCTV-1 / CCTV 1 → CCTV1
+    const cctvNorm = clean.replace(/CCTV[-\s]?(\d+\+?)/i, 'CCTV$1');
+    push(cctvNorm);
+
+    // 去清晰度后缀：CCTV1SD / CCTV4-4K / 湖南卫视HD
+    const noQuality = clean.replace(/[-\s]?(FHD|UHD|HD|SD|4K|8K|超清|高清|标清|蓝光|原画)$/i, '').trim();
+    push(noQuality);
+    push(noQuality.replace(/CCTV[-\s]?(\d+\+?)/i, 'CCTV$1'));
+
+    // 取频道主体名：CCTV1综合 → CCTV1，CCTV5体育 → CCTV5
+    const base = clean.match(/^(CCTV[-\s]?\d+\+?)/i);
+    if (base) push(base[1].replace(/[-\s]/g, '').toUpperCase());
+
+    return out;
+  }
+
+  function buildLogoUrls(channel) {
+    const names = logoNameVariants(channel.name || '');
+    const urls = [];
+    if (channel.logo && /^https?:\/\//i.test(channel.logo)) urls.push(channel.logo);
+
+    // 先按「名字精确 → 归一」的顺序逐个 host 试，命中即停
+    names.forEach(function (name) {
+      LOGO_HOSTS.forEach(function (host) {
+        urls.push(host + encodeURIComponent(name) + '.png');
+      });
+    });
+    return urls.filter(function (u, i) { return urls.indexOf(u) === i; });
+  }
+
+  function createLogoCell(channel) {
+    const cell = document.createElement('div');
+    cell.className = 'logo-cell';
+    const box = document.createElement('div');
+    box.className = 'logo';
+    cell.appendChild(box);
+
+    const urls = buildLogoUrls(channel);
+    if (!urls.length) {
+      box.innerHTML = '<span class="no-logo">无</span>';
+      return cell;
+    }
+
+    const img = document.createElement('img');
+    img.alt = '';
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    img.referrerPolicy = 'no-referrer';
+    let i = 0;
+    img.addEventListener('error', function () {
+      i += 1;
+      if (i < urls.length) {
+        img.src = urls[i];
+      } else {
+        box.innerHTML = '<span class="no-logo">无</span>';
+      }
+    });
+    img.addEventListener('load', function () { img.classList.add('ok'); });
+    img.src = urls[0];
+    box.appendChild(img);
+    return cell;
+  }
+
+  /* ================= M3U 解析 ================= */
+  function parseM3UContent(content) {
+    const channels = [];
+    let current = {};
+    let lastCategory = '未分类';
+
+    content.split(/\r?\n/).forEach(function (line) {
+      line = line.trim();
+      if (!line) return;
+
+      if (line.startsWith('#EXTINF:')) {
+        const nameMatch = line.match(/,(.*)$/);
+        const groupMatch = line.match(/(?:group-title|tvg-group)="([^"]+)"/)
+          || line.match(/(?:group-title|tvg-group)='([^']+)'/)
+          || line.match(/(?:group-title|tvg-group)=([^ ,]+)/);
+        if (groupMatch && groupMatch[1].trim()) lastCategory = groupMatch[1].trim();
+
+        const logoMatch = line.match(/tvg-logo="([^"]+)"/) || line.match(/tvg-logo='([^']+)'/);
+        const idMatch = line.match(/tvg-id="([^"]+)"/) || line.match(/tvg-id='([^']+)'/);
+
+        current = {
+          name: nameMatch ? nameMatch[1].trim() : '未知频道',
+          category: lastCategory,
+          logo: logoMatch ? logoMatch[1].trim() : '',
+          tvgId: idMatch ? idMatch[1].trim() : '',
+          url: ''
         };
+      } else if (line.startsWith('#EXTGRP:')) {
+        lastCategory = line.replace('#EXTGRP:', '').trim();
+        if (current.name) current.category = lastCategory;
+      } else if (/^(https?|rtmp|rtsp|mms|p3p|rtp|udp):/i.test(line)) {
+        current.url = line;
+        if (current.name) channels.push(Object.assign({}, current));
+        current = {};
+      }
+    });
 
-        function updateCurrentTime() {
-            const now = new Date();
-            el.currentTime.textContent = `${now.getFullYear()}-${(now.getMonth()+1).toString().padStart(2, '0')}-${now.getDate().toString().padStart(2, '0')} ${now.getHours().toString().padStart(2, '0')}:${now.getMinutes().toString().padStart(2, '0')}:${now.getSeconds().toString().padStart(2, '0')}`;
-        }
-        setInterval(updateCurrentTime, 1000);
-        updateCurrentTime();
+    // 多源合并：同分类同名只保留第一条（最快），并记录共有几条备用
+    const merged = new Map();
+    channels.forEach(function (ch) {
+      const key = ch.category + '|' + ch.name;
+      const exist = merged.get(key);
+      if (exist) {
+        exist.sources += 1;
+      } else {
+        merged.set(key, Object.assign({}, ch, { sources: 1 }));
+      }
+    });
+    return Array.from(merged.values());
+  }
 
-        function copyToClipboard(text, button) {
-            const originalText = button.innerHTML;
-            
-            navigator.clipboard.writeText(text).then(() => {
-                button.innerHTML = '<i class="fa fa-check"></i> 已复制';
-                button.classList.add('bg-green-500');
-                setTimeout(() => {
-                    button.innerHTML = originalText;
-                    button.classList.remove('bg-green-500');
-                }, 1500);
-            }).catch(err => {
-                button.innerHTML = '<i class="fa fa-times"></i> 复制失败';
-                button.classList.add('bg-red-500');
-                setTimeout(() => {
-                    button.innerHTML = originalText;
-                    button.classList.remove('bg-red-500');
-                }, 1500);
-            });
-        }
+  /* ================= README 链接提取 ================= */
+  function extractUrlFromReadme(text, format) {
+    const patterns = format === 'm3u'
+      ? [/\[[^\]]*\]\((https:\/\/[^)\s]+\.m3u(?:\?[^)\s]*)?)\)/i,
+         /(https:\/\/[^\s)]+\.m3u(?:\?[^\s)]*)?)/i]
+      : [/\[[^\]]*\]\((https:\/\/[^)\s]+\.m3u8(?:\?[^)\s]*)?)\)/i,
+         /(https:\/\/[^\s)]+\.m3u8(?:\?[^\s)]*)?)/i];
+    for (let i = 0; i < patterns.length; i++) {
+      const m = text.match(patterns[i]);
+      if (m) return m[1];
+    }
+    return '';
+  }
 
-        // --- 核心更新：引入范明明台标库并实现智能回退 ---
-        function getLogoHtml(channel) {
-            // 基础清理：去掉频道名中自带的如 (测试)、[高清]、-HD 等后缀，增加匹配率
-            const cleanName = channel.name.replace(/\[.*?\]|\(.*?\)|-FHD|-HD| FHD| HD| 4K| 8K/gi, '').trim();
-            // 针对范明明库优化的 CCTV 名称规范 (如将 CCTV-1 转换为 CCTV1)
-            const cctvName = cleanName.replace(/CCTV-(\d+.*)/i, 'CCTV$1');
+  function fallbackUrl(fmt) {
+    return `https://raw.githubusercontent.com/${GH_OWNER}/${GH_REPO}/refs/heads/main/iptv/best_sorted.${fmt}`;
+  }
 
-            const fanmingUrlClean = `https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/${encodeURIComponent(cleanName)}.png`;
-            const fanmingUrlCctv = `https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/${encodeURIComponent(cctvName)}.png`;
+  /* ================= 渲染：统计 / 分类 / 列表 / 分页 ================= */
+  function renderStats() {
+    const totalSources = state.all.reduce(function (s, c) { return s + (c.sources || 1); }, 0);
+    const cats = new Set(state.all.map(function (c) { return c.category; }));
+    el.statChannels.textContent = fmtNum(state.all.length);
+    el.statSources.textContent = fmtNum(totalSources);
+    el.statCats.textContent = fmtNum(cats.size);
+  }
 
-            // 初始请求地址：如果源文件带 tvg-logo 则优先用源的，否则直接用优化的范明明链接
-            const initialSrc = channel.logo || fanmingUrlCctv;
+  function renderChips() {
+    const counts = new Map();
+    state.all.forEach(function (c) {
+      counts.set(c.category, (counts.get(c.category) || 0) + 1);
+    });
+    const cats = Array.from(counts.keys()).sort(function (a, b) {
+      return counts.get(b) - counts.get(a) || a.localeCompare(b, 'zh-CN');
+    });
 
-            // onerror 触发容错机制：
-            // 第一步失败 -> 尝试范明明的规范化 CCTV 链接
-            // 第二步失败 -> 尝试范明明的纯净版名称链接
-            // 全部失败   -> 渲染"无图标"纯文本
-            return `<img 
-                src="${initialSrc}" 
-                loading="lazy"
-                alt="logo" 
-                class="h-8 max-w-[64px] object-contain rounded bg-gray-100/50 p-0.5" 
-                onerror="
-                    if (!this.dataset.retry1) {
-                        this.dataset.retry1 = '1';
-                        this.src = '${fanmingUrlCctv}';
-                    } else if (!this.dataset.retry2) {
-                        this.dataset.retry2 = '1';
-                        this.src = '${fanmingUrlClean}';
-                    } else {
-                        this.onerror = null;
-                        this.outerHTML = '<span class=\\'text-xs text-gray-400\\'>无</span>';
-                    }
-                "
-            >`;
-        }
+    const frag = document.createDocumentFragment();
+    const mkChip = function (value, label, count) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip' + (state.category === value ? ' on' : '');
+      b.dataset.cat = value;
+      b.innerHTML = '';
+      b.appendChild(document.createTextNode(label));
+      const n = document.createElement('span');
+      n.className = 'n';
+      n.textContent = fmtNum(count);
+      b.appendChild(n);
+      return b;
+    };
 
-        function renderChannels(channels) {
-            el.channelList.innerHTML = '';
-            el.channelCount.textContent = channels.length;
+    frag.appendChild(mkChip('', '全部', state.all.length));
+    cats.forEach(function (c) { frag.appendChild(mkChip(c, c, counts.get(c))); });
+    el.chips.innerHTML = '';
+    el.chips.appendChild(frag);
+  }
 
-            if (channels.length === 0) {
-                el.channelTable.classList.add('hidden');
-                el.emptyTip.classList.remove('hidden');
-                return;
-            }
+  function createRow(channel, index) {
+    const row = document.createElement('div');
+    row.className = 'row';
 
-            el.emptyTip.classList.add('hidden');
-            el.channelTable.classList.remove('hidden');
-            
-            channels.forEach((channel, index) => {
-                const row = document.createElement('tr');
-                row.className = 'hover:bg-gray-50 transition-colors';
+    const idx = document.createElement('div');
+    idx.className = 'idx';
+    idx.textContent = String(index);
+    row.appendChild(idx);
 
-                const idCell = document.createElement('td');
-                idCell.className = 'px-6 py-4 whitespace-nowrap text-sm text-gray-500';
-                idCell.textContent = String(index + 1);
+    row.appendChild(createLogoCell(channel));
 
-                const logoCell = document.createElement('td');
-                logoCell.className = 'px-6 py-4 whitespace-nowrap';
-                logoCell.innerHTML = getLogoHtml(channel);
+    const nameWrap = document.createElement('div');
+    nameWrap.className = 'name-wrap';
+    const name = document.createElement('div');
+    name.className = 'name';
+    name.textContent = channel.name || '未知频道';
+    name.title = channel.name || '';
+    nameWrap.appendChild(name);
 
-                const nameCell = document.createElement('td');
-                nameCell.className = 'px-6 py-4 text-sm font-medium text-gray-900';
-                const nameSpan = document.createElement('span');
-                nameSpan.className = 'block max-w-[18rem] md:max-w-[30rem] truncate';
-                nameSpan.title = channel.name || '未知频道';
-                nameSpan.textContent = channel.name || '未知频道';
-                nameCell.appendChild(nameSpan);
-                if ((channel.sources || 1) > 1) {
-                    const badge = document.createElement('span');
-                    badge.className = 'inline-block mt-1 text-xs text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded';
-                    badge.textContent = `${channel.sources} 条备用源`;
-                    nameCell.appendChild(badge);
-                }
+    const meta = document.createElement('div');
+    meta.className = 'meta';
+    const tag = document.createElement('span');
+    tag.className = 'tag';
+    tag.textContent = channel.category || '未分类';
+    meta.appendChild(tag);
+    if ((channel.sources || 1) > 1) {
+      const src = document.createElement('span');
+      src.className = 'src';
+      src.textContent = channel.sources + ' 条备用源';
+      meta.appendChild(src);
+    }
+    nameWrap.appendChild(meta);
+    row.appendChild(nameWrap);
 
-                const categoryCell = document.createElement('td');
-                categoryCell.className = 'px-6 py-4 whitespace-nowrap text-sm';
-                const categorySpan = document.createElement('span');
-                categorySpan.className = 'text-purple-600';
-                categorySpan.textContent = channel.category || '未分类';
-                categoryCell.appendChild(categorySpan);
+    const catCell = document.createElement('div');
+    catCell.className = 'cat-cell';
+    catCell.textContent = channel.category || '未分类';
+    catCell.title = channel.category || '';
+    row.appendChild(catCell);
 
-                const actionCell = document.createElement('td');
-                actionCell.className = 'px-6 py-4 whitespace-nowrap text-sm';
-                const copyButton = document.createElement('button');
-                copyButton.className = 'copy-btn text-blue-600 hover:text-blue-800 cursor-pointer bg-gray-100 px-3 py-1.5 rounded hover:bg-gray-200 transition-colors flex items-center gap-1';
-                copyButton.innerHTML = '<i class="fa fa-copy"></i> 复制链接';
-                copyButton.addEventListener('click', () => copyToClipboard(channel.url || '', copyButton));
-                if (!channel.url) {
-                    copyButton.disabled = true;
-                    copyButton.classList.add('opacity-50', 'cursor-not-allowed');
-                }
-                actionCell.appendChild(copyButton);
+    const act = document.createElement('div');
+    act.className = 'act';
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'btn-copy';
+    btn.innerHTML = ICON_COPY + '<span class="txt">复制</span>';
+    btn.title = '复制该频道主源地址';
+    if (!channel.url) {
+      btn.disabled = true;
+    } else {
+      btn.addEventListener('click', function () {
+        const original = btn.innerHTML;
+        writeClipboard(channel.url).then(function () {
+          btn.classList.add('done');
+          btn.innerHTML = ICON_OK + '<span class="txt">已复制</span>';
+          window.setTimeout(function () {
+            btn.classList.remove('done');
+            btn.innerHTML = original;
+          }, 1500);
+        }).catch(function () {
+          btn.classList.add('err');
+          btn.innerHTML = ICON_NO + '<span class="txt">失败</span>';
+          window.setTimeout(function () {
+            btn.classList.remove('err');
+            btn.innerHTML = original;
+          }, 1500);
+        });
+      });
+    }
+    act.appendChild(btn);
+    row.appendChild(act);
 
-                row.appendChild(idCell);
-                row.appendChild(logoCell);
-                row.appendChild(nameCell);
-                row.appendChild(categoryCell);
-                row.appendChild(actionCell);
-                el.channelList.appendChild(row);
-            });
-        }
+    return row;
+  }
 
-        function parseM3UContent(content) {
-            const channels = [];
-            let currentChannel = {};
-            let lastCategory = '未分类'; 
+  function pageNumbers(cur, total) {
+    if (total <= 7) {
+      return Array.from({ length: total }, function (_, i) { return i + 1; });
+    }
+    const out = [1];
+    const start = Math.max(2, cur - 1);
+    const end = Math.min(total - 1, cur + 1);
+    if (start > 2) out.push('...');
+    for (let i = start; i <= end; i++) out.push(i);
+    if (end < total - 1) out.push('...');
+    out.push(total);
+    return out;
+  }
 
-            content.split(/\r?\n/).forEach(line => {
-                line = line.trim();
-                if (!line) return;
+  function renderPager(total) {
+    const pages = Math.max(1, Math.ceil(total / state.pageSize));
+    let holder = document.getElementById('pager');
+    if (!holder) {
+      holder = document.createElement('div');
+      holder.id = 'pager';
+      holder.className = 'pager';
+      document.querySelector('.list-card').appendChild(holder);
+    }
+    holder.innerHTML = '';
 
-                if (line.startsWith('#EXTINF:')) {
-                    const nameMatch = line.match(/,(.*)$/);
-                    
-                    const groupMatch = line.match(/(?:group-title|tvg-group)="([^"]+)"/) || 
-                                       line.match(/(?:group-title|tvg-group)='([^']+)'/) ||
-                                       line.match(/(?:group-title|tvg-group)=([^ ,]+)/);
-                    
-                    if (groupMatch && groupMatch[1].trim()) {
-                        lastCategory = groupMatch[1].trim(); 
-                    }
-                    
-                    // 提取原始 tvg-logo
-                    const logoMatch = line.match(/tvg-logo="([^"]+)"/) || line.match(/tvg-logo='([^']+)'/);
-                    
-                    currentChannel = {
-                        name: nameMatch ? nameMatch[1].trim() : '未知频道',
-                        category: lastCategory,
-                        logo: logoMatch ? logoMatch[1].trim() : '', 
-                        url: ''
-                    };
-                } 
-                else if (line.startsWith('#EXTGRP:')) {
-                    lastCategory = line.replace('#EXTGRP:', '').trim();
-                    if (currentChannel.name) {
-                        currentChannel.category = lastCategory;
-                    }
-                }
-                else if (line.startsWith('http') || line.startsWith('rtmp') || line.startsWith('mms') || line.startsWith('p3p')) {
-                    currentChannel.url = line.trim();
-                    if (currentChannel.name) {
-                        channels.push({...currentChannel});
-                    }
-                    currentChannel = {}; 
-                }
-            });
+    const info = document.createElement('div');
+    info.className = 'info';
+    const from = total === 0 ? 0 : (state.page - 1) * state.pageSize + 1;
+    const to = Math.min(total, state.page * state.pageSize);
+    info.textContent = '共 ' + fmtNum(total) + ' 个频道，当前显示 ' + from + '–' + to;
+    holder.appendChild(info);
 
-            // 多源备用：同一个频道会出现多条（最多 MAX_PER_CHANNEL 条，
-            // 按延迟从快到慢）。网页上只展示第一条，并标出共有几条源。
-            const merged = new Map();
-            for (const ch of channels) {
-                const key = `${ch.category}|${ch.name}`;
-                const exist = merged.get(key);
-                if (exist) {
-                    exist.sources += 1;
-                } else {
-                    merged.set(key, { ...ch, sources: 1 });
-                }
-            }
-            return [...merged.values()];
-        }
+    const pagesEl = document.createElement('div');
+    pagesEl.className = 'pages';
 
-		function extractUrlFromReadme(readmeText, format) {
-			const regexList = format === 'm3u'
-				? [
-					/\s*\[.*?\]\((https:\/\/[^)]+\.m3u(?:\?[^)]*)?)\)/i,
-					/\s*\[.*?\]\((https:\/\/[^)]+\.m3u(?:\?[^)]*)?)\)/i
-				  ]
-				: [
-					/\s*\[.*?\]\((https:\/\/[^)]+\.m3u8(?:\?[^)]*)?)\)/i,
-					/\s*\[.*?\]\((https:\/\/[^)]+\.m3u8(?:\?[^)]*)?)\)/i
-				  ];
+    const mkBtn = function (label, act, disabled, cls) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'pg' + (cls ? ' ' + cls : '');
+      b.textContent = label;
+      b.disabled = !!disabled;
+      if (act) {
+        b.addEventListener('click', function () {
+          act();
+          renderPage();
+          window.scrollTo({ top: document.querySelector('.toolbar').offsetTop - 8, behavior: 'smooth' });
+        });
+      }
+      return b;
+    };
 
-			for (const regex of regexList) {
-				const match = readmeText.match(regex);
-				if (match) return match[1];
-			}
-			throw new Error(`未找到 ${format.toUpperCase()} 文件链接，请检查 README 中的标记`);
-		}
+    pagesEl.appendChild(mkBtn('‹', function () { state.page -= 1; }, state.page <= 1));
 
-        let filterDebounceTimer;
-        function filterChannels() {
-            clearTimeout(filterDebounceTimer);
-            filterDebounceTimer = setTimeout(() => {
-                const searchText = el.searchInput.value.toLowerCase().trim();
-                const selectedCategory = el.categoryFilter.value;
+    pageNumbers(state.page, pages).forEach(function (p) {
+      if (p === '...') {
+        const d = document.createElement('span');
+        d.className = 'pg dots';
+        d.textContent = '…';
+        pagesEl.appendChild(d);
+      } else {
+        const b = mkBtn(String(p), function () { state.page = p; }, false, p === state.page ? 'on' : '');
+        pagesEl.appendChild(b);
+      }
+    });
 
-                const filtered = allChannels.filter(channel => {
-                    const nameMatch = channel.name.toLowerCase().includes(searchText);
-                    const categoryMatch = selectedCategory ? channel.category === selectedCategory : true;
-                    return nameMatch && categoryMatch;
-                });
-                renderChannels(filtered);
-            }, 300);
-        }
+    pagesEl.appendChild(mkBtn('›', function () { state.page += 1; }, state.page >= pages));
+    holder.appendChild(pagesEl);
 
-        async function loadData() {
-            allChannels = [];
-            renderChannels([]);
-            el.githubUpdateTime.textContent = '加载中...';
-            el.loadingTip.classList.remove('hidden');
-            el.errorTip.classList.add('hidden');
-            el.emptyTip.classList.add('hidden');
-            el.channelTable.classList.add('hidden');
+    const sizeSel = document.createElement('select');
+    sizeSel.className = 'size-sel';
+    sizeSel.setAttribute('aria-label', '每页条数');
+    [60, 120, 240].forEach(function (n) {
+      const o = document.createElement('option');
+      o.value = String(n);
+      o.textContent = n + ' 条/页';
+      if (n === state.pageSize) o.selected = true;
+      sizeSel.appendChild(o);
+    });
+    sizeSel.addEventListener('change', function () {
+      state.pageSize = Number(sizeSel.value);
+      state.page = 1;
+      renderPage();
+    });
+    holder.appendChild(sizeSel);
+  }
 
-            try {
-                const readmeRes = await fetch(README_URL);
-                if (!readmeRes.ok) throw new Error(`获取 README 失败：${readmeRes.status}`);
-                const readmeText = await readmeRes.text();
+  function renderSkeleton() {
+    el.list.innerHTML = '';
+    for (let i = 0; i < 8; i++) {
+      const r = document.createElement('div');
+      r.className = 'sk-row';
+      r.innerHTML = '<div class="sk" style="width:22px"></div>'
+        + '<div class="sk logo-sk"></div>'
+        + '<div class="sk" style="width:' + (40 + Math.random() * 45) + '%"></div>'
+        + '<div class="sk" style="width:56px;justify-self:end"></div>';
+      el.list.appendChild(r);
+    }
+    const pager = document.getElementById('pager');
+    if (pager) pager.remove();
+  }
 
-                const timeMatch = readmeText.match(/\s*(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})/);
-                if (timeMatch) el.githubUpdateTime.textContent = timeMatch[1];
+  function renderState(kind, title, desc, actionLabel, actionFn) {
+    el.list.innerHTML = '';
+    const box = document.createElement('div');
+    box.className = 'state' + (kind === 'error' ? ' err' : '');
+    const icon = kind === 'error'
+      ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>'
+      : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>';
+    box.innerHTML = '<div class="ico">' + icon + '</div><h3></h3><p></p>';
+    box.querySelector('h3').textContent = title;
+    box.querySelector('p').textContent = desc;
+    if (actionLabel && actionFn) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'btn-copy';
+      b.textContent = actionLabel;
+      b.addEventListener('click', actionFn);
+      box.appendChild(b);
+    }
+    el.list.appendChild(box);
+    const pager = document.getElementById('pager');
+    if (pager) pager.remove();
+  }
 
-                const selectedFormat = el.formatFilter.value;
-                currentM3UUrl = IS_GH_PAGES
-                    ? extractUrlFromReadme(readmeText, selectedFormat)
-                    : `best_sorted.${selectedFormat}`;
+  function renderPage() {
+    const total = state.filtered.length;
 
-                const m3uRes = await fetch(currentM3UUrl);
-                if (!m3uRes.ok) throw new Error(`获取 ${selectedFormat.toUpperCase()} 文件失败：${m3uRes.status}`);
-                const m3uContent = await m3uRes.text();
+    if (total === 0) {
+      if (state.keyword || state.category) {
+        renderState('empty', '没有匹配的频道', '换个关键词，或点上面的「全部」看看', '清空筛选', function () {
+          state.keyword = '';
+          state.category = '';
+          el.search.value = '';
+          applyFilter();
+        });
+      } else {
+        renderState('empty', '暂无频道数据', '列表为空，稍后刷新再试', '重新加载', loadData);
+      }
+      return;
+    }
 
-                allChannels = parseM3UContent(m3uContent);
-                
-                const categories = [...new Set(allChannels.map(c => c.category))].sort();
-                el.categoryFilter.innerHTML = `
-                    <option value="">📁 所有分类</option>
-                    ${categories.map(c => `<option value="${c}">${c}</option>`).join('')}
-                `;
+    const pages = Math.max(1, Math.ceil(total / state.pageSize));
+    if (state.page > pages) state.page = pages;
+    if (state.page < 1) state.page = 1;
 
-                renderChannels(allChannels);
+    const start = (state.page - 1) * state.pageSize;
+    const slice = state.filtered.slice(start, start + state.pageSize);
 
-            } catch (error) {
-                console.error('加载失败:', error);
-                el.errorMsg.textContent = error.message || '未知错误，请稍后重试';
-                el.errorTip.classList.remove('hidden');
-                el.channelCount.textContent = '-';
-            } finally {
-                el.loadingTip.classList.add('hidden');
-            }
-        }
+    const frag = document.createDocumentFragment();
+    slice.forEach(function (ch, i) {
+      frag.appendChild(createRow(ch, start + i + 1));
+    });
+    el.list.innerHTML = '';
+    el.list.appendChild(frag);
+    renderPager(total);
+  }
 
-        el.searchInput.addEventListener('input', filterChannels);
-        el.categoryFilter.addEventListener('change', filterChannels);
-        el.formatFilter.addEventListener('change', loadData);
+  function applyFilter() {
+    const kw = state.keyword.trim().toLowerCase();
+    state.filtered = state.all.filter(function (c) {
+      const catOk = state.category ? c.category === state.category : true;
+      if (!catOk) return false;
+      if (!kw) return true;
+      return (c.name || '').toLowerCase().indexOf(kw) > -1
+        || (c.category || '').toLowerCase().indexOf(kw) > -1;
+    });
+    state.page = 1;
+    renderPage();
 
-        window.addEventListener('DOMContentLoaded', loadData);
-    </script>
+    // 用户在页面下方搜索/切分类时，把视线带回列表开头
+    const card = document.querySelector('.list-card');
+    if (card) {
+      const top = card.getBoundingClientRect().top + window.scrollY - 74;
+      if (window.scrollY > top + 40) window.scrollTo({ top: top, behavior: 'smooth' });
+    }
+  }
+
+  /* ================= 时钟 ================= */
+  function tickClock() {
+    const d = beijingNow();
+    // 版本卡里显示数据版本，时钟另做背景刷新，保持低调
+    document.documentElement.dataset.clock =
+      d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + ' ' +
+      pad(d.getHours()) + ':' + pad(d.getMinutes()) + ':' + pad(d.getSeconds());
+  }
+
+  /* ================= 主流程 ================= */
+  function setBusy(on) {
+    state.loading = on;
+    el.refresh.disabled = on;
+    el.refresh.classList.toggle('spin', on);
+  }
+
+  async function loadData() {
+    if (state.loading) return;
+    setBusy(true);
+    renderSkeleton();
+    el.statVersion.textContent = '加载中…';
+
+    try {
+      const readmeRes = await fetch(README_URL, { cache: 'no-store' });
+      if (!readmeRes.ok) throw new Error('README 读取失败（' + readmeRes.status + '）');
+      const readmeText = await readmeRes.text();
+
+      // 数据版本时间
+      const timeMatch = readmeText.match(/(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})/);
+      const version = timeMatch ? timeMatch[1] : '未标注';
+      el.statVersion.textContent = version;
+      el.statVersion.title = '数据版本：' + version;
+
+      // 订阅地址（跟随 README 里发布的最新链接）
+      state.m3uUrl = IS_GH_PAGES ? (extractUrlFromReadme(readmeText, 'm3u') || fallbackUrl('m3u')) : './best_sorted.m3u';
+      state.m3u8Url = IS_GH_PAGES ? (extractUrlFromReadme(readmeText, 'm3u8') || fallbackUrl('m3u8')) : './best_sorted.m3u8';
+      el.subM3u.textContent = state.m3uUrl;
+      el.subM3u.title = state.m3uUrl;
+      el.subM3u8.textContent = state.m3u8Url;
+      el.subM3u8.title = state.m3u8Url;
+
+      const listUrl = state.format === 'm3u' ? state.m3uUrl : state.m3u8Url;
+      const m3uRes = await fetch(listUrl, { cache: 'no-store' });
+      if (!m3uRes.ok) throw new Error('频道列表读取失败（' + m3uRes.status + '）');
+      const m3uContent = await m3uRes.text();
+
+      state.all = parseM3UContent(m3uContent);
+      renderStats();
+      renderChips();
+
+      state.keyword = el.search.value;
+      applyFilter();
+    } catch (err) {
+      el.statVersion.textContent = '加载失败';
+      el.list.innerHTML = '';
+      renderState('error', '数据加载失败', String(err && err.message || '网络异常，请稍后重试'), '重试', loadData);
+      const pager = document.getElementById('pager');
+      if (pager) pager.remove();
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  /* ================= 事件 ================= */
+  let debounceTimer;
+  el.search.addEventListener('input', function () {
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(function () {
+      state.keyword = el.search.value;
+      applyFilter();
+    }, 220);
+  });
+
+  el.search.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      el.search.value = '';
+      state.keyword = '';
+      applyFilter();
+      el.search.blur();
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      el.search.focus();
+      el.search.select();
+    }
+  });
+
+  el.chips.addEventListener('click', function (e) {
+    const chip = e.target.closest('.chip');
+    if (!chip) return;
+    state.category = chip.dataset.cat || '';
+    Array.prototype.forEach.call(el.chips.children, function (c) {
+      c.classList.toggle('on', c === chip);
+    });
+    applyFilter();
+  });
+
+  document.querySelectorAll('.seg button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (btn.classList.contains('on')) return;
+      document.querySelectorAll('.seg button').forEach(function (b) {
+        b.classList.remove('on');
+        b.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('on');
+      btn.setAttribute('aria-selected', 'true');
+      state.format = btn.dataset.fmt;
+      loadData();
+    });
+  });
+
+  el.refresh.addEventListener('click', loadData);
+
+  document.querySelectorAll('[data-copy-target]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const target = document.getElementById(btn.dataset.copyTarget);
+      if (!target) return;
+      const text = (target.textContent || '').trim();
+      if (!text || text === '加载中…') return;
+      const original = btn.innerHTML;
+      writeClipboard(text).then(function () {
+        flashButton(btn, true, '已复制', '复制失败', original);
+      }).catch(function () {
+        flashButton(btn, false, '已复制', '复制失败', original);
+      });
+    });
+  });
+
+  el.toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  window.addEventListener('scroll', function () {
+    el.toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive: true });
+
+  /* ================= 启动 ================= */
+  tickClock();
+  setInterval(tickClock, 1000);
+  loadData();
+})();
+</script>
 </body>
 </html>
