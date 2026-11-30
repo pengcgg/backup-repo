@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30 06:56:05 CST",
-  "elapsed_seconds": 863.1,
+  "generated_at": "2026-11-30 16:40:48 CST",
+  "elapsed_seconds": 964.7,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -14,14 +14,14 @@
       "name": "xJEYDAin聚合",
       "ok": true,
       "reason": "ok",
-      "entries": 1911
+      "entries": 1919
     },
     {
       "url": "https://raw.githubusercontent.com/JE668/m3u-checker-max/refs/heads/main/output/live.m3u",
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 3847
+      "entries": 3965
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 340
+      "entries": 337
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -129,32 +129,32 @@
       "entries": 51
     }
   ],
-  "total": 12582,
-  "alive": 6520,
-  "dead": 6062,
-  "alive_ratio": 0.5182,
+  "total": 12696,
+  "alive": 6039,
+  "dead": 6657,
+  "alive_ratio": 0.4757,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 5376,
-  "output_entries": 6084,
+  "channels": 4881,
+  "output_entries": 5588,
   "dead_reasons": {
-    "HTTP 404": 1222,
-    "HTTP 403": 1040,
-    "连接失败": 1013,
-    "子列表/分片不可用": 850,
-    "超时": 721,
-    "ServerDisconnectedError": 241,
-    "空响应": 226,
-    "ClientResponseError": 153,
-    "HTTP 503": 148,
-    "HTTP 429": 103,
+    "HTTP 404": 1380,
+    "HTTP 403": 1029,
+    "子列表/分片不可用": 953,
+    "连接失败": 912,
+    "超时": 729,
+    "HTTP 500": 387,
+    "空响应": 292,
+    "ServerDisconnectedError": 251,
+    "HTTP 503": 185,
+    "ClientResponseError": 150,
+    "HTTP 429": 98,
     "SSL 错误": 72,
-    "HTTP 500": 59,
     "播放列表为空": 59,
-    "返回网页而非流": 37,
-    "m3u8 结构异常": 30,
+    "返回网页而非流": 38,
+    "m3u8 结构异常": 33,
     "HTTP 567": 29,
-    "HTTP 502": 27,
+    "HTTP 502": 26,
     "HTTP 418": 8,
     "HTTP 400": 7,
     "HTTP 523": 5
