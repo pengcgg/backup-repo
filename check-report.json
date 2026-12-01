@@ -1,8 +1,8 @@
 {
-  "total": 1667,
-  "alive": 1644,
-  "dead": 23,
-  "ratio": 0.9862,
+  "total": 1644,
+  "alive": 1643,
+  "dead": 1,
+  "ratio": 0.9994,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -1019,13 +1019,6 @@
     {
       "name": "脱口秀大会肆",
       "url": "http://cfss.cc/cdn/huya/30080243.flv",
-      "group": "💫电视剧频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "聊斋",
-      "url": "http://iptv77.iptv66.eu.org:35455/yy/1382736975",
       "group": "💫电视剧频道_520",
       "ok": true,
       "reason": "ok"
@@ -11538,165 +11531,11 @@
       "reason": "ok"
     },
     {
-      "name": "Q版三国",
-      "url": "http://cfss.cc/cdn/huya/29465871.flv",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "蜡笔小新1",
-      "url": "http://cfss.cc/cdn/huya/11352970.flv",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "古墓系列频道",
-      "url": "http://222.186.39.21:35466/huya/11352913",
-      "group": "💫电影频道_520",
-      "ok": false,
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "快意江湖频道",
-      "url": "http://222.186.39.21:35466/huya/11342435",
-      "group": "💫电影频道_520",
-      "ok": false,
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "天映经典",
-      "url": "http://cdn3.123.rr.kg/stream/live/ccm/",
-      "group": "💫临时频道_520",
-      "ok": false,
-      "reason": "分片不可用(HTTP 404)"
-    },
-    {
-      "name": "象山综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "新昌综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "平湖民生休闲",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "青田电视台",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "萧山生活",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "上虞新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "上虞文化影视",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "庆元电视台",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "东阳影视生活",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(连接失败)"
-    },
-    {
-      "name": "缙云新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "龙泉电视台",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "si神来了",
-      "url": "http://cfss.cc/cdn/huya/11352903.flv",
-      "group": "🌐明星剧场",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "延边卫视",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
-      "group": "🌐卫视节目",
+      "name": "聊斋",
+      "url": "http://iptv77.iptv66.eu.org:35455/yy/1382736975",
+      "group": "💫电视剧频道_520",
       "ok": false,
       "reason": "超时"
-    },
-    {
-      "name": "衢州开化综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "萧山综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan3/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(连接失败)"
-    },
-    {
-      "name": "文成二套",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "萧山新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "永嘉新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
     }
   ]
 }
