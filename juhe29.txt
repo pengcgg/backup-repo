@@ -117,7 +117,6 @@ CCTV1,http://17782331118.top:8188/rtp/235.254.199.51:7980
 陈情令播频道,http://cfss.cc/cdn/huya/29465862.flv
 神医喜来频道,http://cfss.cc/cdn/huya/11601978.flv
 大宋提刑频道,http://cfss.cc/cdn/huya/26355856.flv
-鹊刀门传频道,http://cfss.cc/cdn/huya/29805872.flv
 白鹿原播频道,http://cfss.cc/cdn/huya/11342416.flv
 长相思播频道,http://cfss.cc/cdn/huya/11336593.flv
 你是我的频道,http://cfss.cc/cdn/huya/11352920.flv
@@ -225,7 +224,6 @@ YY轮播17,http://8.155.43.98:35455/yy/1382745088
 经典女神频道,http://222.186.39.21:35466/huya/11352909
 搞笑恐怖频道,http://cfss.cc/cdn/huya/11601960.flv
 国产悬疑频道,http://cfss.cc/cdn/huya/11342395.flv
-梦华录轮播,http://222.186.39.21:35466/huya/11336590
 乡村爱情,http://cfss.cc/cdn/huya/30080255.flv
 
 💫综艺频道,#genre#
