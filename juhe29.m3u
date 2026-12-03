@@ -771,8 +771,6 @@ http://800128.xyz:62888/rtp/233.18.204.180:5140
 http://800128.xyz:62888/rtp/233.18.204.227:5140
 #EXTINF:-1 tvg-name="山东卫视4K50FPS" group-title="💫凤凰秀_520",山东卫视4K50FPS
 http://800128.xyz:62888/rtp/233.18.204.228:5140
-#EXTINF:-1 tvg-name="浙江卫视4K50FPS" group-title="💫凤凰秀_520",浙江卫视4K50FPS
-http://800128.xyz:62888/rtp/233.18.204.229:5140
 #EXTINF:-1 tvg-name="CCTV16-4K" group-title="💫凤凰秀_520",CCTV16-4K
 http://800128.xyz:62888/rtp/233.18.204.114:5140
 #EXTINF:-1 tvg-name="欢笑剧场4K" group-title="💫凤凰秀_520",欢笑剧场4K
@@ -845,8 +843,6 @@ https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="迁西综合" group-title="💫河北地区",迁西综合
 https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="青县综合" group-title="💫河北地区",青县综合
-http://jwcdnqx.hebyun.com.cn/live/qxtvlive1/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="天祝电视台" group-title="💫甘肃地区",天祝电视台
 https://play.kankanlive.com/live/1656487214793905.m3u8
 #EXTINF:-1 tvg-name="永昌电视台" group-title="💫甘肃地区",永昌电视台
@@ -2497,8 +2493,6 @@ https://vdse.bdstatic.com//db8ba0fda2aad9cb15aa32887a160f06.mp4
 https://vdse.bdstatic.com//e4b7325ebf3010673a51a24f948a8a97.mp4
 #EXTINF:-1 tvg-name="《驼铃》《卓玛》《天边》《鸿雁》《天路》草原歌曲" group-title="🌐热歌热舞_520",《驼铃》《卓玛》《天边》《鸿雁》《天路》草原歌曲
 https://vdse.bdstatic.com//f8f4740a4ca7ff31c3a2d8386fc14598.mp4
-#EXTINF:-1 tvg-name="《英雄泪》" group-title="🌐热歌热舞_520",《英雄泪》
-https://vd3.bdstatic.com/mda-ncnp6tm56ngrxbis/360p/h264_delogo/1648055585617071282/mda-ncnp6tm56ngrxbis.mp4
 #EXTINF:-1 tvg-name="【老歌DJ版】《精选8首》" group-title="🌐热歌热舞_520",【老歌DJ版】《精选8首》
 https://vdse.bdstatic.com//525174705415c8773bd465ce4b88b18d.mp4
 #EXTINF:-1 tvg-name="2021《精选5首酒吧DJ舞曲》" group-title="🌐热歌热舞_520",2021《精选5首酒吧DJ舞曲》
@@ -2839,8 +2833,6 @@ http://antiserver.kuwo.cn/anti.s?rid=MUSIC_4247454&response=res&format=mp4&type=
 http://antiserver.kuwo.cn/anti.s?rid=MUSIC_3429064&response=res&format=mp4&type=convert_url
 #EXTINF:-1 tvg-name="天长地久" group-title="🌐抖音热歌",天长地久
 http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1583220&response=res&format=mp4&type=convert_url
-#EXTINF:-1 tvg-name="龙梅子-都说" group-title="🌐抖音热歌",龙梅子-都说
-https://vd3.bdstatic.com:443/mda-ma7cm59x1m4015ip/v2-hknm/1080p/mda-ma7cm59x1m4015ip.mp4
 #EXTINF:-1 tvg-name="一砖一瓦-杨哲" group-title="🌐抖音热歌",一砖一瓦-杨哲
 http://txmov2.a.yximgs.com/upic/2020/11/07/23/BMjAyMDExMDcyMzQxMzZfMTU0MDc1NjUwOF8zODg5OTUwODg5MF8yXzM=_b_B41249b6fddaf4b4ef4bb5aee7c4f431c.mp4
 #EXTINF:-1 tvg-name="雨中相思-龙千玉" group-title="🌐抖音热歌",雨中相思-龙千玉
