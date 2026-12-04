@@ -1,8 +1,8 @@
 {
-  "total": 1637,
-  "alive": 1635,
-  "dead": 2,
-  "ratio": 0.9988,
+  "total": 1635,
+  "alive": 1583,
+  "dead": 52,
+  "ratio": 0.9682,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -95,13 +95,6 @@
     {
       "name": "动漫",
       "url": "http://8.155.43.98:35455/yy/1354143938",
-      "group": "💫少儿频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "陪你看动漫",
-      "url": "http://8.155.43.98:35455/yy/1352866135",
       "group": "💫少儿频道",
       "ok": true,
       "reason": "ok"
@@ -348,13 +341,6 @@
       "name": "红牛TV",
       "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8",
       "group": "💫体育频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "神雕侠侣",
-      "url": "http://8.155.43.98:35455/yy/1351762426",
-      "group": "💫电视剧频道_520",
       "ok": true,
       "reason": "ok"
     },
@@ -1059,43 +1045,8 @@
       "reason": "ok"
     },
     {
-      "name": "正阳门下",
-      "url": "http://8.155.43.98:35455/yy/1354931580",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "少年包青天",
-      "url": "http://8.155.43.98:35455/yy/1382736814",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "监狱剧",
       "url": "http://8.155.43.98:35455/yy/1354933540",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "大片合集",
-      "url": "http://8.155.43.98:35455/yy/1382749895",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "赌神",
-      "url": "http://8.155.43.98:35455/yy/1354889044",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "叶问",
-      "url": "http://8.155.43.98:35455/yy/1382736890",
       "group": "💫歪歪轮播_520",
       "ok": true,
       "reason": "ok"
@@ -1108,43 +1059,8 @@
       "reason": "ok"
     },
     {
-      "name": "叶问全集",
-      "url": "http://8.155.43.98:35455/yy/1382828771",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "公主嫁到",
       "url": "http://8.155.43.98:35455/yy/1382736915",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "辣警狂花",
-      "url": "http://8.155.43.98:35455/yy/1382736892",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "天下第一",
-      "url": "http://8.155.43.98:35455/yy/1382736838",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "西游后传",
-      "url": "http://8.155.43.98:35455/yy/1382736846",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "今夜欢乐颂",
-      "url": "http://8.155.43.98:35455/yy/1382735572",
       "group": "💫歪歪轮播_520",
       "ok": true,
       "reason": "ok"
@@ -1157,13 +1073,6 @@
       "reason": "ok"
     },
     {
-      "name": "炊事班故事",
-      "url": "http://8.155.43.98:35455/yy/1382736885",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "YY轮播1",
       "url": "http://8.155.43.98:35455/yy/1382736818",
       "group": "💫歪歪轮播_520",
@@ -1171,50 +1080,8 @@
       "reason": "ok"
     },
     {
-      "name": "YY轮播2",
-      "url": "http://8.155.43.98:35455/yy/1382736910",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播3",
-      "url": "http://8.155.43.98:35455/yy/1382745085",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "YY轮播4",
       "url": "http://8.155.43.98:35455/yy/1382736886",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播5",
-      "url": "http://8.155.43.98:35455/yy/1382745117",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播7",
-      "url": "http://8.155.43.98:35455/yy/1382745124",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播8",
-      "url": "http://8.155.43.98:35455/yy/1382736891",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播9",
-      "url": "http://8.155.43.98:35455/yy/1382736893",
       "group": "💫歪歪轮播_520",
       "ok": true,
       "reason": "ok"
@@ -1236,27 +1103,6 @@
     {
       "name": "YY轮播14",
       "url": "http://8.155.43.98:35455/yy/1382736917",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播15",
-      "url": "http://8.155.43.98:35455/yy/1382736920",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播16",
-      "url": "http://8.155.43.98:35455/yy/1382745087",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播17",
-      "url": "http://8.155.43.98:35455/yy/1382745088",
       "group": "💫歪歪轮播_520",
       "ok": true,
       "reason": "ok"
@@ -1507,36 +1353,8 @@
       "reason": "ok"
     },
     {
-      "name": "笑声传奇",
-      "url": "http://8.155.43.98:35455/yy/1382736880",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "爆笑小品合集",
       "url": "http://8.155.43.98:35455/yy/1382736821",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "欢乐集结号",
-      "url": "http://8.155.43.98:35455/yy/1382741642",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "欢乐集结号",
-      "url": "http://8.155.43.98:35455/yy/1354931582",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "笑傲帮",
-      "url": "http://8.155.43.98:35455/yy/1382735555",
       "group": "💫综艺频道",
       "ok": true,
       "reason": "ok"
@@ -1549,13 +1367,6 @@
       "reason": "ok"
     },
     {
-      "name": "欢乐集结号",
-      "url": "http://8.155.43.98:35455/yy/1382735550",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "蔡明春晚小品",
       "url": "http://8.155.43.98:35455/yy/1354936177",
       "group": "💫综艺频道",
@@ -1563,36 +1374,8 @@
       "reason": "ok"
     },
     {
-      "name": "欢乐集结号3",
-      "url": "http://8.155.43.98:35455/yy/1382736822",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "本山快乐营爆笑小品",
       "url": "http://8.155.43.98:35455/yy/1354930948",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "欢乐集结号2",
-      "url": "http://8.155.43.98:35455/yy/1354930919",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "一起来笑吧",
-      "url": "http://8.155.43.98:35455/yy/1454859415",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "热门喜剧",
-      "url": "http://8.155.43.98:35455/yy/1354931495",
       "group": "💫综艺频道",
       "ok": true,
       "reason": "ok"
@@ -1612,22 +1395,8 @@
       "reason": "ok"
     },
     {
-      "name": "刘旸教主脱口秀",
-      "url": "http://8.155.43.98:35455/yy/1354930189",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "金牌喜剧班",
       "url": "http://8.155.43.98:35455/yy/1354889009",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "欢乐集结号4",
-      "url": "http://8.155.43.98:35455/yy/1382736889",
       "group": "💫综艺频道",
       "ok": true,
       "reason": "ok"
@@ -1668,29 +1437,8 @@
       "reason": "ok"
     },
     {
-      "name": "老广的味道第3季",
-      "url": "http://8.155.43.98:35455/yy/1382735565",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "老广的味道",
       "url": "http://8.155.43.98:35455/yy/1354932375",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "舌尖上的中国第一季",
-      "url": "http://8.155.43.98:35455/yy/1354930952",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "舌尖上的中国第2季",
-      "url": "http://8.155.43.98:35455/yy/1354930943",
       "group": "💫综艺频道",
       "ok": true,
       "reason": "ok"
@@ -1703,36 +1451,8 @@
       "reason": "ok"
     },
     {
-      "name": "四季的变化",
-      "url": "http://8.155.43.98:35455/yy/1354930816",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "探秘自然奇境",
       "url": "http://8.155.43.98:35455/yy/1382749913",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "动物宝宝大盘点",
-      "url": "http://8.155.43.98:35455/yy/1382736723",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "动物世界",
-      "url": "http://8.155.43.98:35455/yy/1382743138",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "一分钟学道菜",
-      "url": "http://8.155.43.98:35455/yy/1382736901",
       "group": "💫综艺频道",
       "ok": true,
       "reason": "ok"
@@ -1752,29 +1472,8 @@
       "reason": "ok"
     },
     {
-      "name": "史上最赞延时摄影",
-      "url": "http://8.155.43.98:35455/yy/1354658051",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "荒野垂钓",
       "url": "http://8.155.43.98:35455/yy/1382745111",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "海洋幻梦泰剧",
-      "url": "http://8.155.43.98:35455/yy/1382749889",
-      "group": "💫综艺频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "未来中国",
-      "url": "http://8.155.43.98:35455/yy/1354932429",
       "group": "💫综艺频道",
       "ok": true,
       "reason": "ok"
@@ -2851,13 +2550,6 @@
       "reason": "ok"
     },
     {
-      "name": "嵊州综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "平湖新闻综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8",
       "group": "💫浙江地区",
@@ -3721,13 +3413,6 @@
     {
       "name": "林正英电影",
       "url": "http://222.186.39.21:35466/yy/1351505899",
-      "group": "🌐电影经典",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "狂飙",
-      "url": "http://222.186.39.21:35466/yy/1354936131",
       "group": "🌐电影经典",
       "ok": true,
       "reason": "ok"
@@ -7646,13 +7331,6 @@
       "reason": "ok"
     },
     {
-      "name": "衢州开化国家公园",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "衢州衢江综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8",
       "group": "🌐浙江地方",
@@ -7730,20 +7408,6 @@
       "reason": "ok"
     },
     {
-      "name": "舟山嵊泗综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "苍南新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "缙云综合频道",
       "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed",
       "group": "🌐浙江地方",
@@ -7767,13 +7431,6 @@
     {
       "name": "兰溪新闻综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "龙泉新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed",
       "group": "🌐浙江地方",
       "ok": true,
       "reason": "ok"
@@ -7816,27 +7473,6 @@
     {
       "name": "平湖新闻综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "普陀新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "庆元综合频道",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "衢江新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed",
       "group": "🌐浙江地方",
       "ok": true,
       "reason": "ok"
@@ -11475,18 +11111,368 @@
       "reason": "ok"
     },
     {
-      "name": "欢喜冤家的爱情-夏日乐悠悠",
-      "url": "https://live.ottiptv.cc/yy/1354936191",
-      "group": "🌐电影经典",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "剿匪女侠樊梨花",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5218264685959486341_hlsb.m3u8",
-      "group": "🌐香港电影_520",
+      "name": "陪你看动漫",
+      "url": "http://8.155.43.98:35455/yy/1352866135",
+      "group": "💫少儿频道",
       "ok": false,
       "reason": "HTTP 404"
+    },
+    {
+      "name": "神雕侠侣",
+      "url": "http://8.155.43.98:35455/yy/1351762426",
+      "group": "💫电视剧频道_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "正阳门下",
+      "url": "http://8.155.43.98:35455/yy/1354931580",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "少年包青天",
+      "url": "http://8.155.43.98:35455/yy/1382736814",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "大片合集",
+      "url": "http://8.155.43.98:35455/yy/1382749895",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "赌神",
+      "url": "http://8.155.43.98:35455/yy/1354889044",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "叶问",
+      "url": "http://8.155.43.98:35455/yy/1382736890",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "叶问全集",
+      "url": "http://8.155.43.98:35455/yy/1382828771",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "辣警狂花",
+      "url": "http://8.155.43.98:35455/yy/1382736892",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "天下第一",
+      "url": "http://8.155.43.98:35455/yy/1382736838",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "西游后传",
+      "url": "http://8.155.43.98:35455/yy/1382736846",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "今夜欢乐颂",
+      "url": "http://8.155.43.98:35455/yy/1382735572",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "炊事班故事",
+      "url": "http://8.155.43.98:35455/yy/1382736885",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播2",
+      "url": "http://8.155.43.98:35455/yy/1382736910",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播3",
+      "url": "http://8.155.43.98:35455/yy/1382745085",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播5",
+      "url": "http://8.155.43.98:35455/yy/1382745117",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播7",
+      "url": "http://8.155.43.98:35455/yy/1382745124",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播8",
+      "url": "http://8.155.43.98:35455/yy/1382736891",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播9",
+      "url": "http://8.155.43.98:35455/yy/1382736893",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播15",
+      "url": "http://8.155.43.98:35455/yy/1382736920",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播16",
+      "url": "http://8.155.43.98:35455/yy/1382745087",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播17",
+      "url": "http://8.155.43.98:35455/yy/1382745088",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "笑声传奇",
+      "url": "http://8.155.43.98:35455/yy/1382736880",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "欢乐集结号",
+      "url": "http://8.155.43.98:35455/yy/1382741642",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "欢乐集结号",
+      "url": "http://8.155.43.98:35455/yy/1354931582",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "笑傲帮",
+      "url": "http://8.155.43.98:35455/yy/1382735555",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "欢乐集结号",
+      "url": "http://8.155.43.98:35455/yy/1382735550",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "欢乐集结号3",
+      "url": "http://8.155.43.98:35455/yy/1382736822",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "欢乐集结号2",
+      "url": "http://8.155.43.98:35455/yy/1354930919",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "一起来笑吧",
+      "url": "http://8.155.43.98:35455/yy/1454859415",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "热门喜剧",
+      "url": "http://8.155.43.98:35455/yy/1354931495",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "刘旸教主脱口秀",
+      "url": "http://8.155.43.98:35455/yy/1354930189",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "欢乐集结号4",
+      "url": "http://8.155.43.98:35455/yy/1382736889",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "老广的味道第3季",
+      "url": "http://8.155.43.98:35455/yy/1382735565",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "舌尖上的中国第一季",
+      "url": "http://8.155.43.98:35455/yy/1354930952",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "舌尖上的中国第2季",
+      "url": "http://8.155.43.98:35455/yy/1354930943",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "四季的变化",
+      "url": "http://8.155.43.98:35455/yy/1354930816",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "动物宝宝大盘点",
+      "url": "http://8.155.43.98:35455/yy/1382736723",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "动物世界",
+      "url": "http://8.155.43.98:35455/yy/1382743138",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "一分钟学道菜",
+      "url": "http://8.155.43.98:35455/yy/1382736901",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "史上最赞延时摄影",
+      "url": "http://8.155.43.98:35455/yy/1354658051",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "海洋幻梦泰剧",
+      "url": "http://8.155.43.98:35455/yy/1382749889",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "未来中国",
+      "url": "http://8.155.43.98:35455/yy/1354932429",
+      "group": "💫综艺频道",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "嵊州综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "group": "💫浙江地区",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "狂飙",
+      "url": "http://222.186.39.21:35466/yy/1354936131",
+      "group": "🌐电影经典",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "衢州开化国家公园",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "舟山嵊泗综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "苍南新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "龙泉新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "普陀新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "庆元综合频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "衢江新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
     }
   ]
 }
