@@ -1,8 +1,8 @@
 {
-  "total": 1641,
-  "alive": 1637,
-  "dead": 4,
-  "ratio": 0.9976,
+  "total": 1637,
+  "alive": 1635,
+  "dead": 2,
+  "ratio": 0.9988,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -5105,13 +5105,6 @@
       "reason": "ok"
     },
     {
-      "name": "欢喜冤家的爱情-夏日乐悠悠",
-      "url": "https://live.ottiptv.cc/yy/1354936191",
-      "group": "🌐电影经典",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "农家小菜",
       "url": "https://live.ottiptv.cc/yy/1382736894",
       "group": "🌐电影经典",
@@ -7487,13 +7480,6 @@
     {
       "name": "大地亲情（台湾）",
       "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5257952679678685511_hlsb.m3u8",
-      "group": "🌐香港电影_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "剿匪女侠樊梨花",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5218264685959486341_hlsb.m3u8",
       "group": "🌐香港电影_520",
       "ok": true,
       "reason": "ok"
@@ -11489,30 +11475,16 @@
       "reason": "ok"
     },
     {
-      "name": "浙江卫视4K50FPS",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.229:5140",
-      "group": "💫凤凰秀_520",
+      "name": "欢喜冤家的爱情-夏日乐悠悠",
+      "url": "https://live.ottiptv.cc/yy/1354936191",
+      "group": "🌐电影经典",
       "ok": false,
-      "reason": "空响应"
+      "reason": "超时"
     },
     {
-      "name": "青县综合",
-      "url": "http://jwcdnqx.hebyun.com.cn/live/qxtvlive1/1500k/tzwj_video.m3u8",
-      "group": "💫河北地区",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "《英雄泪》",
-      "url": "https://vd3.bdstatic.com/mda-ncnp6tm56ngrxbis/360p/h264_delogo/1648055585617071282/mda-ncnp6tm56ngrxbis.mp4",
-      "group": "🌐热歌热舞_520",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "龙梅子-都说",
-      "url": "https://vd3.bdstatic.com:443/mda-ma7cm59x1m4015ip/v2-hknm/1080p/mda-ma7cm59x1m4015ip.mp4",
-      "group": "🌐抖音热歌",
+      "name": "剿匪女侠樊梨花",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5218264685959486341_hlsb.m3u8",
+      "group": "🌐香港电影_520",
       "ok": false,
       "reason": "HTTP 404"
     }

@@ -776,7 +776,6 @@ YY用户,https://live.ottiptv.cc/yy/1382745103
 超炫科幻大片,https://live.ottiptv.cc/yy/1382736840
 欢乐集结号2,https://live.ottiptv.cc/yy/1354930919
 欢乐集结号4,https://live.ottiptv.cc/yy/1382736889
-欢喜冤家的爱情-夏日乐悠悠,https://live.ottiptv.cc/yy/1354936191
 农家小菜,https://live.ottiptv.cc/yy/1382736894
 欢乐集结号58-70,https://live.ottiptv.cc/yy/1382745119
 妖神记之黑狱篇,https://live.ottiptv.cc/yy/1382745173
@@ -1129,7 +1128,6 @@ Extrema TV (720p),http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 白衣侠女勾魂幡,http://up.gcwduoduo.com/webup/231208/240146c80e13c56391d5073579a112cd.mp4
 隐侠恩仇录,http://up.gcwduoduo.com/webup/231208/feed1fb350e760f34b293a8300ae5520.mp4
 大地亲情（台湾）,https://txmov2.a.kwimgs.com/bs3/video-hls/5257952679678685511_hlsb.m3u8
-剿匪女侠樊梨花,https://txmov2.a.kwimgs.com/bs3/video-hls/5218264685959486341_hlsb.m3u8
 赌神（香港）,https://txmov2.a.kwimgs.com/bs3/video-hls/5230086603510673905_hlsb.m3u8?pkey=AAUyMbVkU7WkimubgX0RPM_gxiBDBZ0O6NjXg8fqHAfjVU3xFbWk1Mq_dhogP1fSZfTuxFuTTP4Q9geCGPwtGGOxQWCeEZMzc8A0cmLTyXrZZWUeTZQtSukPK5Y5UyZPBuM
 有匪破九州青荇记,https://txmov2.a.kwimgs.com/bs3/video-hls/5255700857885340029_hlsb.m3u8
 李小龙传奇,https://txmov2.a.kwimgs.com/bs3/video-hls/5196309636374718238_hlsb.m3u8
