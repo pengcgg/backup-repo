@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04 09:23:24 CST",
-  "elapsed_seconds": 928.0,
+  "generated_at": "2026-12-04 22:10:47 CST",
+  "elapsed_seconds": 1029.2,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -14,14 +14,14 @@
       "name": "xJEYDAin聚合",
       "ok": true,
       "reason": "ok",
-      "entries": 1924
+      "entries": 1919
     },
     {
       "url": "https://raw.githubusercontent.com/JE668/m3u-checker-max/refs/heads/main/output/live.m3u",
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 3802
+      "entries": 3860
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 330
+      "entries": 316
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -126,38 +126,38 @@
       "name": "hujingguang-ChinaIPTV",
       "ok": true,
       "reason": "ok",
-      "entries": 51
+      "entries": 50
     }
   ],
-  "total": 12583,
-  "alive": 5963,
-  "dead": 6620,
-  "alive_ratio": 0.4739,
+  "total": 12595,
+  "alive": 6101,
+  "dead": 6494,
+  "alive_ratio": 0.4844,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 4872,
-  "output_entries": 5560,
+  "channels": 4957,
+  "output_entries": 5655,
   "dead_reasons": {
-    "HTTP 404": 1339,
-    "HTTP 403": 1139,
-    "超时": 1007,
-    "子列表/分片不可用": 870,
-    "连接失败": 684,
-    "HTTP 500": 401,
-    "ServerDisconnectedError": 241,
-    "空响应": 240,
-    "ClientResponseError": 158,
-    "HTTP 503": 135,
-    "HTTP 429": 98,
+    "HTTP 404": 1337,
+    "HTTP 403": 1150,
+    "超时": 1026,
+    "子列表/分片不可用": 865,
+    "连接失败": 634,
+    "HTTP 500": 301,
+    "空响应": 263,
+    "ServerDisconnectedError": 240,
+    "ClientResponseError": 157,
+    "HTTP 503": 119,
+    "HTTP 429": 94,
     "SSL 错误": 74,
-    "播放列表为空": 65,
-    "返回网页而非流": 40,
-    "m3u8 结构异常": 32,
+    "播放列表为空": 63,
+    "返回网页而非流": 38,
+    "m3u8 结构异常": 36,
     "HTTP 567": 30,
     "HTTP 502": 28,
     "HTTP 400": 8,
     "HTTP 418": 8,
-    "HTTP 406": 6
+    "HTTP 504": 6
   },
   "config": {
     "connect_timeout": 5,
