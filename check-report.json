@@ -1,8 +1,8 @@
 {
-  "total": 1573,
-  "alive": 1572,
-  "dead": 1,
-  "ratio": 0.9994,
+  "total": 1572,
+  "alive": 1570,
+  "dead": 2,
+  "ratio": 0.9987,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -2620,13 +2620,6 @@
       "reason": "ok"
     },
     {
-      "name": "邯郸公共",
-      "url": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8",
-      "group": "💫河北地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "邯郸科教",
       "url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8",
       "group": "💫河北地区",
@@ -2734,13 +2727,6 @@
     {
       "name": "WildEarth",
       "url": "https://wildearth-plex.amagi.tv/masterR1080p.m3u8",
-      "group": "🌐其它频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "Love Nature 4K",
-      "url": "https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8",
       "group": "🌐其它频道_520",
       "ok": true,
       "reason": "ok"
@@ -11034,11 +11020,18 @@
       "reason": "ok"
     },
     {
-      "name": "CCTV1",
-      "url": "http://17782331118.top:8188/rtp/235.254.199.51:7980",
-      "group": "💫组播央卫",
+      "name": "邯郸公共",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8",
+      "group": "💫河北地区",
       "ok": false,
-      "reason": "超时"
+      "reason": "子列表/分片不可用(响应过大(>8MB))"
+    },
+    {
+      "name": "Love Nature 4K",
+      "url": "https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8",
+      "group": "🌐其它频道_520",
+      "ok": false,
+      "reason": "子列表/分片不可用(响应过大(>8MB))"
     }
   ]
 }
