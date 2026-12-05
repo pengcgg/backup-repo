@@ -1,8 +1,8 @@
 {
-  "total": 1583,
-  "alive": 1573,
-  "dead": 10,
-  "ratio": 0.9937,
+  "total": 1573,
+  "alive": 1572,
+  "dead": 1,
+  "ratio": 0.9994,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -29,13 +29,6 @@
     "conflicts": []
   },
   "items": [
-    {
-      "name": "CCTV1",
-      "url": "http://17782331118.top:8188/rtp/235.254.199.51:7980",
-      "group": "💫组播央卫",
-      "ok": true,
-      "reason": "ok"
-    },
     {
       "name": "驻马店公共",
       "url": "https://p2hs.vzan.com/slowlive/692736859757132846/live.m3u8",
@@ -11041,74 +11034,11 @@
       "reason": "ok"
     },
     {
-      "name": "周星星轮播",
-      "url": "http://222.186.39.21:35466/huya/11336587",
-      "group": "💫明星轮播_520",
+      "name": "CCTV1",
+      "url": "http://17782331118.top:8188/rtp/235.254.199.51:7980",
+      "group": "💫组播央卫",
       "ok": false,
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "平湖新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "兰溪新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(连接失败)"
-    },
-    {
-      "name": "浙江上虞文化影",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed",
-      "group": "🌐网络直播_520",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "衢州衢江综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(连接失败)"
-    },
-    {
-      "name": "缙云综合频道",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(连接失败)"
-    },
-    {
-      "name": "龙游生活娱乐",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(连接失败)"
-    },
-    {
-      "name": "平湖民生休闲",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(连接失败)"
-    },
-    {
-      "name": "嵊州新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "田电视台",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
+      "reason": "超时"
     }
   ]
 }
