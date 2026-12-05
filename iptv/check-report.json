@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05 16:04:27 CST",
-  "elapsed_seconds": 1002.5,
+  "generated_at": "2026-12-06 01:30:09 CST",
+  "elapsed_seconds": 937.2,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -21,14 +21,14 @@
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 3795
+      "entries": 3781
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
       "name": "Gitee-main-stream",
       "ok": true,
       "reason": "ok",
-      "entries": 337
+      "entries": 373
     },
     {
       "url": "https://tzdr.com/iptv.txt",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 319
+      "entries": 309
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -126,38 +126,38 @@
       "name": "hujingguang-ChinaIPTV",
       "ok": true,
       "reason": "ok",
-      "entries": 49
+      "entries": 50
     }
   ],
-  "total": 12551,
-  "alive": 6024,
-  "dead": 6527,
-  "alive_ratio": 0.48,
+  "total": 12584,
+  "alive": 6117,
+  "dead": 6467,
+  "alive_ratio": 0.4861,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 4853,
-  "output_entries": 5559,
+  "channels": 4902,
+  "output_entries": 5633,
   "dead_reasons": {
-    "HTTP 404": 1357,
-    "HTTP 403": 1147,
-    "超时": 970,
-    "子列表/分片不可用": 922,
-    "连接失败": 532,
-    "HTTP 500": 372,
-    "空响应": 298,
-    "ServerDisconnectedError": 279,
-    "ClientResponseError": 154,
-    "HTTP 429": 99,
-    "HTTP 503": 84,
-    "SSL 错误": 74,
-    "播放列表为空": 65,
-    "返回网页而非流": 40,
-    "m3u8 结构异常": 33,
+    "HTTP 404": 1365,
+    "超时": 1164,
+    "HTTP 403": 1142,
+    "子列表/分片不可用": 892,
+    "连接失败": 520,
+    "HTTP 500": 314,
+    "ServerDisconnectedError": 278,
+    "ClientResponseError": 157,
+    "HTTP 429": 101,
+    "HTTP 503": 95,
+    "空响应": 85,
+    "SSL 错误": 78,
+    "HTTP 502": 76,
+    "播放列表为空": 66,
+    "返回网页而非流": 38,
+    "m3u8 结构异常": 37,
     "HTTP 567": 30,
-    "HTTP 502": 29,
-    "HTTP 522": 13,
     "HTTP 418": 8,
-    "HTTP 400": 7
+    "HTTP 400": 7,
+    "HTTP 523": 5
   },
   "config": {
     "connect_timeout": 5,
