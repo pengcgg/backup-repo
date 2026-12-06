@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06 01:30:09 CST",
-  "elapsed_seconds": 937.2,
+  "generated_at": "2026-12-06 09:57:25 CST",
+  "elapsed_seconds": 903.5,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -21,7 +21,7 @@
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 3781
+      "entries": 3747
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 309
+      "entries": 334
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -119,7 +119,7 @@
       "name": "zwc456baby-iptv_alive",
       "ok": true,
       "reason": "ok",
-      "entries": 30
+      "entries": 29
     },
     {
       "url": "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8",
@@ -129,35 +129,35 @@
       "entries": 50
     }
   ],
-  "total": 12584,
-  "alive": 6117,
-  "dead": 6467,
-  "alive_ratio": 0.4861,
+  "total": 12541,
+  "alive": 5932,
+  "dead": 6609,
+  "alive_ratio": 0.473,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 4902,
-  "output_entries": 5633,
+  "channels": 4779,
+  "output_entries": 5484,
   "dead_reasons": {
-    "HTTP 404": 1365,
-    "超时": 1164,
-    "HTTP 403": 1142,
-    "子列表/分片不可用": 892,
-    "连接失败": 520,
-    "HTTP 500": 314,
+    "HTTP 404": 1350,
+    "HTTP 403": 1164,
+    "超时": 1070,
+    "子列表/分片不可用": 866,
+    "连接失败": 643,
+    "HTTP 500": 423,
     "ServerDisconnectedError": 278,
-    "ClientResponseError": 157,
-    "HTTP 429": 101,
-    "HTTP 503": 95,
-    "空响应": 85,
+    "ClientResponseError": 158,
+    "HTTP 503": 121,
+    "HTTP 429": 93,
+    "空响应": 84,
     "SSL 错误": 78,
-    "HTTP 502": 76,
-    "播放列表为空": 66,
-    "返回网页而非流": 38,
-    "m3u8 结构异常": 37,
-    "HTTP 567": 30,
+    "HTTP 502": 75,
+    "播放列表为空": 67,
+    "返回网页而非流": 40,
+    "m3u8 结构异常": 36,
+    "HTTP 567": 29,
     "HTTP 418": 8,
     "HTTP 400": 7,
-    "HTTP 523": 5
+    "HTTP 504": 5
   },
   "config": {
     "connect_timeout": 5,
