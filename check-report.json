@@ -1,8 +1,8 @@
 {
-  "total": 1572,
-  "alive": 1570,
-  "dead": 2,
-  "ratio": 0.9987,
+  "total": 1570,
+  "alive": 1564,
+  "dead": 6,
+  "ratio": 0.9962,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -1097,13 +1097,6 @@
       "name": "YY轮播14",
       "url": "http://8.155.43.98:35455/yy/1382736917",
       "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "五福星轮播",
-      "url": "http://222.186.39.21:35466/huya/11282233",
-      "group": "💫明星轮播_520",
       "ok": true,
       "reason": "ok"
     },
@@ -3201,13 +3194,6 @@
       "reason": "ok"
     },
     {
-      "name": "CCTV13",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
-      "group": "🌐央视节目",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "CCTV17",
       "url": "https://piccpndali.v.myalicdn.com/audio/cctv17_2.m3u8",
       "group": "🌐央视节目",
@@ -3223,21 +3209,7 @@
     },
     {
       "name": "浙江卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-      "group": "🌐卫视节目",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "浙江卫视",
       "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu3/720p.m3u8",
-      "group": "🌐卫视节目",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "浙江卫视",
-      "url": "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
       "group": "🌐卫视节目",
       "ok": true,
       "reason": "ok"
@@ -3250,22 +3222,8 @@
       "reason": "ok"
     },
     {
-      "name": "内蒙古卫视",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-      "group": "🌐卫视节目",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "深圳卫视",
       "url": "http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8",
-      "group": "🌐卫视节目",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "浙江卫视",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
       "group": "🌐卫视节目",
       "ok": true,
       "reason": "ok"
@@ -11020,18 +10978,46 @@
       "reason": "ok"
     },
     {
-      "name": "邯郸公共",
-      "url": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8",
-      "group": "💫河北地区",
+      "name": "五福星轮播",
+      "url": "http://222.186.39.21:35466/huya/11282233",
+      "group": "💫明星轮播_520",
       "ok": false,
-      "reason": "子列表/分片不可用(响应过大(>8MB))"
+      "reason": "HTTP 403"
     },
     {
-      "name": "Love Nature 4K",
-      "url": "https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8",
-      "group": "🌐其它频道_520",
+      "name": "CCTV13",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
+      "group": "🌐央视节目",
       "ok": false,
-      "reason": "子列表/分片不可用(响应过大(>8MB))"
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "group": "🌐卫视节目",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
+      "group": "🌐卫视节目",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "内蒙古卫视",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+      "group": "🌐卫视节目",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "group": "🌐卫视节目",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
     }
   ]
 }

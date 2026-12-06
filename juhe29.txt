@@ -164,7 +164,6 @@ YY轮播13,http://8.155.43.98:35455/yy/1382736916
 YY轮播14,http://8.155.43.98:35455/yy/1382736917
 
 💫明星轮播_520,#genre#
-五福星轮播,http://222.186.39.21:35466/huya/11282233
 成龙轮播,http://cfss.cc/cdn/huya/11342386.flv
 放映厅轮播,http://cfss.cc/cdn/huya/11602077.flv
 刘德华轮播,http://cfss.cc/cdn/huya/11342424.flv
@@ -498,18 +497,13 @@ CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8
 新疆卫视,http://satellitepull.cnr.cn/live/wxxjws/playlist.m3u8
 
 🌐央视节目,#genre#
-CCTV13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 CCTV17,https://piccpndali.v.myalicdn.com/audio/cctv17_2.m3u8
 CCTV16,https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8
 
 🌐卫视节目,#genre#
-浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 浙江卫视,http://l.cztvcloud.com/channels/lantian/SXpinghu3/720p.m3u8
-浙江卫视,http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
 黑龙江卫视,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
-内蒙古卫视,https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 深圳卫视,http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
-浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 
 🌐电影经典,#genre#
 虎牙_警匪,https://isus.cc/php/huya.php?id=11352886
