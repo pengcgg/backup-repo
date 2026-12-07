@@ -1,8 +1,8 @@
 {
-  "total": 1564,
-  "alive": 1563,
-  "dead": 1,
-  "ratio": 0.9994,
+  "total": 1563,
+  "alive": 1560,
+  "dead": 3,
+  "ratio": 0.9981,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -2788,13 +2788,6 @@
       "reason": "ok"
     },
     {
-      "name": "中天新闻",
-      "url": "http://111.0.115.129:8081/live/000ztxw.m3u8",
-      "group": "🌐四季台湾_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "民视新闻",
       "url": "http://211.72.174.95:8117/0.ts",
       "group": "🌐四季台湾_520",
@@ -3315,13 +3308,6 @@
     {
       "name": "周星驰电影",
       "url": "http://live.ottiptv.cc/huya/11342412",
-      "group": "🌐电影经典",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "林正英电影",
-      "url": "http://222.186.39.21:35466/yy/1351505899",
       "group": "🌐电影经典",
       "ok": true,
       "reason": "ok"
@@ -6871,13 +6857,6 @@
     {
       "name": "Extrema TV (720p)",
       "url": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
-      "group": "🌐国外频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "俄Mpnma TB",
-      "url": "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_Prima/hls/1920x1080@4504/playlist.m3u8",
       "group": "🌐国外频道_520",
       "ok": true,
       "reason": "ok"
@@ -10971,11 +10950,25 @@
       "reason": "ok"
     },
     {
-      "name": "港片轮播",
-      "url": "http://cfss.cc/cdn/huya/11602043.flv",
-      "group": "💫明星轮播_520",
+      "name": "中天新闻",
+      "url": "http://111.0.115.129:8081/live/000ztxw.m3u8",
+      "group": "🌐四季台湾_520",
       "ok": false,
       "reason": "超时"
+    },
+    {
+      "name": "林正英电影",
+      "url": "http://222.186.39.21:35466/yy/1351505899",
+      "group": "🌐电影经典",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "俄Mpnma TB",
+      "url": "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_Prima/hls/1920x1080@4504/playlist.m3u8",
+      "group": "🌐国外频道_520",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
     }
   ]
 }

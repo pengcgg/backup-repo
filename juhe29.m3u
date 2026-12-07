@@ -787,8 +787,6 @@ http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 http://167.88.62.43:64012/0.ts
 #EXTINF:-1 tvg-name="香港C+" group-title="🌐极速港台_520",香港C+
 http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/index.m3u8
-#EXTINF:-1 tvg-name="中天新闻" group-title="🌐四季台湾_520",中天新闻
-http://111.0.115.129:8081/live/000ztxw.m3u8
 #EXTINF:-1 tvg-name="民视新闻" group-title="🌐四季台湾_520",民视新闻
 http://211.72.174.95:8117/0.ts
 #EXTINF:-1 tvg-name="中视" group-title="🌐四季台湾_520",中视
@@ -939,8 +937,6 @@ http://live.ottiptv.cc/huya/26355864
 http://live.ottiptv.cc/huya/11336726
 #EXTINF:-1 tvg-name="周星驰电影" group-title="🌐电影经典",周星驰电影
 http://live.ottiptv.cc/huya/11342412
-#EXTINF:-1 tvg-name="林正英电影" group-title="🌐电影经典",林正英电影
-http://222.186.39.21:35466/yy/1351505899
 #EXTINF:-1 tvg-name="林正英电影" group-title="🌐电影经典",林正英电影
 https://live.ottiptv.cc/yy/1351505899
 #EXTINF:-1 tvg-name="举起手来-惊险抗日" group-title="🌐电影经典",举起手来-惊险抗日
@@ -1955,8 +1951,6 @@ http://210.92.207.38:40001
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 #EXTINF:-1 tvg-name="Extrema TV (720p)" group-title="🌐国外频道_520",Extrema TV (720p)
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
-#EXTINF:-1 tvg-name="俄Mpnma TB" group-title="🌐国外频道_520",俄Mpnma TB
-http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_Prima/hls/1920x1080@4504/playlist.m3u8
 #EXTINF:-1 tvg-name="俄Mnp24 HD" group-title="🌐国外频道_520",俄Mnp24 HD
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1 tvg-name="俄К16" group-title="🌐国外频道_520",俄К16
