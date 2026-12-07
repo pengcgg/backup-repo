@@ -182,7 +182,6 @@ YY轮播14,http://8.155.43.98:35455/yy/1382736917
 黄渤轮播,http://cfss.cc/cdn/huya/11352876.flv
 强森轮播,http://cfss.cc/cdn/huya/21059581.flv
 玄幻轮播,http://cfss.cc/cdn/huya/11342414.flv
-港片轮播,http://cfss.cc/cdn/huya/11602043.flv
 国产轮播,http://cfss.cc/cdn/huya/11352973.flv
 怪兽轮播,http://cfss.cc/cdn/huya/21059577.flv
 武侠轮播,http://cfss.cc/cdn/huya/11342427.flv

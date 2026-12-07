@@ -1,8 +1,8 @@
 {
   "total": 1564,
-  "alive": 1564,
-  "dead": 0,
-  "ratio": 1.0,
+  "alive": 1563,
+  "dead": 1,
+  "ratio": 0.9994,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -1222,13 +1222,6 @@
     {
       "name": "玄幻轮播",
       "url": "http://cfss.cc/cdn/huya/11342414.flv",
-      "group": "💫明星轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "港片轮播",
-      "url": "http://cfss.cc/cdn/huya/11602043.flv",
       "group": "💫明星轮播_520",
       "ok": true,
       "reason": "ok"
@@ -10976,6 +10969,13 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
+    },
+    {
+      "name": "港片轮播",
+      "url": "http://cfss.cc/cdn/huya/11602043.flv",
+      "group": "💫明星轮播_520",
+      "ok": false,
+      "reason": "超时"
     }
   ]
 }
