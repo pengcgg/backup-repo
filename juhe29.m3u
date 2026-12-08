@@ -667,12 +667,8 @@ http://800128.xyz:62888/rtp/233.18.204.187:5140
 http://800128.xyz:62888/rtp/233.18.204.95:5140
 #EXTINF:-1 tvg-name="陕西卫视" group-title="💫凤凰秀_520",陕西卫视
 http://800128.xyz:62888/rtp/233.18.204.135:5140
-#EXTINF:-1 tvg-name="云南卫视" group-title="💫凤凰秀_520",云南卫视
-http://800128.xyz:62888/rtp/233.18.204.106:5140
 #EXTINF:-1 tvg-name="女性时尚" group-title="💫凤凰秀_520",女性时尚
 http://800128.xyz:62888/rtp/233.18.204.180:5140
-#EXTINF:-1 tvg-name="湖南卫视4K50FPS" group-title="💫凤凰秀_520",湖南卫视4K50FPS
-http://800128.xyz:62888/rtp/233.18.204.227:5140
 #EXTINF:-1 tvg-name="山东卫视4K50FPS" group-title="💫凤凰秀_520",山东卫视4K50FPS
 http://800128.xyz:62888/rtp/233.18.204.228:5140
 #EXTINF:-1 tvg-name="CCTV16-4K" group-title="💫凤凰秀_520",CCTV16-4K
@@ -909,8 +905,6 @@ http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 https://isus.cc/php/huya.php?id=11352886
 #EXTINF:-1 tvg-name="亮剑" group-title="🌐电影经典",亮剑
 http://222.186.39.21:35466/huya/30080238
-#EXTINF:-1 tvg-name="大宋提刑官" group-title="🌐电影经典",大宋提刑官
-http://222.186.39.21:35466/huya/26355856
 #EXTINF:-1 tvg-name="亮剑" group-title="🌐电影经典",亮剑
 http://live.ottiptv.cc/huya/30080238
 #EXTINF:-1 tvg-name="鹿鼎记" group-title="🌐电影经典",鹿鼎记

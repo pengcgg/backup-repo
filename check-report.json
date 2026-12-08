@@ -1,8 +1,8 @@
 {
-  "total": 1560,
-  "alive": 1550,
-  "dead": 10,
-  "ratio": 0.9936,
+  "total": 1550,
+  "alive": 1547,
+  "dead": 3,
+  "ratio": 0.9981,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -2368,22 +2368,8 @@
       "reason": "ok"
     },
     {
-      "name": "云南卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.106:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "女性时尚",
       "url": "http://800128.xyz:62888/rtp/233.18.204.180:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "湖南卫视4K50FPS",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.227:5140",
       "group": "💫凤凰秀_520",
       "ok": true,
       "reason": "ok"
@@ -3210,13 +3196,6 @@
     {
       "name": "亮剑",
       "url": "http://222.186.39.21:35466/huya/30080238",
-      "group": "🌐电影经典",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "大宋提刑官",
-      "url": "http://222.186.39.21:35466/huya/26355856",
       "group": "🌐电影经典",
       "ok": true,
       "reason": "ok"
@@ -10880,74 +10859,25 @@
       "reason": "ok"
     },
     {
-      "name": "家有儿女",
-      "url": "http://cfss.cc/cdn/huya/11352872.flv",
-      "group": "💫电视剧频道_520",
+      "name": "云南卫视",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.106:5140",
+      "group": "💫凤凰秀_520",
       "ok": false,
-      "reason": "超时"
+      "reason": "空响应"
     },
     {
-      "name": "浙江卫视",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu3/720p.m3u8",
-      "group": "🌐卫视节目",
+      "name": "湖南卫视4K50FPS",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.227:5140",
+      "group": "💫凤凰秀_520",
       "ok": false,
-      "reason": "子列表/分片不可用(超时)"
+      "reason": "空响应"
     },
     {
-      "name": "诸暨新闻",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
-      "group": "🌐浙江地方",
+      "name": "大宋提刑官",
+      "url": "http://222.186.39.21:35466/huya/26355856",
+      "group": "🌐电影经典",
       "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "苍南新闻",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "洞头综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "开化新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "龙游新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "文成综合频道",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "余杭综合频道",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "诸暨新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed#EXTINF:-1%20group-title=%22%E2%80%A2%E9%9F%B3%E4%B9%90%22%E9%9F%B3%E4%B9%90%E7%9F%B3%E6%A6%B4",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
+      "reason": "HTTP 403"
     }
   ]
 }
