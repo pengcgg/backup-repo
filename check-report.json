@@ -1,8 +1,8 @@
 {
-  "total": 1563,
-  "alive": 1560,
-  "dead": 3,
-  "ratio": 0.9981,
+  "total": 1560,
+  "alive": 1550,
+  "dead": 10,
+  "ratio": 0.9936,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -844,13 +844,6 @@
     {
       "name": "爱情公寓",
       "url": "http://cfss.cc/cdn/huya/11336726.flv",
-      "group": "💫电视剧频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "家有儿女",
-      "url": "http://cfss.cc/cdn/huya/11352872.flv",
       "group": "💫电视剧频道_520",
       "ok": true,
       "reason": "ok"
@@ -3190,13 +3183,6 @@
       "name": "CCTV16",
       "url": "https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8",
       "group": "🌐央视节目",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "浙江卫视",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu3/720p.m3u8",
-      "group": "🌐卫视节目",
       "ok": true,
       "reason": "ok"
     },
@@ -7240,29 +7226,8 @@
       "reason": "ok"
     },
     {
-      "name": "诸暨新闻",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "上虞新商都",
       "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "苍南新闻",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "洞头综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8",
       "group": "🌐浙江地方",
       "ok": true,
       "reason": "ok"
@@ -7289,22 +7254,8 @@
       "reason": "ok"
     },
     {
-      "name": "开化新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "兰溪新闻综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "龙游新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed",
       "group": "🌐浙江地方",
       "ok": true,
       "reason": "ok"
@@ -7352,13 +7303,6 @@
       "reason": "ok"
     },
     {
-      "name": "文成综合频道",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "萧山生活频道",
       "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed",
       "group": "🌐浙江地方",
@@ -7366,22 +7310,8 @@
       "reason": "ok"
     },
     {
-      "name": "余杭综合频道",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "云和新闻综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "诸暨新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed#EXTINF:-1%20group-title=%22%E2%80%A2%E9%9F%B3%E4%B9%90%22%E9%9F%B3%E4%B9%90%E7%9F%B3%E6%A6%B4",
       "group": "🌐浙江地方",
       "ok": true,
       "reason": "ok"
@@ -10950,23 +10880,72 @@
       "reason": "ok"
     },
     {
-      "name": "中天新闻",
-      "url": "http://111.0.115.129:8081/live/000ztxw.m3u8",
-      "group": "🌐四季台湾_520",
+      "name": "家有儿女",
+      "url": "http://cfss.cc/cdn/huya/11352872.flv",
+      "group": "💫电视剧频道_520",
       "ok": false,
       "reason": "超时"
     },
     {
-      "name": "林正英电影",
-      "url": "http://222.186.39.21:35466/yy/1351505899",
-      "group": "🌐电影经典",
+      "name": "浙江卫视",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu3/720p.m3u8",
+      "group": "🌐卫视节目",
       "ok": false,
-      "reason": "HTTP 404"
+      "reason": "子列表/分片不可用(超时)"
     },
     {
-      "name": "俄Mpnma TB",
-      "url": "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_Prima/hls/1920x1080@4504/playlist.m3u8",
-      "group": "🌐国外频道_520",
+      "name": "诸暨新闻",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "苍南新闻",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "洞头综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "开化新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "龙游新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "文成综合频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "余杭综合频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "诸暨新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed#EXTINF:-1%20group-title=%22%E2%80%A2%E9%9F%B3%E4%B9%90%22%E9%9F%B3%E4%B9%90%E7%9F%B3%E6%A6%B4",
+      "group": "🌐浙江地方",
       "ok": false,
       "reason": "子列表/分片不可用(超时)"
     }
