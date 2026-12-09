@@ -707,8 +707,6 @@ http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
 http://ali-xwl.cztv.com/live/channel10720Plxw.m3u8
 #EXTINF:-1 tvg-name="余姚新闻综合" group-title="💫浙江地区",余姚新闻综合
 http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
-#EXTINF:-1 tvg-name="普陀电视台" group-title="💫浙江地区",普陀电视台
-http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
 #EXTINF:-1 tvg-name="南京新闻综合" group-title="💫江苏地区",南京新闻综合
 http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
 #EXTINF:-1 tvg-name="南京教科" group-title="💫江苏地区",南京教科
@@ -791,8 +789,6 @@ http://211.72.174.95:8114/0.ts
 http://211.72.174.95:8138/0.ts
 #EXTINF:-1 tvg-name="中视经典" group-title="🌐四季台湾_520",中视经典
 http://167.88.62.43:64008/0.ts
-#EXTINF:-1 tvg-name="中视箐采" group-title="🌐四季台湾_520",中视箐采
-http://167.88.62.43:64009/0.ts
 #EXTINF:-1 tvg-name="美食星球" group-title="🌐四季台湾_520",美食星球
 http://167.88.62.43:64017/0.ts
 #EXTINF:-1 tvg-name="非凡新闻" group-title="🌐四季台湾_520",非凡新闻

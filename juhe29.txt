@@ -375,7 +375,6 @@ BesTV4K电影,http://800128.xyz:62888/rtp/233.18.204.169:5140
 浙江国际,http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
 浙江国际,http://ali-xwl.cztv.com/live/channel10720Plxw.m3u8
 余姚新闻综合,http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
-普陀电视台,http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
 
 💫江苏地区,#genre#
 南京新闻综合,http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
@@ -433,7 +432,6 @@ TVB Plus,http://167.88.62.43:64012/0.ts
 华视,http://211.72.174.95:8114/0.ts
 东森新闻,http://211.72.174.95:8138/0.ts
 中视经典,http://167.88.62.43:64008/0.ts
-中视箐采,http://167.88.62.43:64009/0.ts
 美食星球,http://167.88.62.43:64017/0.ts
 非凡新闻,http://167.88.62.43:64018/0.ts
 tvbs,http://61.221.215.25:8800/hls/9/index.m3u8

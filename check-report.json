@@ -1,8 +1,8 @@
 {
-  "total": 1550,
-  "alive": 1547,
-  "dead": 3,
-  "ratio": 0.9981,
+  "total": 1547,
+  "alive": 1545,
+  "dead": 2,
+  "ratio": 0.9987,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -2508,13 +2508,6 @@
       "reason": "ok"
     },
     {
-      "name": "普陀电视台",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "南京新闻综合",
       "url": "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8",
       "group": "💫江苏地区",
@@ -2797,13 +2790,6 @@
     {
       "name": "中视经典",
       "url": "http://167.88.62.43:64008/0.ts",
-      "group": "🌐四季台湾_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "中视箐采",
-      "url": "http://167.88.62.43:64009/0.ts",
       "group": "🌐四季台湾_520",
       "ok": true,
       "reason": "ok"
@@ -10859,25 +10845,18 @@
       "reason": "ok"
     },
     {
-      "name": "云南卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.106:5140",
-      "group": "💫凤凰秀_520",
+      "name": "普陀电视台",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8",
+      "group": "💫浙江地区",
       "ok": false,
-      "reason": "空响应"
+      "reason": "子列表/分片不可用(超时)"
     },
     {
-      "name": "湖南卫视4K50FPS",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.227:5140",
-      "group": "💫凤凰秀_520",
+      "name": "中视箐采",
+      "url": "http://167.88.62.43:64009/0.ts",
+      "group": "🌐四季台湾_520",
       "ok": false,
       "reason": "空响应"
-    },
-    {
-      "name": "大宋提刑官",
-      "url": "http://222.186.39.21:35466/huya/26355856",
-      "group": "🌐电影经典",
-      "ok": false,
-      "reason": "HTTP 403"
     }
   ]
 }
