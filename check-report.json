@@ -1,8 +1,8 @@
 {
-  "total": 1547,
-  "alive": 1545,
-  "dead": 2,
-  "ratio": 0.9987,
+  "total": 1545,
+  "alive": 1540,
+  "dead": 5,
+  "ratio": 0.9968,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -327,13 +327,6 @@
       "name": "河北4K",
       "url": "https://event.pull.hebtv.com:443/live/live101.m3u8",
       "group": "💫4K频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "红牛TV",
-      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8",
-      "group": "💫体育频道_520",
       "ok": true,
       "reason": "ok"
     },
@@ -2179,13 +2172,6 @@
       "reason": "ok"
     },
     {
-      "name": "Red Bull TV",
-      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8",
-      "group": "💫老电影",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "NHL FAST",
       "url": "https://nhl-firetv.amagi.tv/playlist1080p.m3u8",
       "group": "💫老电影",
@@ -2382,13 +2368,6 @@
       "reason": "ok"
     },
     {
-      "name": "CCTV16-4K",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.114:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "欢笑剧场4K",
       "url": "http://800128.xyz:62888/rtp/233.18.204.115:5140",
       "group": "💫凤凰秀_520",
@@ -2571,13 +2550,6 @@
       "reason": "ok"
     },
     {
-      "name": "邯郸新闻",
-      "url": "https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8",
-      "group": "💫河北地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "邯郸科教",
       "url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8",
       "group": "💫河北地区",
@@ -2637,13 +2609,6 @@
       "name": "电影周星星",
       "url": "http://live.metshop.top/huya/11336587?cdn=alicdn,电影周星星",
       "group": "💫电影",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "Red Bull TV",
-      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
-      "group": "🌐其它频道_520",
       "ok": true,
       "reason": "ok"
     },
@@ -10845,18 +10810,39 @@
       "reason": "ok"
     },
     {
-      "name": "普陀电视台",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8",
-      "group": "💫浙江地区",
+      "name": "红牛TV",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8",
+      "group": "💫体育频道_520",
       "ok": false,
-      "reason": "子列表/分片不可用(超时)"
+      "reason": "HTTP 404"
     },
     {
-      "name": "中视箐采",
-      "url": "http://167.88.62.43:64009/0.ts",
-      "group": "🌐四季台湾_520",
+      "name": "Red Bull TV",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8",
+      "group": "💫老电影",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "CCTV16-4K",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.114:5140",
+      "group": "💫凤凰秀_520",
       "ok": false,
       "reason": "空响应"
+    },
+    {
+      "name": "邯郸新闻",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8",
+      "group": "💫河北地区",
+      "ok": false,
+      "reason": "子列表/分片不可用(响应过大(>8MB))"
+    },
+    {
+      "name": "Red Bull TV",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+      "group": "🌐其它频道_520",
+      "ok": false,
+      "reason": "子列表/分片不可用(HTTP 404)"
     }
   ]
 }

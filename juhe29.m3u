@@ -85,8 +85,6 @@ https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-name="河北4K" group-title="💫4K频道",河北4K
 https://event.pull.hebtv.com:443/live/live101.m3u8
-#EXTINF:-1 tvg-name="红牛TV" group-title="💫体育频道_520",红牛TV
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
 #EXTINF:-1 tvg-name="还珠格格" group-title="💫电视剧频道_520",还珠格格
 http://cfss.cc/cdn/huya/30080241.flv
 #EXTINF:-1 tvg-name="雪豹电视轮播" group-title="💫电视剧频道_520",雪豹电视轮播
@@ -613,8 +611,6 @@ https://txmov2.a.kwimgs.com/upic/2021/10/09/08/BMjAyMTEwMDkwODQ5NDNfMTI0MzE0NjMy
 https://txmov2.a.kwimgs.com/upic/2021/02/22/22/BMjAyMTAyMjIyMjU2NDFfMTI0MzE0NjMyOF80NDg1MDgzMTY5NF8yXzM=_b_B35aa4e9376173041991a9a379ff4ac56.mp4
 #EXTINF:-1 tvg-name="World Poker Tour" group-title="💫老电影",World Poker Tour
 https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-name="Red Bull TV" group-title="💫老电影",Red Bull TV
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
 #EXTINF:-1 tvg-name="NHL FAST" group-title="💫老电影",NHL FAST
 https://nhl-firetv.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-name="Sky Racing 1" group-title="💫老电影",Sky Racing 1
@@ -671,8 +667,6 @@ http://800128.xyz:62888/rtp/233.18.204.135:5140
 http://800128.xyz:62888/rtp/233.18.204.180:5140
 #EXTINF:-1 tvg-name="山东卫视4K50FPS" group-title="💫凤凰秀_520",山东卫视4K50FPS
 http://800128.xyz:62888/rtp/233.18.204.228:5140
-#EXTINF:-1 tvg-name="CCTV16-4K" group-title="💫凤凰秀_520",CCTV16-4K
-http://800128.xyz:62888/rtp/233.18.204.114:5140
 #EXTINF:-1 tvg-name="欢笑剧场4K" group-title="💫凤凰秀_520",欢笑剧场4K
 http://800128.xyz:62888/rtp/233.18.204.115:5140
 #EXTINF:-1 tvg-name="BesTV电影介绍" group-title="💫凤凰秀_520",BesTV电影介绍
@@ -725,8 +719,6 @@ https://stream.hrbtv.net/zxpd/sd/live.m3u8
 http://stream.hrbtv.net/ylpd/sd/live.m3u8
 #EXTINF:-1 tvg-name="哈尔滨影视" group-title="💫黑龙江地区",哈尔滨影视
 https://stream.hrbtv.net/yspd/sd/live.m3u8
-#EXTINF:-1 tvg-name="邯郸新闻" group-title="💫河北地区",邯郸新闻
-https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="邯郸科教" group-title="💫河北地区",邯郸科教
 https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="兴隆综合" group-title="💫河北地区",兴隆综合
@@ -745,8 +737,6 @@ http://live.metshop.top/huya/11342424?cdn=alicdn,电影刘德华
 http://live.metshop.top/huya/11352941?cdn=alicdn,电影功夫片
 #EXTINF:-1 tvg-name="电影周星星" group-title="💫电影",电影周星星
 http://live.metshop.top/huya/11336587?cdn=alicdn,电影周星星
-#EXTINF:-1 tvg-name="Red Bull TV" group-title="🌐其它频道_520",Red Bull TV
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1 tvg-name="湖南卫视4K" group-title="🌐其它频道_520",湖南卫视4K
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-name="公视高清" group-title="🌐其它频道_520",公视高清

@@ -47,9 +47,6 @@
 湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
 
-💫体育频道_520,#genre#
-红牛TV,https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
-
 💫电视剧频道_520,#genre#
 还珠格格,http://cfss.cc/cdn/huya/30080241.flv
 雪豹电视轮播,http://cfss.cc/cdn/huya/29580970.flv
@@ -324,7 +321,6 @@ BBC地球无限,http://8.155.43.98:35455/yy/1382735625
 镖行天下之牡丹阁,https://txmov2.a.kwimgs.com/upic/2021/10/09/08/BMjAyMTEwMDkwODQ5NDNfMTI0MzE0NjMyOF81ODczMzA0Nzc5NF8yXzM=_b_B6cdb22f97b91445496f73514fc915bdd.mp4
 赌侠2之上海滩赌圣,https://txmov2.a.kwimgs.com/upic/2021/02/22/22/BMjAyMTAyMjIyMjU2NDFfMTI0MzE0NjMyOF80NDg1MDgzMTY5NF8yXzM=_b_B35aa4e9376173041991a9a379ff4ac56.mp4
 World Poker Tour,https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
-Red Bull TV,https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
 NHL FAST,https://nhl-firetv.amagi.tv/playlist1080p.m3u8
 Sky Racing 1,https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 Sky Racing 2,https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8
@@ -355,7 +351,6 @@ CETV早期教育,http://800128.xyz:62888/rtp/233.18.204.187:5140
 陕西卫视,http://800128.xyz:62888/rtp/233.18.204.135:5140
 女性时尚,http://800128.xyz:62888/rtp/233.18.204.180:5140
 山东卫视4K50FPS,http://800128.xyz:62888/rtp/233.18.204.228:5140
-CCTV16-4K,http://800128.xyz:62888/rtp/233.18.204.114:5140
 欢笑剧场4K,http://800128.xyz:62888/rtp/233.18.204.115:5140
 BesTV电影介绍,http://800128.xyz:62888/rtp/233.18.204.116:5140
 BesTV4K电影,http://800128.xyz:62888/rtp/233.18.204.169:5140
@@ -390,7 +385,6 @@ BesTV4K电影,http://800128.xyz:62888/rtp/233.18.204.169:5140
 哈尔滨影视,https://stream.hrbtv.net/yspd/sd/live.m3u8
 
 💫河北地区,#genre#
-邯郸新闻,https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
 邯郸科教,https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 兴隆综合,https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 迁西综合,https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8
@@ -406,7 +400,6 @@ BesTV4K电影,http://800128.xyz:62888/rtp/233.18.204.169:5140
 电影周星星,http://live.metshop.top/huya/11336587?cdn=alicdn,电影周星星
 
 🌐其它频道_520,#genre#
-Red Bull TV,https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 公视高清,http://211.72.174.95:8116/0.ts
 民视高清,http://211.72.174.95:8115/0.ts
