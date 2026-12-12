@@ -1,8 +1,8 @@
 {
-  "total": 1538,
-  "alive": 1524,
-  "dead": 14,
-  "ratio": 0.9909,
+  "total": 1524,
+  "alive": 1522,
+  "dead": 2,
+  "ratio": 0.9987,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -2858,13 +2858,6 @@
       "reason": "ok"
     },
     {
-      "name": "都市剧专区",
-      "url": "http://cfss.cc/cdn/huya/29982666.flv",
-      "group": "🌐电视剧场",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "刑侦剧专区",
       "url": "http://cfss.cc/cdn/huya/20969130.flv",
       "group": "🌐电视剧场",
@@ -4946,13 +4939,6 @@
     {
       "name": "封神：祸商",
       "url": "https://live.ottiptv.cc/yy/1354932407",
-      "group": "🌐电影经典",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "娘亲舅大",
-      "url": "https://live.ottiptv.cc/yy/1354932360",
       "group": "🌐电影经典",
       "ok": true,
       "reason": "ok"
@@ -10698,102 +10684,18 @@
       "reason": "ok"
     },
     {
-      "name": "柯南",
-      "url": "http://cfss.cc/cdn/huya/30080236.flv",
-      "group": "💫少儿频道",
+      "name": "都市剧专区",
+      "url": "http://cfss.cc/cdn/huya/29982666.flv",
+      "group": "🌐电视剧场",
       "ok": false,
       "reason": "返回网页而非流"
     },
     {
-      "name": "柯南",
-      "url": "http://cfss.cc/cdn/huya/30080148.flv",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "返回网页而非流"
-    },
-    {
-      "name": "活佛济公频道",
-      "url": "http://cfss.cc/cdn/huya/23903123.flv",
-      "group": "💫电视剧频道_520",
-      "ok": false,
-      "reason": "返回网页而非流"
-    },
-    {
-      "name": "医馆笑传频道",
-      "url": "http://cfss.cc/cdn/huya/11352891.flv",
-      "group": "💫电视剧频道_520",
-      "ok": false,
-      "reason": "返回网页而非流"
-    },
-    {
-      "name": "庆余年二",
-      "url": "http://cfss.cc/cdn/huya/23740156.flv",
-      "group": "💫电视剧频道_520",
-      "ok": false,
-      "reason": "返回网页而非流"
-    },
-    {
-      "name": "沈腾轮播",
-      "url": "http://cfss.cc/cdn/huya/11601968.flv",
-      "group": "💫明星轮播_520",
-      "ok": false,
-      "reason": "返回网页而非流"
-    },
-    {
-      "name": "经典女神频道",
-      "url": "http://222.186.39.21:35466/huya/11352909",
-      "group": "💫电影频道_520",
-      "ok": false,
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "黑龙江卫视",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
-      "group": "🌐卫视节目",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "电影百团大战",
-      "url": "https://live.ottiptv.cc/yy/1382736871",
+      "name": "娘亲舅大",
+      "url": "https://live.ottiptv.cc/yy/1354932360",
       "group": "🌐电影经典",
       "ok": false,
       "reason": "超时"
-    },
-    {
-      "name": "上虞新商都",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "永嘉新闻",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "宁波-余姚综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "平湖新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "云和新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
     }
   ]
 }

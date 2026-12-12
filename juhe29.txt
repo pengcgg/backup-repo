@@ -443,7 +443,6 @@ tvbs,http://61.221.215.25:8800/hls/9/index.m3u8
 学不会系列,http://cfss.cc/cdn/huya/11352945.flv
 
 🌐电视剧场,#genre#
-都市剧专区,http://cfss.cc/cdn/huya/29982666.flv
 刑侦剧专区,http://cfss.cc/cdn/huya/20969130.flv
 僵尸剧专区,http://cfss.cc/cdn/huya/23865148.flv
 英国剧专区,http://cfss.cc/cdn/huya/29982659.flv
@@ -750,7 +749,6 @@ PK地球神,https://live.ottiptv.cc/yy/1382736872
 每天都要快乐哦！,https://live.ottiptv.cc/yy/1354930909
 一段关于救赎与坚守的西部传奇,https://live.ottiptv.cc/yy/1382741640
 封神：祸商,https://live.ottiptv.cc/yy/1354932407
-娘亲舅大,https://live.ottiptv.cc/yy/1354932360
 悬疑反转，直击真相,https://live.ottiptv.cc/yy/1354930954
 热血战争巨作,https://live.ottiptv.cc/yy/1382745087
 动作大片,https://live.ottiptv.cc/yy/1354888739
