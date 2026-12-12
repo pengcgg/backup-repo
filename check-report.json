@@ -1,6 +1,6 @@
 {
-  "total": 1524,
-  "alive": 1522,
+  "total": 1522,
+  "alive": 1520,
   "dead": 2,
   "ratio": 0.9987,
   "protected": false,
@@ -242,13 +242,6 @@
     {
       "name": "不良人",
       "url": "http://cfss.cc/cdn/huya/30080218.flv",
-      "group": "💫少儿频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "哪吒传奇",
-      "url": "http://cfss.cc/cdn/huya/26355782.flv",
       "group": "💫少儿频道",
       "ok": true,
       "reason": "ok"
@@ -7520,13 +7513,6 @@
       "reason": "ok"
     },
     {
-      "name": "四川|营山电视台",
-      "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8",
-      "group": "🌐四川地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "泸州新闻综合",
       "url": "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8",
       "group": "🌐四川地方",
@@ -10684,16 +10670,16 @@
       "reason": "ok"
     },
     {
-      "name": "都市剧专区",
-      "url": "http://cfss.cc/cdn/huya/29982666.flv",
-      "group": "🌐电视剧场",
+      "name": "哪吒传奇",
+      "url": "http://cfss.cc/cdn/huya/26355782.flv",
+      "group": "💫少儿频道",
       "ok": false,
-      "reason": "返回网页而非流"
+      "reason": "HTTP 404"
     },
     {
-      "name": "娘亲舅大",
-      "url": "https://live.ottiptv.cc/yy/1354932360",
-      "group": "🌐电影经典",
+      "name": "四川|营山电视台",
+      "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8",
+      "group": "🌐四川地方",
       "ok": false,
       "reason": "超时"
     }

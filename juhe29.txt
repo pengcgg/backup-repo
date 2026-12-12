@@ -32,7 +32,6 @@
 全职高手,http://cfss.cc/cdn/huya/21059628.flv
 猫和老鼠,http://cfss.cc/cdn/huya/11352879.flv
 不良人,http://cfss.cc/cdn/huya/30080218.flv
-哪吒传奇,http://cfss.cc/cdn/huya/26355782.flv
 瑞克莫迪,http://cfss.cc/cdn/huya/29982655.flv
 总动员电影,http://cfss.cc/cdn/huya/30080256.flv
 四驱兄弟,http://cfss.cc/cdn/huya/11352922.flv
@@ -1139,7 +1138,6 @@ Extrema TV (720p),http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 🌐四川地方,#genre#
 四川|巴中综合,http://ocj2.kksmg.com/ocj1/ocj1.m3u8
 四川|金川新闻综合,http://live.jinchuanrmt.com:90/live/zhxw.m3u8
-四川|营山电视台,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8
 泸州新闻综合,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
 泸州公共频道,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel102221/playlist.m3u8
 泸州科教频道,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8
