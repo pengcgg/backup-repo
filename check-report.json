@@ -1,8 +1,8 @@
 {
-  "total": 1522,
-  "alive": 1520,
-  "dead": 2,
-  "ratio": 0.9987,
+  "total": 1520,
+  "alive": 1508,
+  "dead": 12,
+  "ratio": 0.9921,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -984,55 +984,6 @@
     {
       "name": "陈情令",
       "url": "http://8.155.43.98:35455/yy/1382745121",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "公主嫁到",
-      "url": "http://8.155.43.98:35455/yy/1382736915",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "欢乐集结号",
-      "url": "http://8.155.43.98:35455/yy/1382745119",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播1",
-      "url": "http://8.155.43.98:35455/yy/1382736818",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播4",
-      "url": "http://8.155.43.98:35455/yy/1382736886",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播12",
-      "url": "http://8.155.43.98:35455/yy/1382736913",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播13",
-      "url": "http://8.155.43.98:35455/yy/1382736916",
-      "group": "💫歪歪轮播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY轮播14",
-      "url": "http://8.155.43.98:35455/yy/1382736917",
       "group": "💫歪歪轮播_520",
       "ok": true,
       "reason": "ok"
@@ -2417,13 +2368,6 @@
       "reason": "ok"
     },
     {
-      "name": "余姚新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
-      "group": "💫浙江地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "南京新闻综合",
       "url": "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8",
       "group": "💫江苏地区",
@@ -2685,13 +2629,6 @@
     {
       "name": "东森新闻",
       "url": "http://211.72.174.95:8138/0.ts",
-      "group": "🌐四季台湾_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "中视经典",
-      "url": "http://167.88.62.43:64008/0.ts",
       "group": "🌐四季台湾_520",
       "ok": true,
       "reason": "ok"
@@ -7037,22 +6974,8 @@
       "reason": "ok"
     },
     {
-      "name": "丽水云和综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "余杭综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "余杭平安",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8",
       "group": "🌐浙江地方",
       "ok": true,
       "reason": "ok"
@@ -7067,13 +6990,6 @@
     {
       "name": "开化国家公园",
       "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "兰溪新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed",
       "group": "🌐浙江地方",
       "ok": true,
       "reason": "ok"
@@ -10670,18 +10586,88 @@
       "reason": "ok"
     },
     {
-      "name": "哪吒传奇",
-      "url": "http://cfss.cc/cdn/huya/26355782.flv",
-      "group": "💫少儿频道",
+      "name": "公主嫁到",
+      "url": "http://8.155.43.98:35455/yy/1382736915",
+      "group": "💫歪歪轮播_520",
       "ok": false,
       "reason": "HTTP 404"
     },
     {
-      "name": "四川|营山电视台",
-      "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8",
-      "group": "🌐四川地方",
+      "name": "欢乐集结号",
+      "url": "http://8.155.43.98:35455/yy/1382745119",
+      "group": "💫歪歪轮播_520",
       "ok": false,
-      "reason": "超时"
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播1",
+      "url": "http://8.155.43.98:35455/yy/1382736818",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播4",
+      "url": "http://8.155.43.98:35455/yy/1382736886",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播12",
+      "url": "http://8.155.43.98:35455/yy/1382736913",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播13",
+      "url": "http://8.155.43.98:35455/yy/1382736916",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "YY轮播14",
+      "url": "http://8.155.43.98:35455/yy/1382736917",
+      "group": "💫歪歪轮播_520",
+      "ok": false,
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "余姚新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+      "group": "💫浙江地区",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "中视经典",
+      "url": "http://167.88.62.43:64008/0.ts",
+      "group": "🌐四季台湾_520",
+      "ok": false,
+      "reason": "连接失败"
+    },
+    {
+      "name": "丽水云和综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "余杭平安",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "兰溪新闻综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(连接失败)"
     }
   ]
 }

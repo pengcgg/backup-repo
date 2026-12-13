@@ -144,13 +144,6 @@
 斗罗大陆,http://cfss.cc/cdn/huya/11352906.flv
 鹿鼎记(春),http://cfss.cc/cdn/huya/23650774.flv
 陈情令,http://8.155.43.98:35455/yy/1382745121
-公主嫁到,http://8.155.43.98:35455/yy/1382736915
-欢乐集结号,http://8.155.43.98:35455/yy/1382745119
-YY轮播1,http://8.155.43.98:35455/yy/1382736818
-YY轮播4,http://8.155.43.98:35455/yy/1382736886
-YY轮播12,http://8.155.43.98:35455/yy/1382736913
-YY轮播13,http://8.155.43.98:35455/yy/1382736916
-YY轮播14,http://8.155.43.98:35455/yy/1382736917
 
 💫明星轮播_520,#genre#
 成龙轮播,http://cfss.cc/cdn/huya/11342386.flv
@@ -360,7 +353,6 @@ BesTV4K电影,http://800128.xyz:62888/rtp/233.18.204.169:5140
 浙江教科影视,http://ali-xwl.cztv.com/live/channel04720Plxw.m3u8
 浙江国际,http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
 浙江国际,http://ali-xwl.cztv.com/live/channel10720Plxw.m3u8
-余姚新闻综合,http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 
 💫江苏地区,#genre#
 南京新闻综合,http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
@@ -415,7 +407,6 @@ TVB Plus,http://167.88.62.43:64012/0.ts
 中视,http://211.72.174.95:8113/0.ts
 华视,http://211.72.174.95:8114/0.ts
 东森新闻,http://211.72.174.95:8138/0.ts
-中视经典,http://167.88.62.43:64008/0.ts
 美食星球,http://167.88.62.43:64017/0.ts
 非凡新闻,http://167.88.62.43:64018/0.ts
 tvbs,http://61.221.215.25:8800/hls/9/index.m3u8
@@ -1064,12 +1055,9 @@ Extrema TV (720p),http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 宁波余姚生活,http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 金华武义,http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
 丽水遂昌综合,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
-丽水云和综合,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
 余杭综合,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
-余杭平安,http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8
 文成综合,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
 开化国家公园,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed
-兰溪新闻综合,http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed
 宁波-象山综合,http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed
 上虞新商都,http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed
 上虞新闻综合,http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
