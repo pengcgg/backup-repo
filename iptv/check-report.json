@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12 14:09:53 CST",
-  "elapsed_seconds": 994.2,
+  "generated_at": "2026-12-13 08:25:26 CST",
+  "elapsed_seconds": 951.5,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -14,14 +14,14 @@
       "name": "xJEYDAin聚合",
       "ok": true,
       "reason": "ok",
-      "entries": 1926
+      "entries": 1917
     },
     {
       "url": "https://raw.githubusercontent.com/JE668/m3u-checker-max/refs/heads/main/output/live.m3u",
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 4041
+      "entries": 3929
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 306
+      "entries": 340
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -126,7 +126,7 @@
       "name": "hujingguang-ChinaIPTV",
       "ok": true,
       "reason": "ok",
-      "entries": 62
+      "entries": 71
     },
     {
       "url": "http://gc.gt.tc/o/i/hsj.txt",
@@ -136,31 +136,31 @@
       "entries": 733
     }
   ],
-  "total": 13551,
-  "alive": 6753,
-  "dead": 6798,
-  "alive_ratio": 0.4983,
+  "total": 13442,
+  "alive": 6617,
+  "dead": 6825,
+  "alive_ratio": 0.4923,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 5393,
-  "output_entries": 6126,
+  "channels": 5297,
+  "output_entries": 6034,
   "dead_reasons": {
-    "HTTP 404": 1391,
-    "HTTP 403": 1233,
-    "超时": 1088,
-    "子列表/分片不可用": 862,
-    "连接失败": 770,
-    "HTTP 500": 379,
-    "ServerDisconnectedError": 238,
-    "ClientResponseError": 161,
-    "HTTP 503": 107,
+    "HTTP 404": 1384,
+    "HTTP 403": 1217,
+    "超时": 1097,
+    "子列表/分片不可用": 834,
+    "连接失败": 723,
+    "HTTP 500": 438,
+    "ServerDisconnectedError": 239,
+    "ClientResponseError": 158,
+    "HTTP 503": 147,
     "HTTP 429": 97,
+    "空响应": 88,
     "返回网页而非流": 84,
-    "空响应": 73,
+    "播放列表为空": 74,
     "SSL 错误": 73,
-    "播放列表为空": 67,
-    "HTTP 502": 50,
-    "m3u8 结构异常": 35,
+    "HTTP 502": 49,
+    "m3u8 结构异常": 34,
     "HTTP 567": 29,
     "HTTP 401": 24,
     "HTTP 410": 8,
