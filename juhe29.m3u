@@ -149,8 +149,6 @@ http://cfss.cc/cdn/huya/11352948.flv
 http://cfss.cc/cdn/huya/11342384.flv
 #EXTINF:-1 tvg-name="开端频道" group-title="💫电视剧频道_520",开端频道
 http://cfss.cc/cdn/huya/11342397.flv
-#EXTINF:-1 tvg-name="神探狄仁频道" group-title="💫电视剧频道_520",神探狄仁频道
-http://cfss.cc/cdn/huya/11352958.flv
 #EXTINF:-1 tvg-name="三国演义频道" group-title="💫电视剧频道_520",三国演义频道
 http://cfss.cc/cdn/huya/11602081.flv
 #EXTINF:-1 tvg-name="新三国演频道" group-title="💫电视剧频道_520",新三国演频道
@@ -177,8 +175,6 @@ http://cfss.cc/cdn/huya/11336593.flv
 http://cfss.cc/cdn/huya/11352920.flv
 #EXTINF:-1 tvg-name="一代枭雄频道" group-title="💫电视剧频道_520",一代枭雄频道
 http://cfss.cc/cdn/huya/11342398.flv
-#EXTINF:-1 tvg-name="狄仁杰" group-title="💫电视剧频道_520",狄仁杰
-http://cfss.cc/cdn/huya/20969144.flv
 #EXTINF:-1 tvg-name="店小二" group-title="💫电视剧频道_520",店小二
 http://cfss.cc/cdn/huya/30080244.flv
 #EXTINF:-1 tvg-name="庆余年" group-title="💫电视剧频道_520",庆余年
@@ -2031,8 +2027,6 @@ http://stream8.jlntv.cn/cbstv/sd/live.m3u8
 http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-name="四川|巴中综合" group-title="🌐四川地方",四川|巴中综合
 http://ocj2.kksmg.com/ocj1/ocj1.m3u8
-#EXTINF:-1 tvg-name="四川|金川新闻综合" group-title="🌐四川地方",四川|金川新闻综合
-http://live.jinchuanrmt.com:90/live/zhxw.m3u8
 #EXTINF:-1 tvg-name="泸州新闻综合" group-title="🌐四川地方",泸州新闻综合
 http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
 #EXTINF:-1 tvg-name="泸州公共频道" group-title="🌐四川地方",泸州公共频道

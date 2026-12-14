@@ -1,8 +1,8 @@
 {
-  "total": 1508,
-  "alive": 1468,
-  "dead": 40,
-  "ratio": 0.9735,
+  "total": 1468,
+  "alive": 1465,
+  "dead": 3,
+  "ratio": 0.998,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -555,13 +555,6 @@
       "reason": "ok"
     },
     {
-      "name": "神探狄仁频道",
-      "url": "http://cfss.cc/cdn/huya/11352958.flv",
-      "group": "💫电视剧频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "三国演义频道",
       "url": "http://cfss.cc/cdn/huya/11602081.flv",
       "group": "💫电视剧频道_520",
@@ -648,13 +641,6 @@
     {
       "name": "一代枭雄频道",
       "url": "http://cfss.cc/cdn/huya/11342398.flv",
-      "group": "💫电视剧频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "狄仁杰",
-      "url": "http://cfss.cc/cdn/huya/20969144.flv",
       "group": "💫电视剧频道_520",
       "ok": true,
       "reason": "ok"
@@ -7142,13 +7128,6 @@
       "reason": "ok"
     },
     {
-      "name": "四川|金川新闻综合",
-      "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8",
-      "group": "🌐四川地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "泸州新闻综合",
       "url": "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8",
       "group": "🌐四川地方",
@@ -10306,284 +10285,25 @@
       "reason": "ok"
     },
     {
-      "name": "妖神记",
-      "url": "http://8.155.43.98:35455/yy/1382745171",
-      "group": "💫少儿频道",
+      "name": "神探狄仁频道",
+      "url": "http://cfss.cc/cdn/huya/11352958.flv",
+      "group": "💫电视剧频道_520",
       "ok": false,
-      "reason": "HTTP 404"
+      "reason": "返回网页而非流"
     },
     {
-      "name": "动漫",
-      "url": "http://8.155.43.98:35455/yy/1354143938",
-      "group": "💫少儿频道",
+      "name": "狄仁杰",
+      "url": "http://cfss.cc/cdn/huya/20969144.flv",
+      "group": "💫电视剧频道_520",
       "ok": false,
-      "reason": "HTTP 404"
+      "reason": "返回网页而非流"
     },
     {
-      "name": "精彩动漫",
-      "url": "http://8.155.43.98:35455/yy/1420843376",
-      "group": "💫少儿频道",
+      "name": "四川|金川新闻综合",
+      "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8",
+      "group": "🌐四川地方",
       "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "咸鱼动漫",
-      "url": "http://8.155.43.98:35455/yy/1354076248",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "国漫动漫",
-      "url": "http://8.155.43.98:35455/yy/1354768828",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "动漫",
-      "url": "http://8.155.43.98:35455/yy/1354768831",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "灌篮高手",
-      "url": "http://8.155.43.98:35455/yy/1382735626",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "火影疾风传",
-      "url": "http://8.155.43.98:35455/yy/1459675153",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "妖神记之黑狱篇",
-      "url": "http://8.155.43.98:35455/yy/1382745173",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "妖神记全集",
-      "url": "http://8.155.43.98:35455/yy/1382735551",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "宇宙护卫队国漫",
-      "url": "http://8.155.43.98:35455/yy/1382736837",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "熊出没之探险日记",
-      "url": "http://8.155.43.98:35455/yy/1382745122",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "萌鸡小队S1",
-      "url": "http://8.155.43.98:35455/yy/1382736904",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "神厨小福贵",
-      "url": "http://8.155.43.98:35455/yy/1382736860",
-      "group": "💫少儿频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "陈情令",
-      "url": "http://8.155.43.98:35455/yy/1382745121",
-      "group": "💫歪歪轮播_520",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "弹幕天团下饭神剧",
-      "url": "http://8.155.43.98:35455/yy/23512910",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "爆笑小品合集",
-      "url": "http://8.155.43.98:35455/yy/1382736821",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "巩汉林春晚小品合集",
-      "url": "http://8.155.43.98:35455/yy/1354889035",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "蔡明春晚小品",
-      "url": "http://8.155.43.98:35455/yy/1354936177",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "本山快乐营爆笑小品",
-      "url": "http://8.155.43.98:35455/yy/1354930948",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "爆笑小品欢乐集结号",
-      "url": "http://8.155.43.98:35455/yy/1382735558",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "今晚80后脱口秀",
-      "url": "http://8.155.43.98:35455/yy/1382745098",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "金牌喜剧班",
-      "url": "http://8.155.43.98:35455/yy/1354889009",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "本山选谁上",
-      "url": "http://8.155.43.98:35455/yy/1382749878",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "贾玲春晚小品",
-      "url": "http://8.155.43.98:35455/yy/1382736720",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "闲暇观看综艺",
-      "url": "http://8.155.43.98:35455/yy/1354932379",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "美好生活欢乐送",
-      "url": "http://8.155.43.98:35455/yy/1382736853",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "大家车言论",
-      "url": "http://8.155.43.98:35455/yy/1382570702",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "老广的味道",
-      "url": "http://8.155.43.98:35455/yy/1354932375",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "中国味道第4季",
-      "url": "http://8.155.43.98:35455/yy/1382736845",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "探秘自然奇境",
-      "url": "http://8.155.43.98:35455/yy/1382749913",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "国家地理音乐风光",
-      "url": "http://8.155.43.98:35455/yy/1382749951",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "BBC地球无限",
-      "url": "http://8.155.43.98:35455/yy/1382735625",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "荒野垂钓",
-      "url": "http://8.155.43.98:35455/yy/1382745111",
-      "group": "💫综艺频道",
-      "ok": false,
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "金华武义",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "文成综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(连接失败)"
-    },
-    {
-      "name": "宁波-象山综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "上虞新商都",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "上虞新闻综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "萧山生活频道",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
+      "reason": "超时"
     }
   ]
 }

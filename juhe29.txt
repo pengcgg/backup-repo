@@ -80,7 +80,6 @@
 御赐仵作频道,http://cfss.cc/cdn/huya/11352948.flv
 新水浒传频道,http://cfss.cc/cdn/huya/11342384.flv
 开端频道,http://cfss.cc/cdn/huya/11342397.flv
-神探狄仁频道,http://cfss.cc/cdn/huya/11352958.flv
 三国演义频道,http://cfss.cc/cdn/huya/11602081.flv
 新三国演频道,http://cfss.cc/cdn/huya/11352944.flv
 问心频道,http://cfss.cc/cdn/huya/11352890.flv
@@ -94,7 +93,6 @@
 长相思播频道,http://cfss.cc/cdn/huya/11336593.flv
 你是我的频道,http://cfss.cc/cdn/huya/11352920.flv
 一代枭雄频道,http://cfss.cc/cdn/huya/11342398.flv
-狄仁杰,http://cfss.cc/cdn/huya/20969144.flv
 店小二,http://cfss.cc/cdn/huya/30080244.flv
 庆余年,http://cfss.cc/cdn/huya/11352960.flv
 纪晓岚,http://cfss.cc/cdn/huya/11342396.flv
@@ -1083,7 +1081,6 @@ Extrema TV (720p),http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 
 🌐四川地方,#genre#
 四川|巴中综合,http://ocj2.kksmg.com/ocj1/ocj1.m3u8
-四川|金川新闻综合,http://live.jinchuanrmt.com:90/live/zhxw.m3u8
 泸州新闻综合,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
 泸州公共频道,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel102221/playlist.m3u8
 泸州科教频道,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8
