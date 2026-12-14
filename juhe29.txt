@@ -8,20 +8,6 @@
 浙江少儿,http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8
 浙江少儿,https://ali-xwl.cztv.com/live/channel081080Pnew.m3u8
 浙江少儿,https://ali-xwl.cztv.com/live/channel08720Pnew.m3u8
-妖神记,http://8.155.43.98:35455/yy/1382745171
-动漫,http://8.155.43.98:35455/yy/1354143938
-精彩动漫,http://8.155.43.98:35455/yy/1420843376
-咸鱼动漫,http://8.155.43.98:35455/yy/1354076248
-国漫动漫,http://8.155.43.98:35455/yy/1354768828
-动漫,http://8.155.43.98:35455/yy/1354768831
-灌篮高手,http://8.155.43.98:35455/yy/1382735626
-火影疾风传,http://8.155.43.98:35455/yy/1459675153
-妖神记之黑狱篇,http://8.155.43.98:35455/yy/1382745173
-妖神记全集,http://8.155.43.98:35455/yy/1382735551
-宇宙护卫队国漫,http://8.155.43.98:35455/yy/1382736837
-熊出没之探险日记,http://8.155.43.98:35455/yy/1382745122
-萌鸡小队S1,http://8.155.43.98:35455/yy/1382736904
-神厨小福贵,http://8.155.43.98:35455/yy/1382736860
 灌篮高手,https://live.ottiptv.cc/yy/1382735626
 哆啦A梦,https://live.ottiptv.cc/huya/11601963
 海贼王,http://cfss.cc/cdn/huya/29982634.flv
@@ -143,7 +129,6 @@
 东北一家人,http://cfss.cc/cdn/huya/21059634.flv
 斗罗大陆,http://cfss.cc/cdn/huya/11352906.flv
 鹿鼎记(春),http://cfss.cc/cdn/huya/23650774.flv
-陈情令,http://8.155.43.98:35455/yy/1382745121
 
 💫明星轮播_520,#genre#
 成龙轮播,http://cfss.cc/cdn/huya/11342386.flv
@@ -177,27 +162,6 @@
 搞笑恐怖频道,http://cfss.cc/cdn/huya/11601960.flv
 国产悬疑频道,http://cfss.cc/cdn/huya/11342395.flv
 乡村爱情,http://cfss.cc/cdn/huya/30080255.flv
-
-💫综艺频道,#genre#
-弹幕天团下饭神剧,http://8.155.43.98:35455/yy/23512910
-爆笑小品合集,http://8.155.43.98:35455/yy/1382736821
-巩汉林春晚小品合集,http://8.155.43.98:35455/yy/1354889035
-蔡明春晚小品,http://8.155.43.98:35455/yy/1354936177
-本山快乐营爆笑小品,http://8.155.43.98:35455/yy/1354930948
-爆笑小品欢乐集结号,http://8.155.43.98:35455/yy/1382735558
-今晚80后脱口秀,http://8.155.43.98:35455/yy/1382745098
-金牌喜剧班,http://8.155.43.98:35455/yy/1354889009
-本山选谁上,http://8.155.43.98:35455/yy/1382749878
-贾玲春晚小品,http://8.155.43.98:35455/yy/1382736720
-闲暇观看综艺,http://8.155.43.98:35455/yy/1354932379
-美好生活欢乐送,http://8.155.43.98:35455/yy/1382736853
-大家车言论,http://8.155.43.98:35455/yy/1382570702
-老广的味道,http://8.155.43.98:35455/yy/1354932375
-中国味道第4季,http://8.155.43.98:35455/yy/1382736845
-探秘自然奇境,http://8.155.43.98:35455/yy/1382749913
-国家地理音乐风光,http://8.155.43.98:35455/yy/1382749951
-BBC地球无限,http://8.155.43.98:35455/yy/1382735625
-荒野垂钓,http://8.155.43.98:35455/yy/1382745111
 
 💫老电影,#genre#
 地雷战,http://newcntv.qcloudcdn.com/asp/hls/2000/0303000a/3/default/a90c788a458e40508615d711b8aae1af/2000.m3u8#http://bktv.shizidianshi.xin:929/TV189/189.php?id=C43600015
@@ -1053,16 +1017,10 @@ Extrema TV (720p),http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 
 🌐浙江地方,#genre#
 宁波余姚生活,http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
-金华武义,http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
 丽水遂昌综合,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
 余杭综合,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
-文成综合,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
 开化国家公园,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed
-宁波-象山综合,http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed
-上虞新商都,http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed
-上虞新闻综合,http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
 遂昌综合频道,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
-萧山生活频道,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
 
 🌐山西地方,#genre#
 晋城新闻,http://live.jinnews.com.cn/xwzh/sd/live.m3u8

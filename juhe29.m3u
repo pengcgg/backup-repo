@@ -13,34 +13,6 @@ http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8
 https://ali-xwl.cztv.com/live/channel081080Pnew.m3u8
 #EXTINF:-1 tvg-name="浙江少儿" group-title="💫少儿频道",浙江少儿
 https://ali-xwl.cztv.com/live/channel08720Pnew.m3u8
-#EXTINF:-1 tvg-name="妖神记" group-title="💫少儿频道",妖神记
-http://8.155.43.98:35455/yy/1382745171
-#EXTINF:-1 tvg-name="动漫" group-title="💫少儿频道",动漫
-http://8.155.43.98:35455/yy/1354143938
-#EXTINF:-1 tvg-name="精彩动漫" group-title="💫少儿频道",精彩动漫
-http://8.155.43.98:35455/yy/1420843376
-#EXTINF:-1 tvg-name="咸鱼动漫" group-title="💫少儿频道",咸鱼动漫
-http://8.155.43.98:35455/yy/1354076248
-#EXTINF:-1 tvg-name="国漫动漫" group-title="💫少儿频道",国漫动漫
-http://8.155.43.98:35455/yy/1354768828
-#EXTINF:-1 tvg-name="动漫" group-title="💫少儿频道",动漫
-http://8.155.43.98:35455/yy/1354768831
-#EXTINF:-1 tvg-name="灌篮高手" group-title="💫少儿频道",灌篮高手
-http://8.155.43.98:35455/yy/1382735626
-#EXTINF:-1 tvg-name="火影疾风传" group-title="💫少儿频道",火影疾风传
-http://8.155.43.98:35455/yy/1459675153
-#EXTINF:-1 tvg-name="妖神记之黑狱篇" group-title="💫少儿频道",妖神记之黑狱篇
-http://8.155.43.98:35455/yy/1382745173
-#EXTINF:-1 tvg-name="妖神记全集" group-title="💫少儿频道",妖神记全集
-http://8.155.43.98:35455/yy/1382735551
-#EXTINF:-1 tvg-name="宇宙护卫队国漫" group-title="💫少儿频道",宇宙护卫队国漫
-http://8.155.43.98:35455/yy/1382736837
-#EXTINF:-1 tvg-name="熊出没之探险日记" group-title="💫少儿频道",熊出没之探险日记
-http://8.155.43.98:35455/yy/1382745122
-#EXTINF:-1 tvg-name="萌鸡小队S1" group-title="💫少儿频道",萌鸡小队S1
-http://8.155.43.98:35455/yy/1382736904
-#EXTINF:-1 tvg-name="神厨小福贵" group-title="💫少儿频道",神厨小福贵
-http://8.155.43.98:35455/yy/1382736860
 #EXTINF:-1 tvg-name="灌篮高手" group-title="💫少儿频道",灌篮高手
 https://live.ottiptv.cc/yy/1382735626
 #EXTINF:-1 tvg-name="哆啦A梦" group-title="💫少儿频道",哆啦A梦
@@ -271,8 +243,6 @@ http://cfss.cc/cdn/huya/21059634.flv
 http://cfss.cc/cdn/huya/11352906.flv
 #EXTINF:-1 tvg-name="鹿鼎记(春)" group-title="💫歪歪轮播_520",鹿鼎记(春)
 http://cfss.cc/cdn/huya/23650774.flv
-#EXTINF:-1 tvg-name="陈情令" group-title="💫歪歪轮播_520",陈情令
-http://8.155.43.98:35455/yy/1382745121
 #EXTINF:-1 tvg-name="成龙轮播" group-title="💫明星轮播_520",成龙轮播
 http://cfss.cc/cdn/huya/11342386.flv
 #EXTINF:-1 tvg-name="放映厅轮播" group-title="💫明星轮播_520",放映厅轮播
@@ -331,44 +301,6 @@ http://cfss.cc/cdn/huya/11601960.flv
 http://cfss.cc/cdn/huya/11342395.flv
 #EXTINF:-1 tvg-name="乡村爱情" group-title="💫电影频道_520",乡村爱情
 http://cfss.cc/cdn/huya/30080255.flv
-#EXTINF:-1 tvg-name="弹幕天团下饭神剧" group-title="💫综艺频道",弹幕天团下饭神剧
-http://8.155.43.98:35455/yy/23512910
-#EXTINF:-1 tvg-name="爆笑小品合集" group-title="💫综艺频道",爆笑小品合集
-http://8.155.43.98:35455/yy/1382736821
-#EXTINF:-1 tvg-name="巩汉林春晚小品合集" group-title="💫综艺频道",巩汉林春晚小品合集
-http://8.155.43.98:35455/yy/1354889035
-#EXTINF:-1 tvg-name="蔡明春晚小品" group-title="💫综艺频道",蔡明春晚小品
-http://8.155.43.98:35455/yy/1354936177
-#EXTINF:-1 tvg-name="本山快乐营爆笑小品" group-title="💫综艺频道",本山快乐营爆笑小品
-http://8.155.43.98:35455/yy/1354930948
-#EXTINF:-1 tvg-name="爆笑小品欢乐集结号" group-title="💫综艺频道",爆笑小品欢乐集结号
-http://8.155.43.98:35455/yy/1382735558
-#EXTINF:-1 tvg-name="今晚80后脱口秀" group-title="💫综艺频道",今晚80后脱口秀
-http://8.155.43.98:35455/yy/1382745098
-#EXTINF:-1 tvg-name="金牌喜剧班" group-title="💫综艺频道",金牌喜剧班
-http://8.155.43.98:35455/yy/1354889009
-#EXTINF:-1 tvg-name="本山选谁上" group-title="💫综艺频道",本山选谁上
-http://8.155.43.98:35455/yy/1382749878
-#EXTINF:-1 tvg-name="贾玲春晚小品" group-title="💫综艺频道",贾玲春晚小品
-http://8.155.43.98:35455/yy/1382736720
-#EXTINF:-1 tvg-name="闲暇观看综艺" group-title="💫综艺频道",闲暇观看综艺
-http://8.155.43.98:35455/yy/1354932379
-#EXTINF:-1 tvg-name="美好生活欢乐送" group-title="💫综艺频道",美好生活欢乐送
-http://8.155.43.98:35455/yy/1382736853
-#EXTINF:-1 tvg-name="大家车言论" group-title="💫综艺频道",大家车言论
-http://8.155.43.98:35455/yy/1382570702
-#EXTINF:-1 tvg-name="老广的味道" group-title="💫综艺频道",老广的味道
-http://8.155.43.98:35455/yy/1354932375
-#EXTINF:-1 tvg-name="中国味道第4季" group-title="💫综艺频道",中国味道第4季
-http://8.155.43.98:35455/yy/1382736845
-#EXTINF:-1 tvg-name="探秘自然奇境" group-title="💫综艺频道",探秘自然奇境
-http://8.155.43.98:35455/yy/1382749913
-#EXTINF:-1 tvg-name="国家地理音乐风光" group-title="💫综艺频道",国家地理音乐风光
-http://8.155.43.98:35455/yy/1382749951
-#EXTINF:-1 tvg-name="BBC地球无限" group-title="💫综艺频道",BBC地球无限
-http://8.155.43.98:35455/yy/1382735625
-#EXTINF:-1 tvg-name="荒野垂钓" group-title="💫综艺频道",荒野垂钓
-http://8.155.43.98:35455/yy/1382745111
 #EXTINF:-1 tvg-name="地雷战" group-title="💫老电影",地雷战
 http://newcntv.qcloudcdn.com/asp/hls/2000/0303000a/3/default/a90c788a458e40508615d711b8aae1af/2000.m3u8#http://bktv.shizidianshi.xin:929/TV189/189.php?id=C43600015
 #EXTINF:-1 tvg-name="地道战" group-title="💫老电影",地道战
@@ -1979,26 +1911,14 @@ https://txmov2.a.kwimgs.com/bs3/video-hls/5233182832465375578_hlsb.m3u8
 https://txmov2.a.kwimgs.com/bs3/video-hls/5257952633664504505_hlsb.m3u8
 #EXTINF:-1 tvg-name="宁波余姚生活" group-title="🌐浙江地方",宁波余姚生活
 http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
-#EXTINF:-1 tvg-name="金华武义" group-title="🌐浙江地方",金华武义
-http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
 #EXTINF:-1 tvg-name="丽水遂昌综合" group-title="🌐浙江地方",丽水遂昌综合
 http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
 #EXTINF:-1 tvg-name="余杭综合" group-title="🌐浙江地方",余杭综合
 http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
-#EXTINF:-1 tvg-name="文成综合" group-title="🌐浙江地方",文成综合
-http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
 #EXTINF:-1 tvg-name="开化国家公园" group-title="🌐浙江地方",开化国家公园
 http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="宁波-象山综合" group-title="🌐浙江地方",宁波-象山综合
-http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="上虞新商都" group-title="🌐浙江地方",上虞新商都
-http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="上虞新闻综合" group-title="🌐浙江地方",上虞新闻综合
-http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="遂昌综合频道" group-title="🌐浙江地方",遂昌综合频道
 http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="萧山生活频道" group-title="🌐浙江地方",萧山生活频道
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="晋城新闻" group-title="🌐山西地方",晋城新闻
 http://live.jinnews.com.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 tvg-name="晋城公共" group-title="🌐山西地方",晋城公共
