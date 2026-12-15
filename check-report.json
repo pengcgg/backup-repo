@@ -1,8 +1,8 @@
 {
-  "total": 1468,
-  "alive": 1465,
-  "dead": 3,
-  "ratio": 0.998,
+  "total": 1465,
+  "alive": 1464,
+  "dead": 1,
+  "ratio": 0.9993,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -2377,13 +2377,6 @@
     {
       "name": "东森新闻",
       "url": "http://211.72.174.95:8138/0.ts",
-      "group": "🌐四季台湾_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "美食星球",
-      "url": "http://167.88.62.43:64017/0.ts",
       "group": "🌐四季台湾_520",
       "ok": true,
       "reason": "ok"
@@ -10285,25 +10278,11 @@
       "reason": "ok"
     },
     {
-      "name": "神探狄仁频道",
-      "url": "http://cfss.cc/cdn/huya/11352958.flv",
-      "group": "💫电视剧频道_520",
+      "name": "美食星球",
+      "url": "http://167.88.62.43:64017/0.ts",
+      "group": "🌐四季台湾_520",
       "ok": false,
-      "reason": "返回网页而非流"
-    },
-    {
-      "name": "狄仁杰",
-      "url": "http://cfss.cc/cdn/huya/20969144.flv",
-      "group": "💫电视剧频道_520",
-      "ok": false,
-      "reason": "返回网页而非流"
-    },
-    {
-      "name": "四川|金川新闻综合",
-      "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8",
-      "group": "🌐四川地方",
-      "ok": false,
-      "reason": "超时"
+      "reason": "空响应"
     }
   ]
 }
