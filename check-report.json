@@ -1,8 +1,8 @@
 {
-  "total": 1464,
+  "total": 1456,
   "alive": 1456,
-  "dead": 8,
-  "ratio": 0.9945,
+  "dead": 0,
+  "ratio": 1.0,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -10220,62 +10220,6 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
-    },
-    {
-      "name": "雪豹电视轮播",
-      "url": "http://cfss.cc/cdn/huya/29580970.flv",
-      "group": "💫电视剧频道_520",
-      "ok": false,
-      "reason": "返回网页而非流"
-    },
-    {
-      "name": "我爱男保姆播",
-      "url": "http://cfss.cc/cdn/huya/29581262.flv",
-      "group": "💫电视剧频道_520",
-      "ok": false,
-      "reason": "返回网页而非流"
-    },
-    {
-      "name": "花木兰巾帼英雄",
-      "url": "https://live.ottiptv.cc/yy/1354926622",
-      "group": "🌐电影经典",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "赵四 宋小宝看病",
-      "url": "http://gcw.bdcdn.shoujiduoduo.com/v/201126/9eea53d9a1aee763c853560dc35b2c1f.mp4",
-      "group": "🌐小品轮播",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "泸州新闻综合",
-      "url": "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8",
-      "group": "🌐四川地方",
-      "ok": false,
-      "reason": "连接失败"
-    },
-    {
-      "name": "泸州公共频道",
-      "url": "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel102221/playlist.m3u8",
-      "group": "🌐四川地方",
-      "ok": false,
-      "reason": "连接失败"
-    },
-    {
-      "name": "泸州科教频道",
-      "url": "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8",
-      "group": "🌐四川地方",
-      "ok": false,
-      "reason": "连接失败"
-    },
-    {
-      "name": "车震一小时",
-      "url": "http://gcw.bdcdn.shoujiduoduo.com/201805/0748-641.mp4",
-      "group": "🌐热歌热舞_520",
-      "ok": false,
-      "reason": "超时"
     }
   ]
 }
