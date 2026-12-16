@@ -32,7 +32,6 @@
 
 💫电视剧频道_520,#genre#
 还珠格格,http://cfss.cc/cdn/huya/30080241.flv
-雪豹电视轮播,http://cfss.cc/cdn/huya/29580970.flv
 寻秦记播频道,http://cfss.cc/cdn/huya/29465848.flv
 西游记播频道,http://cfss.cc/cdn/huya/29465859.flv
 楚汉骄雄频道,http://cfss.cc/cdn/huya/29465854.flv
@@ -116,7 +115,6 @@
 传闻中的芊芊,http://cfss.cc/cdn/huya/21059608.flv
 与凤行电视剧,http://cfss.cc/cdn/huya/26355866.flv
 柳舟记电视剧,http://cfss.cc/cdn/huya/23860039.flv
-我爱男保姆播,http://cfss.cc/cdn/huya/29581262.flv
 科幻梦工场播,http://cfss.cc/cdn/huya/15152155.flv
 脱口秀大会肆,http://cfss.cc/cdn/huya/30080243.flv
 
@@ -771,7 +769,6 @@ Storm憋了一年大招,https://live.ottiptv.cc/yy/1382735559
 你好现任,https://live.ottiptv.cc/yy/1382735566
 非典型恋爱,https://live.ottiptv.cc/yy/1354936157
 侏罗纪复活战,https://live.ottiptv.cc/yy/1354930945
-花木兰巾帼英雄,https://live.ottiptv.cc/yy/1354926622
 天师驱魔令,https://live.ottiptv.cc/yy/1354926643
 铁甲狂猴雷霆,https://live.ottiptv.cc/yy/1382735552
 大闹三界奇幻冒险,https://live.ottiptv.cc/yy/1382736804
@@ -844,7 +841,6 @@ YY果国际电影频道,https://live.ottiptv.cc/yy/1382627144
 狗娃与黑妮,https://txmov2.a.kwimgs.com/bs3/video-hls/5204472409144867699_hlsb.m3u8
 胡椒面,https://txmov2.a.kwimgs.com/bs3/video-hls/5226708928800176589_hlsb.m3u8
 吃面条,https://txmov2.a.kwimgs.com/bs3/video-hls/5191524559107583246_hlsb.m3u8
-赵四 宋小宝看病,http://gcw.bdcdn.shoujiduoduo.com/v/201126/9eea53d9a1aee763c853560dc35b2c1f.mp4
 赵丽蓉人民战争,http://gcw.bdcdn.shoujiduoduo.com/v/191212/705b3904da37837b6eecd5168063e654.mp4
 非诚来扰,https://vd3.bdstatic.com/mda-jk4sx2ggq7u355d6/hd/mda-jk4sx2ggq7u355d6.mp4
 幸福密码,https://vd3.bdstatic.com/mda-kj9ispnax8gpirkf/hd/mda-kj9ispnax8gpirkf.mp4
@@ -1080,9 +1076,6 @@ Extrema TV (720p),http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 
 🌐四川地方,#genre#
 四川|巴中综合,http://ocj2.kksmg.com/ocj1/ocj1.m3u8
-泸州新闻综合,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
-泸州公共频道,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel102221/playlist.m3u8
-泸州科教频道,http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8
 
 🌐热歌热舞_520,#genre#
 最美不过你的笑,https://txmov2.a.kwimgs.com/upic/2022/06/04/06/BMjAyMjA2MDQwNjA2MjhfOTU2MzA3MDg4Xzc1OTY4NjE5ODYxXzJfMw==_b_B7a60e71ff3b909282694663534f0b050.mp4?clientCacheKey=3xitrhcqi83hzsc_b.mp4&tt=b&di=24712421&bp=10000
@@ -1179,7 +1172,6 @@ DJ新歌上线,https://vd3.bdstatic.com/mda-nckdkm6sj1p9q7c9/sc/cae_h264_delogo/
 车载DJ视频6,https://vdse.bdstatic.com//7e9d2da860d4ac39c0ea86502360d6fe.mp4
 车震视频1,https://vd2.bdstatic.com/mda-mki7h67gag5wcev9/720p/h264/1637299107495714243/mda-mki7h67gag5wcev9.mp4
 车震视频5,https://vd4.bdstatic.com/mda-mkj6mgsuic4gdknp/sc/cae_h264/1637383677947993989/mda-mkj6mgsuic4gdknp.mp4
-车震一小时,http://gcw.bdcdn.shoujiduoduo.com/201805/0748-641.mp4
 痴心是我犯的错,https://vd2.bdstatic.com/mda-ncpa1ziw0urtvsuy/720p/h264_delogo/1648105627756677310/mda-ncpa1ziw0urtvsuy.mp4
 初恋的人,https://vd2.bdstatic.com:443/mda-mhwdgysnspnb1nnr/1080p/cae_h264/1630404398162757730/mda-mhwdgysnspnb1nnr.mp4
 初恋情人,https://vd3.bdstatic.com:443/mda-me57bm308iu6stcz/1080p/cae_h264/1620279663855106642/mda-me57bm308iu6stcz.mp4
