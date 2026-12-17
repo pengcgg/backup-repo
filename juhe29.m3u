@@ -617,8 +617,6 @@ https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="天祝电视台" group-title="💫甘肃地区",天祝电视台
 https://play.kankanlive.com/live/1656487214793905.m3u8
-#EXTINF:-1 tvg-name="永昌电视台" group-title="💫甘肃地区",永昌电视台
-https://play.kankanlive.com/live/1652755738635915.m3u8
 #EXTINF:-1 tvg-name="天祝电视台" group-title="💫甘肃地区",天祝电视台
 http://play.kankanlive.com/live/1656487214793905.flv
 #EXTINF:-1 tvg-name="电影刘德华" group-title="💫电影",电影刘德华
@@ -1895,12 +1893,8 @@ https://txmov2.a.kwimgs.com/bs3/video-hls/5195465185500328899_hlsb.m3u8
 https://txmov2.a.kwimgs.com/bs3/video-hls/5233182832465375578_hlsb.m3u8
 #EXTINF:-1 tvg-name="西游记I 第十四集" group-title="🌐西游记86",西游记I 第十四集
 https://txmov2.a.kwimgs.com/bs3/video-hls/5257952633664504505_hlsb.m3u8
-#EXTINF:-1 tvg-name="宁波余姚生活" group-title="🌐浙江地方",宁波余姚生活
-http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 #EXTINF:-1 tvg-name="丽水遂昌综合" group-title="🌐浙江地方",丽水遂昌综合
 http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
-#EXTINF:-1 tvg-name="余杭综合" group-title="🌐浙江地方",余杭综合
-http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
 #EXTINF:-1 tvg-name="开化国家公园" group-title="🌐浙江地方",开化国家公园
 http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="遂昌综合频道" group-title="🌐浙江地方",遂昌综合频道

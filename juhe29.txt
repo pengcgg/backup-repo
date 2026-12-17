@@ -334,7 +334,6 @@ BesTV4K电影,http://800128.xyz:62888/rtp/233.18.204.169:5140
 
 💫甘肃地区,#genre#
 天祝电视台,https://play.kankanlive.com/live/1656487214793905.m3u8
-永昌电视台,https://play.kankanlive.com/live/1652755738635915.m3u8
 天祝电视台,http://play.kankanlive.com/live/1656487214793905.flv
 
 💫电影,#genre#
@@ -1009,9 +1008,7 @@ Extrema TV (720p),http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 西游记I 第十四集,https://txmov2.a.kwimgs.com/bs3/video-hls/5257952633664504505_hlsb.m3u8
 
 🌐浙江地方,#genre#
-宁波余姚生活,http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 丽水遂昌综合,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
-余杭综合,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
 开化国家公园,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed
 遂昌综合频道,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
 

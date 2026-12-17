@@ -1,8 +1,8 @@
 {
   "total": 1456,
-  "alive": 1456,
-  "dead": 0,
-  "ratio": 1.0,
+  "alive": 1453,
+  "dead": 3,
+  "ratio": 0.9979,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -2188,13 +2188,6 @@
     {
       "name": "天祝电视台",
       "url": "https://play.kankanlive.com/live/1656487214793905.m3u8",
-      "group": "💫甘肃地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "永昌电视台",
-      "url": "https://play.kankanlive.com/live/1652755738635915.m3u8",
       "group": "💫甘肃地区",
       "ok": true,
       "reason": "ok"
@@ -6666,22 +6659,8 @@
       "reason": "ok"
     },
     {
-      "name": "宁波余姚生活",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "丽水遂昌综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "余杭综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
       "group": "🌐浙江地方",
       "ok": true,
       "reason": "ok"
@@ -10220,6 +10199,27 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
+    },
+    {
+      "name": "永昌电视台",
+      "url": "https://play.kankanlive.com/live/1652755738635915.m3u8",
+      "group": "💫甘肃地区",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "宁波余姚生活",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "余杭综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
+      "group": "🌐浙江地方",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
     }
   ]
 }
