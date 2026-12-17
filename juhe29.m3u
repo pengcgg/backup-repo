@@ -43,8 +43,6 @@ http://cfss.cc/cdn/huya/11352922.flv
 http://cfss.cc/cdn/huya/11352946.flv
 #EXTINF:-1 tvg-name="苏州4K" group-title="💫4K频道",苏州4K
 https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
-#EXTINF:-1 tvg-name="广州南国都市4K" group-title="💫4K频道",广州南国都市4K
-http://tencentplaygsm.gztv.com/live/nanguodushi.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="💫4K频道",浙江卫视
 https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="💫4K频道",湖南卫视
@@ -605,8 +603,6 @@ https://stream.hrbtv.net/xwzh/sd/live.m3u8
 https://stream.hrbtv.net/shpd/sd/live.m3u8
 #EXTINF:-1 tvg-name="哈尔滨资讯" group-title="💫黑龙江地区",哈尔滨资讯
 https://stream.hrbtv.net/zxpd/sd/live.m3u8
-#EXTINF:-1 tvg-name="哈尔滨娱乐" group-title="💫黑龙江地区",哈尔滨娱乐
-http://stream.hrbtv.net/ylpd/sd/live.m3u8
 #EXTINF:-1 tvg-name="哈尔滨影视" group-title="💫黑龙江地区",哈尔滨影视
 https://stream.hrbtv.net/yspd/sd/live.m3u8
 #EXTINF:-1 tvg-name="邯郸科教" group-title="💫河北地区",邯郸科教
@@ -1041,8 +1037,6 @@ https://live.ottiptv.cc/yy/1382749890
 https://live.ottiptv.cc/yy/1382749914
 #EXTINF:-1 tvg-name="飞虎之潜行极战" group-title="🌐电影经典",飞虎之潜行极战
 https://live.ottiptv.cc/yy/1354932420
-#EXTINF:-1 tvg-name="YY用户" group-title="🌐电影经典",YY用户
-https://live.ottiptv.cc/yy/1382736842
 #EXTINF:-1 tvg-name="大明王朝" group-title="🌐电影经典",大明王朝
 https://live.ottiptv.cc/yy/1382736879
 #EXTINF:-1 tvg-name="中国味道 第4季-美食纪录片" group-title="🌐电影经典",中国味道 第4季-美食纪录片
@@ -1637,8 +1631,6 @@ https://vdse.bdstatic.com//b837548733e6bd32629f9134457ad811.mp4?authorization=bc
 https://vd3.bdstatic.com/mda-kkfwqyn6sc4r5579/mda-kkfwqyn6sc4r5579.mp4?pd=19&vt=1
 #EXTINF:-1 tvg-name="中奖了" group-title="🌐小品轮播",中奖了
 https://aweme.snssdk.com/aweme/v1/playwm/?video_id=v0200fg10000c416nhbc77ueljqcfms0&ratio=720p&line=0
-#EXTINF:-1 tvg-name="有钱了" group-title="🌐小品轮播",有钱了
-https://aweme.snssdk.com/aweme/v1/playwm/?video_id=v0300fg10000c4mruerc77ua2hethfig&ratio=720p&line=0
 #EXTINF:-1 tvg-name="小九老乐" group-title="🌐小品轮播",小九老乐
 https://vd3.bdstatic.com/mda-maqs355itqp221rx/v2-hknm/hd/mda-maqs355itqp221rx.mp4?pd=19&vt=1
 #EXTINF:-1 tvg-name="办班" group-title="🌐小品轮播",办班
@@ -1827,8 +1819,6 @@ http://61.221.215.25:8800/hls/48/index.m3u8
 http://61.221.215.25:8800/hls/57/index.m3u8
 #EXTINF:-1 tvg-name="人间卫视" group-title="🌐网络直播_520",人间卫视
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
-#EXTINF:-1 tvg-name="唯心电视" group-title="🌐网络直播_520",唯心电视
-http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 tvg-name="手游/王者荣耀专场" group-title="🌐网络直播_520",手游/王者荣耀专场
 https://isus.cc/php/huya.php?id=660002
 #EXTINF:-1 tvg-name="手游/天天吃鸡专场" group-title="🌐网络直播_520",手游/天天吃鸡专场

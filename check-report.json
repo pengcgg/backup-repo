@@ -1,8 +1,8 @@
 {
-  "total": 1453,
-  "alive": 1451,
-  "dead": 2,
-  "ratio": 0.9986,
+  "total": 1451,
+  "alive": 1446,
+  "dead": 5,
+  "ratio": 0.9966,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -179,13 +179,6 @@
     {
       "name": "苏州4K",
       "url": "https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8",
-      "group": "💫4K频道",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "广州南国都市4K",
-      "url": "http://tencentplaygsm.gztv.com/live/nanguodushi.m3u8",
       "group": "💫4K频道",
       "ok": true,
       "reason": "ok"
@@ -2151,13 +2144,6 @@
       "reason": "ok"
     },
     {
-      "name": "哈尔滨娱乐",
-      "url": "http://stream.hrbtv.net/ylpd/sd/live.m3u8",
-      "group": "💫黑龙江地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "哈尔滨影视",
       "url": "https://stream.hrbtv.net/yspd/sd/live.m3u8",
       "group": "💫黑龙江地区",
@@ -3672,13 +3658,6 @@
     {
       "name": "飞虎之潜行极战",
       "url": "https://live.ottiptv.cc/yy/1354932420",
-      "group": "🌐电影经典",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "YY用户",
-      "url": "https://live.ottiptv.cc/yy/1382736842",
       "group": "🌐电影经典",
       "ok": true,
       "reason": "ok"
@@ -5763,13 +5742,6 @@
       "reason": "ok"
     },
     {
-      "name": "有钱了",
-      "url": "https://aweme.snssdk.com/aweme/v1/playwm/?video_id=v0300fg10000c4mruerc77ua2hethfig&ratio=720p&line=0",
-      "group": "🌐小品轮播",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "小九老乐",
       "url": "https://vd3.bdstatic.com/mda-maqs355itqp221rx/v2-hknm/hd/mda-maqs355itqp221rx.mp4?pd=19&vt=1",
       "group": "🌐小品轮播",
@@ -6423,13 +6395,6 @@
     {
       "name": "人间卫视",
       "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8",
-      "group": "🌐网络直播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "唯心电视",
-      "url": "http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8",
       "group": "🌐网络直播_520",
       "ok": true,
       "reason": "ok"
@@ -10187,18 +10152,39 @@
       "reason": "ok"
     },
     {
-      "name": "智取威虎山",
-      "url": "https://live.ottiptv.cc/yy/1382736843",
+      "name": "广州南国都市4K",
+      "url": "http://tencentplaygsm.gztv.com/live/nanguodushi.m3u8",
+      "group": "💫4K频道",
+      "ok": false,
+      "reason": "子列表/分片不可用(HTTP 404)"
+    },
+    {
+      "name": "哈尔滨娱乐",
+      "url": "http://stream.hrbtv.net/ylpd/sd/live.m3u8",
+      "group": "💫黑龙江地区",
+      "ok": false,
+      "reason": "子列表/分片不可用(超时)"
+    },
+    {
+      "name": "YY用户",
+      "url": "https://live.ottiptv.cc/yy/1382736842",
       "group": "🌐电影经典",
       "ok": false,
       "reason": "超时"
     },
     {
-      "name": "开化国家公园",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
+      "name": "有钱了",
+      "url": "https://aweme.snssdk.com/aweme/v1/playwm/?video_id=v0300fg10000c4mruerc77ua2hethfig&ratio=720p&line=0",
+      "group": "🌐小品轮播",
       "ok": false,
-      "reason": "子列表/分片不可用(超时)"
+      "reason": "连接失败"
+    },
+    {
+      "name": "唯心电视",
+      "url": "http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8",
+      "group": "🌐网络直播_520",
+      "ok": false,
+      "reason": "子列表/分片不可用(HTTP 404)"
     }
   ]
 }
