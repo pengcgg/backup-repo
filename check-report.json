@@ -1,8 +1,8 @@
 {
-  "total": 1456,
-  "alive": 1453,
-  "dead": 3,
-  "ratio": 0.9979,
+  "total": 1453,
+  "alive": 1451,
+  "dead": 2,
+  "ratio": 0.9986,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -3021,13 +3021,6 @@
     {
       "name": "杭小妞",
       "url": "https://live.ottiptv.cc/yy/1382851590",
-      "group": "🌐电影经典",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "智取威虎山",
-      "url": "https://live.ottiptv.cc/yy/1382736843",
       "group": "🌐电影经典",
       "ok": true,
       "reason": "ok"
@@ -6666,13 +6659,6 @@
       "reason": "ok"
     },
     {
-      "name": "开化国家公园",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "遂昌综合频道",
       "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed",
       "group": "🌐浙江地方",
@@ -10201,22 +10187,15 @@
       "reason": "ok"
     },
     {
-      "name": "永昌电视台",
-      "url": "https://play.kankanlive.com/live/1652755738635915.m3u8",
-      "group": "💫甘肃地区",
+      "name": "智取威虎山",
+      "url": "https://live.ottiptv.cc/yy/1382736843",
+      "group": "🌐电影经典",
       "ok": false,
-      "reason": "子列表/分片不可用(超时)"
+      "reason": "超时"
     },
     {
-      "name": "宁波余姚生活",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "余杭综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
+      "name": "开化国家公园",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
       "group": "🌐浙江地方",
       "ok": false,
       "reason": "子列表/分片不可用(超时)"

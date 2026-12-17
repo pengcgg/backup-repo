@@ -473,7 +473,6 @@ YY用户,https://live.ottiptv.cc/yy/1382736808
 YY用户,https://live.ottiptv.cc/yy/1382736818
 国内玄幻电影-林正英,https://live.ottiptv.cc/yy/1354932444
 杭小妞,https://live.ottiptv.cc/yy/1382851590
-智取威虎山,https://live.ottiptv.cc/yy/1382736843
 变形金刚,https://live.ottiptv.cc/yy/1382736803
 法证先锋,https://live.ottiptv.cc/yy/1354930939
 天道-9.2高分好剧,https://live.ottiptv.cc/yy/1382735574
@@ -1009,7 +1008,6 @@ Extrema TV (720p),http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 
 🌐浙江地方,#genre#
 丽水遂昌综合,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
-开化国家公园,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed
 遂昌综合频道,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
 
 🌐山西地方,#genre#
