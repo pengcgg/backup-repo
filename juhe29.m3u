@@ -766,8 +766,6 @@ http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 #EXTINF:-1 tvg-name="虎牙_警匪" group-title="🌐电影经典",虎牙_警匪
 https://isus.cc/php/huya.php?id=11352886
 #EXTINF:-1 tvg-name="亮剑" group-title="🌐电影经典",亮剑
-http://222.186.39.21:35466/huya/30080238
-#EXTINF:-1 tvg-name="亮剑" group-title="🌐电影经典",亮剑
 http://live.ottiptv.cc/huya/30080238
 #EXTINF:-1 tvg-name="鹿鼎记" group-title="🌐电影经典",鹿鼎记
 http://live.ottiptv.cc/huya/23650774
@@ -1595,8 +1593,6 @@ https://vd3.bdstatic.com/mda-jkrk9bk95f9utr9r/hd/mda-jkrk9bk95f9utr9r.mp4
 https://vd3.bdstatic.com/mda-ki60ag5ub193axs9/hd/mda-ki60ag5ub193axs9.mp4?pd=19&vt=1&playlist=%5B%22sc%22%2C%22hd%22%5D
 #EXTINF:-1 tvg-name="不差钱" group-title="🌐小品轮播",不差钱
 https://vdse.bdstatic.com//769f31778a85f33825c44a9b0c70ac37.mp4?authorization=bce-auth-v1%2F40f207e648424f47b2e3dfbb1014b1a5%2F2022-06-15T10%3A24%3A57Z%2F-1%2Fhost%2F9d4a74ab09dc18c2f4d9b0b8f77c621471a15359ec3b77c186f51611f4712005
-#EXTINF:-1 tvg-name="就差钱" group-title="🌐小品轮播",就差钱
-https://vdse.bdstatic.com//812d49e751aa31530ec39debfe54a359.mp4?authorization=bce-auth-v1%2F40f207e648424f47b2e3dfbb1014b1a5%2F2022-06-14T08%3A49%3A09Z%2F-1%2Fhost%2Fa58bdb86d23b53b6909e8e19d85dad9fed3adeba4a664a22eef9a7d32ac2486a
 #EXTINF:-1 tvg-name="昨天今天明天" group-title="🌐小品轮播",昨天今天明天
 https://vd3.bdstatic.com/mda-ia4xz7n2s4hxbhby/logo/hd/mda-ia4xz7n2s4hxbhby.mp4?pd=19&vt=1&playlist=%5B%22hd%22%2C%22sc%22%5D
 #EXTINF:-1 tvg-name="捐助" group-title="🌐小品轮播",捐助

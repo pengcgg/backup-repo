@@ -1,8 +1,8 @@
 {
-  "total": 1451,
-  "alive": 1446,
-  "dead": 5,
-  "ratio": 0.9966,
+  "total": 1446,
+  "alive": 1444,
+  "dead": 2,
+  "ratio": 0.9986,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -2706,13 +2706,6 @@
     {
       "name": "虎牙_警匪",
       "url": "https://isus.cc/php/huya.php?id=11352886",
-      "group": "🌐电影经典",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "亮剑",
-      "url": "http://222.186.39.21:35466/huya/30080238",
       "group": "🌐电影经典",
       "ok": true,
       "reason": "ok"
@@ -5611,13 +5604,6 @@
     {
       "name": "不差钱",
       "url": "https://vdse.bdstatic.com//769f31778a85f33825c44a9b0c70ac37.mp4?authorization=bce-auth-v1%2F40f207e648424f47b2e3dfbb1014b1a5%2F2022-06-15T10%3A24%3A57Z%2F-1%2Fhost%2F9d4a74ab09dc18c2f4d9b0b8f77c621471a15359ec3b77c186f51611f4712005",
-      "group": "🌐小品轮播",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "就差钱",
-      "url": "https://vdse.bdstatic.com//812d49e751aa31530ec39debfe54a359.mp4?authorization=bce-auth-v1%2F40f207e648424f47b2e3dfbb1014b1a5%2F2022-06-14T08%3A49%3A09Z%2F-1%2Fhost%2Fa58bdb86d23b53b6909e8e19d85dad9fed3adeba4a664a22eef9a7d32ac2486a",
       "group": "🌐小品轮播",
       "ok": true,
       "reason": "ok"
@@ -10152,39 +10138,18 @@
       "reason": "ok"
     },
     {
-      "name": "广州南国都市4K",
-      "url": "http://tencentplaygsm.gztv.com/live/nanguodushi.m3u8",
-      "group": "💫4K频道",
-      "ok": false,
-      "reason": "子列表/分片不可用(HTTP 404)"
-    },
-    {
-      "name": "哈尔滨娱乐",
-      "url": "http://stream.hrbtv.net/ylpd/sd/live.m3u8",
-      "group": "💫黑龙江地区",
-      "ok": false,
-      "reason": "子列表/分片不可用(超时)"
-    },
-    {
-      "name": "YY用户",
-      "url": "https://live.ottiptv.cc/yy/1382736842",
+      "name": "亮剑",
+      "url": "http://222.186.39.21:35466/huya/30080238",
       "group": "🌐电影经典",
       "ok": false,
-      "reason": "超时"
+      "reason": "HTTP 403"
     },
     {
-      "name": "有钱了",
-      "url": "https://aweme.snssdk.com/aweme/v1/playwm/?video_id=v0300fg10000c4mruerc77ua2hethfig&ratio=720p&line=0",
+      "name": "就差钱",
+      "url": "https://vdse.bdstatic.com//812d49e751aa31530ec39debfe54a359.mp4?authorization=bce-auth-v1%2F40f207e648424f47b2e3dfbb1014b1a5%2F2022-06-14T08%3A49%3A09Z%2F-1%2Fhost%2Fa58bdb86d23b53b6909e8e19d85dad9fed3adeba4a664a22eef9a7d32ac2486a",
       "group": "🌐小品轮播",
       "ok": false,
-      "reason": "连接失败"
-    },
-    {
-      "name": "唯心电视",
-      "url": "http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8",
-      "group": "🌐网络直播_520",
-      "ok": false,
-      "reason": "子列表/分片不可用(HTTP 404)"
+      "reason": "超时"
     }
   ]
 }
