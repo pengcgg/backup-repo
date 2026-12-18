@@ -1,8 +1,8 @@
 {
-  "total": 1444,
-  "alive": 1435,
-  "dead": 9,
-  "ratio": 0.9938,
+  "total": 1435,
+  "alive": 1432,
+  "dead": 3,
+  "ratio": 0.9979,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -6449,13 +6449,6 @@
       "reason": "ok"
     },
     {
-      "name": "大地亲情（台湾）",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5257952679678685511_hlsb.m3u8",
-      "group": "🌐香港电影_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "赌神（香港）",
       "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5230086603510673905_hlsb.m3u8?pkey=AAUyMbVkU7WkimubgX0RPM_gxiBDBZ0O6NjXg8fqHAfjVU3xFbWk1Mq_dhogP1fSZfTuxFuTTP4Q9geCGPwtGGOxQWCeEZMzc8A0cmLTyXrZZWUeTZQtSukPK5Y5UyZPBuM",
       "group": "🌐香港电影_520",
@@ -8255,13 +8248,6 @@
       "reason": "ok"
     },
     {
-      "name": "今生的缘",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_646024&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "策马奔腾",
       "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_24042013&response=res&format=mp4&type=convert_url",
       "group": "🌐抖音热歌",
@@ -8495,13 +8481,6 @@
     {
       "name": "有谁知道我在等你",
       "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1583218&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "三生三世",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_6449820&response=res&format=mp4&type=convert_url",
       "group": "🌐抖音热歌",
       "ok": true,
       "reason": "ok"
@@ -10075,64 +10054,22 @@
       "reason": "ok"
     },
     {
-      "name": "華夏传说",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_40828850&response=res&format=mp4&type=convert_url",
+      "name": "大地亲情（台湾）",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5257952679678685511_hlsb.m3u8",
+      "group": "🌐香港电影_520",
+      "ok": false,
+      "reason": "子列表/分片不可用(HTTP 404)"
+    },
+    {
+      "name": "今生的缘",
+      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_646024&response=res&format=mp4&type=convert_url",
       "group": "🌐抖音热歌",
       "ok": false,
       "reason": "超时"
     },
     {
-      "name": "荷塘月色",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1565837&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "光芒",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_24042019&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "一生的等待",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1583215&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "一辈子的真爱",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_28470656&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "曾經是我的最爱的女人",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_486357&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "父亲",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_4247454&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "别思",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_3429064&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "天长地久",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1583220&response=res&format=mp4&type=convert_url",
+      "name": "三生三世",
+      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_6449820&response=res&format=mp4&type=convert_url",
       "group": "🌐抖音热歌",
       "ok": false,
       "reason": "超时"
