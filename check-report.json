@@ -1,8 +1,8 @@
 {
-  "total": 1446,
-  "alive": 1444,
-  "dead": 2,
-  "ratio": 0.9986,
+  "total": 1444,
+  "alive": 1435,
+  "dead": 9,
+  "ratio": 0.9938,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -8248,13 +8248,6 @@
       "reason": "ok"
     },
     {
-      "name": "華夏传说",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_40828850&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "奢香夫人",
       "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_51674527&response=res&format=mp4&type=convert_url",
       "group": "🌐抖音热歌",
@@ -8269,13 +8262,6 @@
       "reason": "ok"
     },
     {
-      "name": "荷塘月色",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1565837&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "策马奔腾",
       "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_24042013&response=res&format=mp4&type=convert_url",
       "group": "🌐抖音热歌",
@@ -8285,13 +8271,6 @@
     {
       "name": "歌唱二小放牛郎",
       "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_8120530&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "光芒",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_24042019&response=res&format=mp4&type=convert_url",
       "group": "🌐抖音热歌",
       "ok": true,
       "reason": "ok"
@@ -8528,20 +8507,6 @@
       "reason": "ok"
     },
     {
-      "name": "一生的等待",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1583215&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "一辈子的真爱",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_28470656&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "男人酒女人泪",
       "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_40090112&response=res&format=mp4&type=convert_url",
       "group": "🌐抖音热歌",
@@ -8563,36 +8528,8 @@
       "reason": "ok"
     },
     {
-      "name": "曾經是我的最爱的女人",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_486357&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "爱得真伤的深",
       "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1218839&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "父亲",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_4247454&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "别思",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_3429064&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "天长地久",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1583220&response=res&format=mp4&type=convert_url",
       "group": "🌐抖音热歌",
       "ok": true,
       "reason": "ok"
@@ -10138,16 +10075,65 @@
       "reason": "ok"
     },
     {
-      "name": "亮剑",
-      "url": "http://222.186.39.21:35466/huya/30080238",
-      "group": "🌐电影经典",
+      "name": "華夏传说",
+      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_40828850&response=res&format=mp4&type=convert_url",
+      "group": "🌐抖音热歌",
       "ok": false,
-      "reason": "HTTP 403"
+      "reason": "超时"
     },
     {
-      "name": "就差钱",
-      "url": "https://vdse.bdstatic.com//812d49e751aa31530ec39debfe54a359.mp4?authorization=bce-auth-v1%2F40f207e648424f47b2e3dfbb1014b1a5%2F2022-06-14T08%3A49%3A09Z%2F-1%2Fhost%2Fa58bdb86d23b53b6909e8e19d85dad9fed3adeba4a664a22eef9a7d32ac2486a",
-      "group": "🌐小品轮播",
+      "name": "荷塘月色",
+      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1565837&response=res&format=mp4&type=convert_url",
+      "group": "🌐抖音热歌",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "光芒",
+      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_24042019&response=res&format=mp4&type=convert_url",
+      "group": "🌐抖音热歌",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "一生的等待",
+      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1583215&response=res&format=mp4&type=convert_url",
+      "group": "🌐抖音热歌",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "一辈子的真爱",
+      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_28470656&response=res&format=mp4&type=convert_url",
+      "group": "🌐抖音热歌",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "曾經是我的最爱的女人",
+      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_486357&response=res&format=mp4&type=convert_url",
+      "group": "🌐抖音热歌",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "父亲",
+      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_4247454&response=res&format=mp4&type=convert_url",
+      "group": "🌐抖音热歌",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "别思",
+      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_3429064&response=res&format=mp4&type=convert_url",
+      "group": "🌐抖音热歌",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "天长地久",
+      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1583220&response=res&format=mp4&type=convert_url",
+      "group": "🌐抖音热歌",
       "ok": false,
       "reason": "超时"
     }
