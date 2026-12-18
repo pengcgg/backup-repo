@@ -1,8 +1,8 @@
 {
-  "total": 1435,
-  "alive": 1432,
-  "dead": 3,
-  "ratio": 0.9979,
+  "total": 1432,
+  "alive": 1431,
+  "dead": 1,
+  "ratio": 0.9993,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -6603,13 +6603,6 @@
       "reason": "ok"
     },
     {
-      "name": "遂昌综合频道",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "晋城新闻",
       "url": "http://live.jinnews.com.cn/xwzh/sd/live.m3u8",
       "group": "🌐山西地方",
@@ -10054,25 +10047,11 @@
       "reason": "ok"
     },
     {
-      "name": "大地亲情（台湾）",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5257952679678685511_hlsb.m3u8",
-      "group": "🌐香港电影_520",
+      "name": "遂昌综合频道",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed",
+      "group": "🌐浙江地方",
       "ok": false,
-      "reason": "子列表/分片不可用(HTTP 404)"
-    },
-    {
-      "name": "今生的缘",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_646024&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "三生三世",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_6449820&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": false,
-      "reason": "超时"
+      "reason": "子列表/分片不可用(超时)"
     }
   ]
 }
