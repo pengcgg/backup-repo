@@ -1,8 +1,8 @@
 {
-  "total": 1423,
+  "total": 1419,
   "alive": 1419,
-  "dead": 4,
-  "ratio": 0.9972,
+  "dead": 0,
+  "ratio": 1.0,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -9961,34 +9961,6 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
-    },
-    {
-      "name": "陈情令",
-      "url": "https://live.ottiptv.cc/yy/1382745121",
-      "group": "🌐电影经典",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "Blingbling",
-      "url": "https://live.ottiptv.cc/yy/1382851598",
-      "group": "🌐电影经典",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "奢香夫人",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_51674527&response=res&format=mp4&type=convert_url",
-      "group": "🌐抖音热歌",
-      "ok": false,
-      "reason": "超时"
-    },
-    {
-      "name": "陈瑞-心中的牵挂",
-      "url": "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1583211&response=res&format=mp4&type=convert_url",
-      "group": "🌐老歌经典",
-      "ok": false,
-      "reason": "超时"
     }
   ]
 }
