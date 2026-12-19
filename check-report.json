@@ -1,6 +1,6 @@
 {
-  "total": 1432,
-  "alive": 1431,
+  "total": 1431,
+  "alive": 1430,
   "dead": 1,
   "ratio": 0.9993,
   "protected": false,
@@ -6596,13 +6596,6 @@
       "reason": "ok"
     },
     {
-      "name": "丽水遂昌综合",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8",
-      "group": "🌐浙江地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "晋城新闻",
       "url": "http://live.jinnews.com.cn/xwzh/sd/live.m3u8",
       "group": "🌐山西地方",
@@ -10047,8 +10040,8 @@
       "reason": "ok"
     },
     {
-      "name": "遂昌综合频道",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed",
+      "name": "丽水遂昌综合",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8",
       "group": "🌐浙江地方",
       "ok": false,
       "reason": "子列表/分片不可用(超时)"
