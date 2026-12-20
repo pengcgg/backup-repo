@@ -127,7 +127,6 @@
 💫明星轮播_520,#genre#
 成龙轮播,http://cfss.cc/cdn/huya/11342386.flv
 放映厅轮播,http://cfss.cc/cdn/huya/11602077.flv
-刘德华轮播,http://cfss.cc/cdn/huya/11342424.flv
 李连杰轮播,http://cfss.cc/cdn/huya/11342390.flv
 甄子丹轮播,http://cfss.cc/cdn/huya/11352935.flv
 周润发轮播,http://cfss.cc/cdn/huya/11342387.flv
