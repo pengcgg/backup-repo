@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20 22:48:13 CST",
-  "elapsed_seconds": 874.4,
+  "generated_at": "2026-12-21 04:21:00 CST",
+  "elapsed_seconds": 860.9,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -21,14 +21,14 @@
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 3720
+      "entries": 3913
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
       "name": "Gitee-main-stream",
-      "ok": false,
-      "reason": "超时",
-      "entries": 0
+      "ok": true,
+      "reason": "ok",
+      "entries": 375
     },
     {
       "url": "https://tzdr.com/iptv.txt",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 324
+      "entries": 326
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -126,7 +126,7 @@
       "name": "hujingguang-ChinaIPTV",
       "ok": true,
       "reason": "ok",
-      "entries": 61
+      "entries": 60
     },
     {
       "url": "http://gc.gt.tc/o/i/hsj.txt",
@@ -136,35 +136,35 @@
       "entries": 733
     }
   ],
-  "total": 12947,
-  "alive": 6129,
-  "dead": 6818,
-  "alive_ratio": 0.4734,
+  "total": 13426,
+  "alive": 5780,
+  "dead": 7646,
+  "alive_ratio": 0.4305,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 4899,
-  "output_entries": 5619,
+  "channels": 4365,
+  "output_entries": 5137,
   "dead_reasons": {
-    "HTTP 404": 1394,
-    "HTTP 403": 1240,
-    "超时": 960,
-    "子列表/分片不可用": 768,
-    "HTTP 429": 741,
-    "连接失败": 589,
-    "HTTP 500": 288,
-    "ServerDisconnectedError": 240,
-    "返回网页而非流": 109,
-    "HTTP 503": 99,
+    "HTTP 404": 2049,
+    "HTTP 403": 1303,
+    "超时": 1142,
+    "HTTP 429": 889,
+    "子列表/分片不可用": 772,
+    "连接失败": 697,
+    "返回网页而非流": 124,
+    "HTTP 503": 91,
+    "空响应": 83,
     "SSL 错误": 73,
+    "HTTP 502": 57,
+    "HTTP 500": 57,
     "ClientResponseError": 56,
-    "播放列表为空": 55,
-    "HTTP 401": 51,
-    "HTTP 502": 46,
-    "空响应": 44,
+    "播放列表为空": 56,
+    "ServerDisconnectedError": 55,
+    "HTTP 401": 47,
+    "HTTP 567": 30,
     "m3u8 结构异常": 29,
     "HTTP 400": 8,
-    "HTTP 418": 8,
-    "HTTP 406": 5
+    "HTTP 418": 8
   },
   "config": {
     "connect_timeout": 5,
