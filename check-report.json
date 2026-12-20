@@ -1,8 +1,8 @@
 {
-  "total": 1419,
+  "total": 1418,
   "alive": 1418,
-  "dead": 1,
-  "ratio": 0.9993,
+  "dead": 0,
+  "ratio": 1.0,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -9954,13 +9954,6 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
-    },
-    {
-      "name": "刘德华轮播",
-      "url": "http://cfss.cc/cdn/huya/11342424.flv",
-      "group": "💫明星轮播_520",
-      "ok": false,
-      "reason": "超时"
     }
   ]
 }
