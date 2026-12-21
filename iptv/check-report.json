@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21 07:48:21 CST",
-  "elapsed_seconds": 796.5,
+  "generated_at": "2026-12-21 13:57:26 CST",
+  "elapsed_seconds": 919.2,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -14,14 +14,14 @@
       "name": "xJEYDAin聚合",
       "ok": true,
       "reason": "ok",
-      "entries": 1942
+      "entries": 1939
     },
     {
       "url": "https://raw.githubusercontent.com/JE668/m3u-checker-max/refs/heads/main/output/live.m3u",
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 3797
+      "entries": 3812
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 328
+      "entries": 327
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -89,8 +89,8 @@
     {
       "url": "https://live.zbds.org/tv/iptv4.m3u",
       "name": "live.zbds.org",
-      "ok": true,
-      "reason": "ok",
+      "ok": false,
+      "reason": "超时",
       "entries": 0
     },
     {
@@ -126,7 +126,7 @@
       "name": "hujingguang-ChinaIPTV",
       "ok": true,
       "reason": "ok",
-      "entries": 61
+      "entries": 60
     },
     {
       "url": "http://gc.gt.tc/o/i/hsj.txt",
@@ -136,32 +136,32 @@
       "entries": 733
     }
   ],
-  "total": 13327,
-  "alive": 5647,
-  "dead": 7680,
-  "alive_ratio": 0.4237,
+  "total": 13339,
+  "alive": 5965,
+  "dead": 7374,
+  "alive_ratio": 0.4472,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 4330,
-  "output_entries": 5077,
+  "channels": 4711,
+  "output_entries": 5441,
   "dead_reasons": {
-    "HTTP 404": 2043,
-    "HTTP 403": 1310,
-    "超时": 957,
-    "HTTP 429": 882,
-    "子列表/分片不可用": 776,
-    "连接失败": 697,
-    "ServerDisconnectedError": 241,
-    "返回网页而非流": 120,
-    "HTTP 503": 118,
-    "空响应": 91,
+    "HTTP 404": 1401,
+    "HTTP 403": 1299,
+    "超时": 1070,
+    "子列表/分片不可用": 807,
+    "HTTP 429": 780,
+    "连接失败": 644,
+    "HTTP 500": 405,
+    "ServerDisconnectedError": 239,
+    "HTTP 503": 144,
+    "返回网页而非流": 116,
+    "空响应": 97,
     "SSL 错误": 73,
-    "HTTP 502": 61,
-    "播放列表为空": 59,
-    "HTTP 500": 57,
     "ClientResponseError": 56,
+    "HTTP 502": 55,
+    "播放列表为空": 54,
     "HTTP 401": 40,
-    "m3u8 结构异常": 32,
+    "m3u8 结构异常": 30,
     "HTTP 567": 29,
     "HTTP 400": 8,
     "HTTP 418": 8
