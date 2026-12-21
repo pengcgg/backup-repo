@@ -1,8 +1,8 @@
 {
   "total": 1418,
-  "alive": 1418,
-  "dead": 0,
-  "ratio": 1.0,
+  "alive": 1413,
+  "dead": 5,
+  "ratio": 0.9965,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -2105,34 +2105,6 @@
       "name": "南京十八生活",
       "url": "http://nklive.nbs.cn/hls/1173a815-bfdb-4c3c-9f73-89ec37ae7716/index.m3u8",
       "group": "💫江苏地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "哈尔滨新闻综合",
-      "url": "https://stream.hrbtv.net/xwzh/sd/live.m3u8",
-      "group": "💫黑龙江地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "哈尔滨生活",
-      "url": "https://stream.hrbtv.net/shpd/sd/live.m3u8",
-      "group": "💫黑龙江地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "哈尔滨资讯",
-      "url": "https://stream.hrbtv.net/zxpd/sd/live.m3u8",
-      "group": "💫黑龙江地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "哈尔滨影视",
-      "url": "https://stream.hrbtv.net/yspd/sd/live.m3u8",
-      "group": "💫黑龙江地区",
       "ok": true,
       "reason": "ok"
     },
@@ -6358,13 +6330,6 @@
       "reason": "ok"
     },
     {
-      "name": "手游/天天吃鸡专场",
-      "url": "https://isus.cc/php/huya.php?id=660004",
-      "group": "🌐网络直播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "手游/CF专场",
       "url": "https://isus.cc/php/huya.php?id=660102",
       "group": "🌐网络直播_520",
@@ -9954,6 +9919,41 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
+    },
+    {
+      "name": "哈尔滨新闻综合",
+      "url": "https://stream.hrbtv.net/xwzh/sd/live.m3u8",
+      "group": "💫黑龙江地区",
+      "ok": false,
+      "reason": "连接失败"
+    },
+    {
+      "name": "哈尔滨生活",
+      "url": "https://stream.hrbtv.net/shpd/sd/live.m3u8",
+      "group": "💫黑龙江地区",
+      "ok": false,
+      "reason": "连接失败"
+    },
+    {
+      "name": "哈尔滨资讯",
+      "url": "https://stream.hrbtv.net/zxpd/sd/live.m3u8",
+      "group": "💫黑龙江地区",
+      "ok": false,
+      "reason": "连接失败"
+    },
+    {
+      "name": "哈尔滨影视",
+      "url": "https://stream.hrbtv.net/yspd/sd/live.m3u8",
+      "group": "💫黑龙江地区",
+      "ok": false,
+      "reason": "连接失败"
+    },
+    {
+      "name": "手游/天天吃鸡专场",
+      "url": "https://isus.cc/php/huya.php?id=660004",
+      "group": "🌐网络直播_520",
+      "ok": false,
+      "reason": "HTTP 404"
     }
   ]
 }

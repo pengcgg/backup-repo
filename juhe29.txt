@@ -317,12 +317,6 @@ BesTV4K电影,http://800128.xyz:62888/rtp/233.18.204.169:5140
 南京文旅纪录,http://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
 南京十八生活,http://nklive.nbs.cn/hls/1173a815-bfdb-4c3c-9f73-89ec37ae7716/index.m3u8
 
-💫黑龙江地区,#genre#
-哈尔滨新闻综合,https://stream.hrbtv.net/xwzh/sd/live.m3u8
-哈尔滨生活,https://stream.hrbtv.net/shpd/sd/live.m3u8
-哈尔滨资讯,https://stream.hrbtv.net/zxpd/sd/live.m3u8
-哈尔滨影视,https://stream.hrbtv.net/yspd/sd/live.m3u8
-
 💫河北地区,#genre#
 邯郸科教,https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 兴隆综合,https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
@@ -959,7 +953,6 @@ Extrema TV (720p),http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 动物星球国,http://61.221.215.25:8800/hls/57/index.m3u8
 人间卫视,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
 手游/王者荣耀专场,https://isus.cc/php/huya.php?id=660002
-手游/天天吃鸡专场,https://isus.cc/php/huya.php?id=660004
 手游/CF专场,https://isus.cc/php/huya.php?id=660102
 
 🌐香港电影_520,#genre#
