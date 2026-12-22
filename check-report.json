@@ -1,8 +1,8 @@
 {
-  "total": 1413,
+  "total": 1412,
   "alive": 1412,
-  "dead": 1,
-  "ratio": 0.9993,
+  "dead": 0,
+  "ratio": 1.0,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -9912,13 +9912,6 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
-    },
-    {
-      "name": "民兵葛二频道",
-      "url": "http://cfss.cc/cdn/huya/11602072.flv",
-      "group": "💫电视剧频道_520",
-      "ok": false,
-      "reason": "超时"
     }
   ]
 }
