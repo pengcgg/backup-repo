@@ -1,8 +1,8 @@
 {
   "total": 1412,
-  "alive": 1412,
-  "dead": 0,
-  "ratio": 1.0,
+  "alive": 1411,
+  "dead": 1,
+  "ratio": 0.9993,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -1957,13 +1957,6 @@
     {
       "name": "山东卫视4K50FPS",
       "url": "http://800128.xyz:62888/rtp/233.18.204.228:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "欢笑剧场4K",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.115:5140",
       "group": "💫凤凰秀_520",
       "ok": true,
       "reason": "ok"
@@ -9912,6 +9905,13 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
+    },
+    {
+      "name": "欢笑剧场4K",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.115:5140",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "连接失败"
     }
   ]
 }
