@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23 03:35:27 CST",
-  "elapsed_seconds": 889.8,
+  "generated_at": "2026-12-23 08:45:06 CST",
+  "elapsed_seconds": 908.6,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -21,7 +21,7 @@
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 3950
+      "entries": 3797
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 287
+      "entries": 322
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -89,8 +89,8 @@
     {
       "url": "https://live.zbds.org/tv/iptv4.m3u",
       "name": "live.zbds.org",
-      "ok": true,
-      "reason": "ok",
+      "ok": false,
+      "reason": "超时",
       "entries": 0
     },
     {
@@ -136,33 +136,33 @@
       "entries": 733
     }
   ],
-  "total": 13487,
-  "alive": 5825,
-  "dead": 7662,
-  "alive_ratio": 0.4319,
+  "total": 13341,
+  "alive": 5968,
+  "dead": 7373,
+  "alive_ratio": 0.4473,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 4611,
-  "output_entries": 5339,
+  "channels": 4824,
+  "output_entries": 5534,
   "dead_reasons": {
-    "HTTP 404": 1919,
-    "HTTP 403": 1305,
-    "超时": 1083,
-    "子列表/分片不可用": 819,
-    "HTTP 429": 778,
-    "连接失败": 699,
+    "HTTP 403": 1306,
+    "HTTP 404": 1236,
+    "超时": 1005,
+    "子列表/分片不可用": 838,
+    "HTTP 429": 777,
+    "连接失败": 754,
+    "HTTP 500": 485,
     "ServerDisconnectedError": 241,
-    "返回网页而非流": 117,
-    "HTTP 503": 115,
-    "HTTP 401": 98,
-    "空响应": 83,
+    "HTTP 503": 119,
+    "返回网页而非流": 115,
+    "HTTP 401": 86,
     "SSL 错误": 73,
-    "HTTP 500": 61,
-    "播放列表为空": 58,
+    "空响应": 70,
+    "HTTP 502": 60,
     "ClientResponseError": 56,
-    "HTTP 502": 52,
-    "m3u8 结构异常": 35,
-    "HTTP 567": 30,
+    "播放列表为空": 56,
+    "m3u8 结构异常": 30,
+    "HTTP 567": 28,
     "HTTP 400": 8,
     "HTTP 418": 8
   },
