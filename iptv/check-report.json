@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24 08:39:09 CST",
-  "elapsed_seconds": 967.1,
+  "generated_at": "2026-12-24 19:45:48 CST",
+  "elapsed_seconds": 969.8,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -14,14 +14,14 @@
       "name": "xJEYDAin聚合",
       "ok": true,
       "reason": "ok",
-      "entries": 1934
+      "entries": 1935
     },
     {
       "url": "https://raw.githubusercontent.com/JE668/m3u-checker-max/refs/heads/main/output/live.m3u",
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 3772
+      "entries": 3706
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 299
+      "entries": 306
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -136,33 +136,33 @@
       "entries": 733
     }
   ],
-  "total": 13293,
-  "alive": 5895,
-  "dead": 7398,
-  "alive_ratio": 0.4435,
+  "total": 13243,
+  "alive": 5819,
+  "dead": 7424,
+  "alive_ratio": 0.4394,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 4779,
-  "output_entries": 5456,
+  "channels": 4741,
+  "output_entries": 5402,
   "dead_reasons": {
-    "HTTP 403": 1388,
-    "超时": 1369,
-    "HTTP 404": 1237,
-    "子列表/分片不可用": 772,
-    "HTTP 429": 683,
-    "连接失败": 509,
-    "HTTP 500": 499,
-    "ServerDisconnectedError": 240,
-    "HTTP 503": 139,
+    "HTTP 404": 1410,
+    "HTTP 403": 1408,
+    "超时": 1349,
+    "子列表/分片不可用": 796,
+    "HTTP 429": 679,
+    "连接失败": 533,
+    "HTTP 500": 334,
+    "ServerDisconnectedError": 241,
     "返回网页而非流": 112,
-    "空响应": 74,
+    "HTTP 503": 96,
+    "空响应": 78,
     "SSL 错误": 73,
-    "播放列表为空": 60,
-    "HTTP 401": 60,
+    "播放列表为空": 61,
+    "HTTP 401": 59,
+    "HTTP 502": 58,
     "ClientResponseError": 56,
-    "HTTP 502": 56,
-    "m3u8 结构异常": 30,
-    "HTTP 400": 8,
+    "m3u8 结构异常": 36,
+    "HTTP 400": 11,
     "HTTP 418": 8,
     "HTTP 567": 6
   },
