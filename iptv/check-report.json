@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24 03:15:53 CST",
-  "elapsed_seconds": 914.6,
+  "generated_at": "2026-12-24 08:39:09 CST",
+  "elapsed_seconds": 967.1,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -21,7 +21,7 @@
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 3753
+      "entries": 3772
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 317
+      "entries": 299
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -126,7 +126,7 @@
       "name": "hujingguang-ChinaIPTV",
       "ok": true,
       "reason": "ok",
-      "entries": 60
+      "entries": 61
     },
     {
       "url": "http://gc.gt.tc/o/i/hsj.txt",
@@ -136,32 +136,32 @@
       "entries": 733
     }
   ],
-  "total": 13282,
-  "alive": 6141,
-  "dead": 7141,
-  "alive_ratio": 0.4624,
+  "total": 13293,
+  "alive": 5895,
+  "dead": 7398,
+  "alive_ratio": 0.4435,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 5069,
-  "output_entries": 5724,
+  "channels": 4779,
+  "output_entries": 5456,
   "dead_reasons": {
-    "HTTP 403": 1387,
-    "超时": 1340,
-    "HTTP 404": 1313,
-    "HTTP 429": 814,
-    "子列表/分片不可用": 744,
-    "连接失败": 522,
-    "ServerDisconnectedError": 254,
-    "返回网页而非流": 148,
-    "HTTP 503": 136,
-    "空响应": 82,
+    "HTTP 403": 1388,
+    "超时": 1369,
+    "HTTP 404": 1237,
+    "子列表/分片不可用": 772,
+    "HTTP 429": 683,
+    "连接失败": 509,
+    "HTTP 500": 499,
+    "ServerDisconnectedError": 240,
+    "HTTP 503": 139,
+    "返回网页而非流": 112,
+    "空响应": 74,
     "SSL 错误": 73,
     "播放列表为空": 60,
-    "HTTP 500": 58,
+    "HTTP 401": 60,
     "ClientResponseError": 56,
-    "HTTP 502": 53,
+    "HTTP 502": 56,
     "m3u8 结构异常": 30,
-    "HTTP 401": 30,
     "HTTP 400": 8,
     "HTTP 418": 8,
     "HTTP 567": 6
