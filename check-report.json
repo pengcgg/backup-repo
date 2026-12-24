@@ -1,8 +1,8 @@
 {
   "total": 1409,
-  "alive": 1409,
-  "dead": 0,
-  "ratio": 1.0,
+  "alive": 1407,
+  "dead": 2,
+  "ratio": 0.9986,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -4146,13 +4146,6 @@
       "reason": "ok"
     },
     {
-      "name": "YY用户",
-      "url": "https://live.ottiptv.cc/yy/1382735579",
-      "group": "🌐电影经典",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "舌尖上的中国第一季",
       "url": "https://live.ottiptv.cc/yy/1354930952",
       "group": "🌐电影经典",
@@ -5261,13 +5254,6 @@
     {
       "name": "和你不见不散",
       "url": "https://live.ottiptv.cc/yy/1355635293",
-      "group": "🌐电影经典",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "武林外传",
-      "url": "https://live.ottiptv.cc/yy/1355344777",
       "group": "🌐电影经典",
       "ok": true,
       "reason": "ok"
@@ -9891,6 +9877,20 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
+    },
+    {
+      "name": "YY用户",
+      "url": "https://live.ottiptv.cc/yy/1382735579",
+      "group": "🌐电影经典",
+      "ok": false,
+      "reason": "连接失败"
+    },
+    {
+      "name": "武林外传",
+      "url": "https://live.ottiptv.cc/yy/1355344777",
+      "group": "🌐电影经典",
+      "ok": false,
+      "reason": "超时"
     }
   ]
 }
