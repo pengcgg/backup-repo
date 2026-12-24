@@ -1,8 +1,8 @@
 {
-  "total": 1409,
+  "total": 1407,
   "alive": 1407,
-  "dead": 2,
-  "ratio": 0.9986,
+  "dead": 0,
+  "ratio": 1.0,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -9877,20 +9877,6 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
-    },
-    {
-      "name": "YY用户",
-      "url": "https://live.ottiptv.cc/yy/1382735579",
-      "group": "🌐电影经典",
-      "ok": false,
-      "reason": "连接失败"
-    },
-    {
-      "name": "武林外传",
-      "url": "https://live.ottiptv.cc/yy/1355344777",
-      "group": "🌐电影经典",
-      "ok": false,
-      "reason": "超时"
     }
   ]
 }
