@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25 14:19:38 CST",
-  "elapsed_seconds": 1011.4,
+  "generated_at": "2026-12-26 00:00:41 CST",
+  "elapsed_seconds": 965.9,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -21,7 +21,7 @@
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 3829
+      "entries": 3814
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 317
+      "entries": 311
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -126,7 +126,7 @@
       "name": "hujingguang-ChinaIPTV",
       "ok": true,
       "reason": "ok",
-      "entries": 60
+      "entries": 62
     },
     {
       "url": "http://gc.gt.tc/o/i/hsj.txt",
@@ -136,35 +136,35 @@
       "entries": 733
     }
   ],
-  "total": 13350,
-  "alive": 5690,
-  "dead": 7660,
-  "alive_ratio": 0.4262,
+  "total": 13321,
+  "alive": 5507,
+  "dead": 7814,
+  "alive_ratio": 0.4134,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 4684,
-  "output_entries": 5332,
+  "channels": 4366,
+  "output_entries": 5011,
   "dead_reasons": {
-    "HTTP 403": 1473,
-    "HTTP 404": 1406,
-    "超时": 1381,
-    "子列表/分片不可用": 853,
-    "HTTP 429": 678,
-    "连接失败": 492,
-    "HTTP 500": 415,
-    "ServerDisconnectedError": 240,
-    "HTTP 503": 138,
-    "返回网页而非流": 114,
-    "空响应": 105,
+    "HTTP 404": 1417,
+    "HTTP 403": 1339,
+    "超时": 1304,
+    "连接失败": 1186,
+    "子列表/分片不可用": 790,
+    "HTTP 429": 775,
+    "ServerDisconnectedError": 242,
+    "返回网页而非流": 112,
+    "HTTP 503": 108,
+    "空响应": 86,
     "SSL 错误": 73,
+    "HTTP 500": 61,
     "播放列表为空": 60,
     "ClientResponseError": 56,
-    "HTTP 502": 56,
+    "HTTP 502": 49,
     "HTTP 401": 43,
-    "m3u8 结构异常": 31,
+    "m3u8 结构异常": 35,
+    "HTTP 567": 30,
     "HTTP 400": 11,
-    "HTTP 418": 8,
-    "HTTP 406": 6
+    "HTTP 418": 8
   },
   "config": {
     "connect_timeout": 5,
