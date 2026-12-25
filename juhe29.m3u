@@ -535,14 +535,10 @@ http://800128.xyz:62888/rtp/233.18.204.70:5140
 http://800128.xyz:62888/rtp/233.18.204.25:5140
 #EXTINF:-1 tvg-name="CCTV13" group-title="💫凤凰秀_520",CCTV13
 http://800128.xyz:62888/rtp/233.18.204.32:5140
-#EXTINF:-1 tvg-name="CCTV15" group-title="💫凤凰秀_520",CCTV15
-http://800128.xyz:62888/rtp/233.18.204.81:5140
 #EXTINF:-1 tvg-name="CETV1" group-title="💫凤凰秀_520",CETV1
 http://800128.xyz:62888/rtp/233.18.204.98:5140
 #EXTINF:-1 tvg-name="CETV早期教育" group-title="💫凤凰秀_520",CETV早期教育
 http://800128.xyz:62888/rtp/233.18.204.187:5140
-#EXTINF:-1 tvg-name="江西卫视" group-title="💫凤凰秀_520",江西卫视
-http://800128.xyz:62888/rtp/233.18.204.95:5140
 #EXTINF:-1 tvg-name="陕西卫视" group-title="💫凤凰秀_520",陕西卫视
 http://800128.xyz:62888/rtp/233.18.204.135:5140
 #EXTINF:-1 tvg-name="女性时尚" group-title="💫凤凰秀_520",女性时尚
@@ -551,8 +547,6 @@ http://800128.xyz:62888/rtp/233.18.204.180:5140
 http://800128.xyz:62888/rtp/233.18.204.228:5140
 #EXTINF:-1 tvg-name="BesTV电影介绍" group-title="💫凤凰秀_520",BesTV电影介绍
 http://800128.xyz:62888/rtp/233.18.204.116:5140
-#EXTINF:-1 tvg-name="BesTV4K电影" group-title="💫凤凰秀_520",BesTV4K电影
-http://800128.xyz:62888/rtp/233.18.204.169:5140
 #EXTINF:-1 tvg-name="浙江少儿" group-title="💫浙江地区",浙江少儿
 http://ali-xwl.cztv.com/live/channel08720Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江钱江都市" group-title="💫浙江地区",浙江钱江都市
