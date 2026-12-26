@@ -279,16 +279,7 @@ MTRSPT1,https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/playlist/am
 凤凰中文台,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 凤凰资讯台,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 凤凰香港台,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
-CCTV4,http://800128.xyz:62888/rtp/233.18.204.23:5140
 CCTV4,http://800128.xyz:62888/rtp/233.18.204.70:5140
-CCTV6,http://800128.xyz:62888/rtp/233.18.204.25:5140
-CCTV13,http://800128.xyz:62888/rtp/233.18.204.32:5140
-CETV1,http://800128.xyz:62888/rtp/233.18.204.98:5140
-CETV早期教育,http://800128.xyz:62888/rtp/233.18.204.187:5140
-陕西卫视,http://800128.xyz:62888/rtp/233.18.204.135:5140
-女性时尚,http://800128.xyz:62888/rtp/233.18.204.180:5140
-山东卫视4K50FPS,http://800128.xyz:62888/rtp/233.18.204.228:5140
-BesTV电影介绍,http://800128.xyz:62888/rtp/233.18.204.116:5140
 
 💫浙江地区,#genre#
 浙江少儿,http://ali-xwl.cztv.com/live/channel08720Plxw.m3u8
@@ -385,7 +376,6 @@ tvbs,http://61.221.215.25:8800/hls/9/index.m3u8
 年代剧专区,http://cfss.cc/cdn/huya/20969095.flv
 
 🌐央视频道,#genre#
-CCTV-13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8
 广西卫视,https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8
 贵州卫视,http://satellitepull.cnr.cn/live/wx32gzws/playlist.m3u8

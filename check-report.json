@@ -1,8 +1,8 @@
 {
   "total": 1403,
-  "alive": 1403,
-  "dead": 0,
-  "ratio": 1.0,
+  "alive": 1393,
+  "dead": 10,
+  "ratio": 0.9929,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -1879,70 +1879,7 @@
     },
     {
       "name": "CCTV4",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.23:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "CCTV4",
       "url": "http://800128.xyz:62888/rtp/233.18.204.70:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "CCTV6",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.25:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "CCTV13",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.32:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "CETV1",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.98:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "CETV早期教育",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.187:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "陕西卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.135:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "女性时尚",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.180:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "山东卫视4K50FPS",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.228:5140",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "BesTV电影介绍",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.116:5140",
       "group": "💫凤凰秀_520",
       "ok": true,
       "reason": "ok"
@@ -2462,13 +2399,6 @@
       "name": "年代剧专区",
       "url": "http://cfss.cc/cdn/huya/20969095.flv",
       "group": "🌐电视剧场",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "CCTV-13",
-      "url": "https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8",
-      "group": "🌐央视频道",
       "ok": true,
       "reason": "ok"
     },
@@ -9849,6 +9779,76 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
+    },
+    {
+      "name": "CCTV4",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.23:5140",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "空响应"
+    },
+    {
+      "name": "CCTV6",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.25:5140",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "空响应"
+    },
+    {
+      "name": "CCTV13",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.32:5140",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "空响应"
+    },
+    {
+      "name": "CETV1",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.98:5140",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "空响应"
+    },
+    {
+      "name": "CETV早期教育",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.187:5140",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "空响应"
+    },
+    {
+      "name": "陕西卫视",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.135:5140",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "空响应"
+    },
+    {
+      "name": "女性时尚",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.180:5140",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "空响应"
+    },
+    {
+      "name": "山东卫视4K50FPS",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.228:5140",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "空响应"
+    },
+    {
+      "name": "BesTV电影介绍",
+      "url": "http://800128.xyz:62888/rtp/233.18.204.116:5140",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "空响应"
+    },
+    {
+      "name": "CCTV-13",
+      "url": "https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8",
+      "group": "🌐央视频道",
+      "ok": false,
+      "reason": "连接失败"
     }
   ]
 }
