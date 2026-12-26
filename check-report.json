@@ -1,8 +1,8 @@
 {
-  "total": 1403,
-  "alive": 1393,
-  "dead": 10,
-  "ratio": 0.9929,
+  "total": 1393,
+  "alive": 1392,
+  "dead": 1,
+  "ratio": 0.9993,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -368,13 +368,6 @@
     {
       "name": "玫瑰故事频道",
       "url": "http://cfss.cc/cdn/huya/23865142.flv",
-      "group": "💫电视剧频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "漫长季节频道",
-      "url": "http://cfss.cc/cdn/huya/11342393.flv",
       "group": "💫电视剧频道_520",
       "ok": true,
       "reason": "ok"
@@ -9781,74 +9774,11 @@
       "reason": "ok"
     },
     {
-      "name": "CCTV4",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.23:5140",
-      "group": "💫凤凰秀_520",
+      "name": "漫长季节频道",
+      "url": "http://cfss.cc/cdn/huya/11342393.flv",
+      "group": "💫电视剧频道_520",
       "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "CCTV6",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.25:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "CCTV13",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.32:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "CETV1",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.98:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "CETV早期教育",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.187:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "陕西卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.135:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "女性时尚",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.180:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "山东卫视4K50FPS",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.228:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "BesTV电影介绍",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.116:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "CCTV-13",
-      "url": "https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8",
-      "group": "🌐央视频道",
-      "ok": false,
-      "reason": "连接失败"
+      "reason": "超时"
     }
   ]
 }
