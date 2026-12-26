@@ -1,8 +1,8 @@
 {
-  "total": 1407,
-  "alive": 1404,
-  "dead": 3,
-  "ratio": 0.9979,
+  "total": 1404,
+  "alive": 1403,
+  "dead": 1,
+  "ratio": 0.9993,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -6141,13 +6141,6 @@
       "reason": "ok"
     },
     {
-      "name": "Extrema TV (720p)",
-      "url": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
-      "group": "🌐国外频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "俄Mnp24 HD",
       "url": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8",
       "group": "🌐国外频道_520",
@@ -9858,25 +9851,11 @@
       "reason": "ok"
     },
     {
-      "name": "CCTV15",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.81:5140",
-      "group": "💫凤凰秀_520",
+      "name": "Extrema TV (720p)",
+      "url": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
+      "group": "🌐国外频道_520",
       "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "江西卫视",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.95:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
-    },
-    {
-      "name": "BesTV4K电影",
-      "url": "http://800128.xyz:62888/rtp/233.18.204.169:5140",
-      "group": "💫凤凰秀_520",
-      "ok": false,
-      "reason": "空响应"
+      "reason": "分片不可用(响应过大(>8MB))"
     }
   ]
 }
