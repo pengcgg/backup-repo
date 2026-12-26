@@ -1,8 +1,8 @@
 {
-  "total": 1404,
+  "total": 1403,
   "alive": 1403,
-  "dead": 1,
-  "ratio": 0.9993,
+  "dead": 0,
+  "ratio": 1.0,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -9849,13 +9849,6 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
-    },
-    {
-      "name": "Extrema TV (720p)",
-      "url": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
-      "group": "🌐国外频道_520",
-      "ok": false,
-      "reason": "分片不可用(响应过大(>8MB))"
     }
   ]
 }
