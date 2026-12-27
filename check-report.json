@@ -1,6 +1,6 @@
 {
-  "total": 1393,
-  "alive": 1392,
+  "total": 1392,
+  "alive": 1391,
   "dead": 1,
   "ratio": 0.9993,
   "protected": false,
@@ -2133,13 +2133,6 @@
       "name": "France 24 English",
       "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
       "group": "🌐其它频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "翡翠台",
-      "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv",
-      "group": "🌐极速港台_520",
       "ok": true,
       "reason": "ok"
     },
@@ -9774,9 +9767,9 @@
       "reason": "ok"
     },
     {
-      "name": "漫长季节频道",
-      "url": "http://cfss.cc/cdn/huya/11342393.flv",
-      "group": "💫电视剧频道_520",
+      "name": "翡翠台",
+      "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv",
+      "group": "🌐极速港台_520",
       "ok": false,
       "reason": "超时"
     }
