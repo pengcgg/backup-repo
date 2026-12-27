@@ -1,8 +1,8 @@
 {
-  "total": 1391,
+  "total": 1390,
   "alive": 1390,
-  "dead": 1,
-  "ratio": 0.9993,
+  "dead": 0,
+  "ratio": 1.0,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -9758,13 +9758,6 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
-    },
-    {
-      "name": "经典合集",
-      "url": "http://vodcdn.video.taobao.com/oss/ali-video/fe68ff471420aaefcb3a7f4f413ad3f4/video.m3u8",
-      "group": "🌐抖音热歌",
-      "ok": false,
-      "reason": "子列表/分片不可用(HTTP 403)"
     }
   ]
 }
