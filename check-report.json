@@ -1,6 +1,6 @@
 {
-  "total": 1392,
-  "alive": 1391,
+  "total": 1391,
+  "alive": 1390,
   "dead": 1,
   "ratio": 0.9993,
   "protected": false,
@@ -8402,13 +8402,6 @@
       "reason": "ok"
     },
     {
-      "name": "经典合集",
-      "url": "http://vodcdn.video.taobao.com/oss/ali-video/fe68ff471420aaefcb3a7f4f413ad3f4/video.m3u8",
-      "group": "🌐抖音热歌",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "杨丽珍_虚情的爱",
       "url": "https://vd2.bdstatic.com/mda-mi1dd05gmhwejdwn/sc/cae_h264/1630576203346678103/mda-mi1dd05gmhwejdwn.mp4",
       "group": "🌐抖音热歌",
@@ -9767,11 +9760,11 @@
       "reason": "ok"
     },
     {
-      "name": "翡翠台",
-      "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv",
-      "group": "🌐极速港台_520",
+      "name": "经典合集",
+      "url": "http://vodcdn.video.taobao.com/oss/ali-video/fe68ff471420aaefcb3a7f4f413ad3f4/video.m3u8",
+      "group": "🌐抖音热歌",
       "ok": false,
-      "reason": "超时"
+      "reason": "子列表/分片不可用(HTTP 403)"
     }
   ]
 }
