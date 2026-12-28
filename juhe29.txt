@@ -275,9 +275,6 @@ Tennis Channel International,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-
 MTRSPT1,https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungau/playlist.m3u8
 
 💫凤凰秀_520,#genre#
-凤凰中文台,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
-凤凰资讯台,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
-凤凰香港台,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 CCTV4,http://800128.xyz:62888/rtp/233.18.204.70:5140
 
 💫浙江地区,#genre#
@@ -340,7 +337,6 @@ TVB Plus,http://167.88.62.43:64012/0.ts
 华视,http://211.72.174.95:8114/0.ts
 东森新闻,http://211.72.174.95:8138/0.ts
 非凡新闻,http://167.88.62.43:64018/0.ts
-tvbs,http://61.221.215.25:8800/hls/9/index.m3u8
 
 🌐明星剧场,#genre#
 古天乐,http://cfss.cc/cdn/huya/29982675.flv
@@ -401,7 +397,6 @@ CCTV16,https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8
 深圳卫视,http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 
 🌐电影经典,#genre#
-虎牙_警匪,https://isus.cc/php/huya.php?id=11352886
 亮剑,http://live.ottiptv.cc/huya/30080238
 鹿鼎记,http://live.ottiptv.cc/huya/23650774
 新鹿鼎记,http://live.ottiptv.cc/huya/11342388
@@ -925,13 +920,8 @@ Arirang,http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/
 句容影,http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8
 亚洲经典,http://goldfm.cn:8000/goldfm
 香港_C+_,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
-三立戏剧,http://61.221.215.25:8800/hls/41/index.m3u8
-中天娱乐,http://61.221.215.25:8800/hls/47/index.m3u8
-纬来精彩,http://61.221.215.25:8800/hls/48/index.m3u8
-动物星球国,http://61.221.215.25:8800/hls/57/index.m3u8
 人间卫视,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
 手游/王者荣耀专场,https://isus.cc/php/huya.php?id=660002
-手游/CF专场,https://isus.cc/php/huya.php?id=660102
 
 🌐香港电影_520,#genre#
 春满乾坤（香港）,https://txmov2.a.kwimgs.com/upic/2023/02/24/12/BMjAyMzAyMjQxMjQ3MTlfNzM5MzQzNzIyXzk2ODk4NDM2NTM5XzBfMw==_b_B705c05974775757af5e519aecf31a47b.mp4

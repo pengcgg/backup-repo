@@ -1,8 +1,8 @@
 {
-  "total": 1390,
-  "alive": 1389,
-  "dead": 1,
-  "ratio": 0.9993,
+  "total": 1389,
+  "alive": 1379,
+  "dead": 10,
+  "ratio": 0.9928,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -1850,27 +1850,6 @@
       "reason": "ok"
     },
     {
-      "name": "凤凰中文台",
-      "url": "http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "凤凰资讯台",
-      "url": "http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "凤凰香港台",
-      "url": "http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8",
-      "group": "💫凤凰秀_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "CCTV4",
       "url": "http://800128.xyz:62888/rtp/233.18.204.70:5140",
       "group": "💫凤凰秀_520",
@@ -2188,13 +2167,6 @@
     {
       "name": "非凡新闻",
       "url": "http://167.88.62.43:64018/0.ts",
-      "group": "🌐四季台湾_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "tvbs",
-      "url": "http://61.221.215.25:8800/hls/9/index.m3u8",
       "group": "🌐四季台湾_520",
       "ok": true,
       "reason": "ok"
@@ -2532,13 +2504,6 @@
       "name": "深圳卫视",
       "url": "http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8",
       "group": "🌐卫视节目",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "虎牙_警匪",
-      "url": "https://isus.cc/php/huya.php?id=11352886",
-      "group": "🌐电影经典",
       "ok": true,
       "reason": "ok"
     },
@@ -6134,34 +6099,6 @@
       "reason": "ok"
     },
     {
-      "name": "三立戏剧",
-      "url": "http://61.221.215.25:8800/hls/41/index.m3u8",
-      "group": "🌐网络直播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "中天娱乐",
-      "url": "http://61.221.215.25:8800/hls/47/index.m3u8",
-      "group": "🌐网络直播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "纬来精彩",
-      "url": "http://61.221.215.25:8800/hls/48/index.m3u8",
-      "group": "🌐网络直播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "动物星球国",
-      "url": "http://61.221.215.25:8800/hls/57/index.m3u8",
-      "group": "🌐网络直播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "人间卫视",
       "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8",
       "group": "🌐网络直播_520",
@@ -6171,13 +6108,6 @@
     {
       "name": "手游/王者荣耀专场",
       "url": "https://isus.cc/php/huya.php?id=660002",
-      "group": "🌐网络直播_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "手游/CF专场",
-      "url": "https://isus.cc/php/huya.php?id=660102",
       "group": "🌐网络直播_520",
       "ok": true,
       "reason": "ok"
@@ -9753,11 +9683,74 @@
       "reason": "ok"
     },
     {
-      "name": "少林寺",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5224738611461369159_hlsb.m3u8",
-      "group": "🌐香港电影_520",
+      "name": "凤凰中文台",
+      "url": "http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8",
+      "group": "💫凤凰秀_520",
       "ok": false,
-      "reason": "HTTP 404"
+      "reason": "连接失败"
+    },
+    {
+      "name": "凤凰资讯台",
+      "url": "http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "连接失败"
+    },
+    {
+      "name": "凤凰香港台",
+      "url": "http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8",
+      "group": "💫凤凰秀_520",
+      "ok": false,
+      "reason": "连接失败"
+    },
+    {
+      "name": "tvbs",
+      "url": "http://61.221.215.25:8800/hls/9/index.m3u8",
+      "group": "🌐四季台湾_520",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "虎牙_警匪",
+      "url": "https://isus.cc/php/huya.php?id=11352886",
+      "group": "🌐电影经典",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "三立戏剧",
+      "url": "http://61.221.215.25:8800/hls/41/index.m3u8",
+      "group": "🌐网络直播_520",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "中天娱乐",
+      "url": "http://61.221.215.25:8800/hls/47/index.m3u8",
+      "group": "🌐网络直播_520",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "纬来精彩",
+      "url": "http://61.221.215.25:8800/hls/48/index.m3u8",
+      "group": "🌐网络直播_520",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "动物星球国",
+      "url": "http://61.221.215.25:8800/hls/57/index.m3u8",
+      "group": "🌐网络直播_520",
+      "ok": false,
+      "reason": "超时"
+    },
+    {
+      "name": "手游/CF专场",
+      "url": "https://isus.cc/php/huya.php?id=660102",
+      "group": "🌐网络直播_520",
+      "ok": false,
+      "reason": "超时"
     }
   ]
 }

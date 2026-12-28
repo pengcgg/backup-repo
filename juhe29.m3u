@@ -519,12 +519,6 @@ https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
 #EXTINF:-1 tvg-name="MTRSPT1" group-title="💫老电影",MTRSPT1
 https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-name="凤凰中文台" group-title="💫凤凰秀_520",凤凰中文台
-http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
-#EXTINF:-1 tvg-name="凤凰资讯台" group-title="💫凤凰秀_520",凤凰资讯台
-http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
-#EXTINF:-1 tvg-name="凤凰香港台" group-title="💫凤凰秀_520",凤凰香港台
-http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 #EXTINF:-1 tvg-name="CCTV4" group-title="💫凤凰秀_520",CCTV4
 http://800128.xyz:62888/rtp/233.18.204.70:5140
 #EXTINF:-1 tvg-name="浙江少儿" group-title="💫浙江地区",浙江少儿
@@ -617,8 +611,6 @@ http://211.72.174.95:8114/0.ts
 http://211.72.174.95:8138/0.ts
 #EXTINF:-1 tvg-name="非凡新闻" group-title="🌐四季台湾_520",非凡新闻
 http://167.88.62.43:64018/0.ts
-#EXTINF:-1 tvg-name="tvbs" group-title="🌐四季台湾_520",tvbs
-http://61.221.215.25:8800/hls/9/index.m3u8
 #EXTINF:-1 tvg-name="古天乐" group-title="🌐明星剧场",古天乐
 http://cfss.cc/cdn/huya/29982675.flv
 #EXTINF:-1 tvg-name="埋堆堆2" group-title="🌐明星剧场",埋堆堆2
@@ -715,8 +707,6 @@ https://piccpndali.v.myalicdn.com/audio/cctv17_2.m3u8
 https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" group-title="🌐卫视节目",深圳卫视
 http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
-#EXTINF:-1 tvg-name="虎牙_警匪" group-title="🌐电影经典",虎牙_警匪
-https://isus.cc/php/huya.php?id=11352886
 #EXTINF:-1 tvg-name="亮剑" group-title="🌐电影经典",亮剑
 http://live.ottiptv.cc/huya/30080238
 #EXTINF:-1 tvg-name="鹿鼎记" group-title="🌐电影经典",鹿鼎记
@@ -1743,20 +1733,10 @@ http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8
 http://goldfm.cn:8000/goldfm
 #EXTINF:-1 tvg-name="香港_C+_" group-title="🌐网络直播_520",香港_C+_
 http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
-#EXTINF:-1 tvg-name="三立戏剧" group-title="🌐网络直播_520",三立戏剧
-http://61.221.215.25:8800/hls/41/index.m3u8
-#EXTINF:-1 tvg-name="中天娱乐" group-title="🌐网络直播_520",中天娱乐
-http://61.221.215.25:8800/hls/47/index.m3u8
-#EXTINF:-1 tvg-name="纬来精彩" group-title="🌐网络直播_520",纬来精彩
-http://61.221.215.25:8800/hls/48/index.m3u8
-#EXTINF:-1 tvg-name="动物星球国" group-title="🌐网络直播_520",动物星球国
-http://61.221.215.25:8800/hls/57/index.m3u8
 #EXTINF:-1 tvg-name="人间卫视" group-title="🌐网络直播_520",人间卫视
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
 #EXTINF:-1 tvg-name="手游/王者荣耀专场" group-title="🌐网络直播_520",手游/王者荣耀专场
 https://isus.cc/php/huya.php?id=660002
-#EXTINF:-1 tvg-name="手游/CF专场" group-title="🌐网络直播_520",手游/CF专场
-https://isus.cc/php/huya.php?id=660102
 #EXTINF:-1 tvg-name="春满乾坤（香港）" group-title="🌐香港电影_520",春满乾坤（香港）
 https://txmov2.a.kwimgs.com/upic/2023/02/24/12/BMjAyMzAyMjQxMjQ3MTlfNzM5MzQzNzIyXzk2ODk4NDM2NTM5XzBfMw==_b_B705c05974775757af5e519aecf31a47b.mp4
 #EXTINF:-1 tvg-name="神打（香港）" group-title="🌐香港电影_520",神打（香港）
