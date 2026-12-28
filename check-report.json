@@ -1,8 +1,8 @@
 {
   "total": 1390,
-  "alive": 1390,
-  "dead": 0,
-  "ratio": 1.0,
+  "alive": 1389,
+  "dead": 1,
+  "ratio": 0.9993,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -6267,13 +6267,6 @@
       "reason": "ok"
     },
     {
-      "name": "少林寺",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5224738611461369159_hlsb.m3u8",
-      "group": "🌐香港电影_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "西游记I 第一集",
       "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5222486782687309806_hlsb.m3u8",
       "group": "🌐西游记86",
@@ -9758,6 +9751,13 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
+    },
+    {
+      "name": "少林寺",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5224738611461369159_hlsb.m3u8",
+      "group": "🌐香港电影_520",
+      "ok": false,
+      "reason": "HTTP 404"
     }
   ]
 }
