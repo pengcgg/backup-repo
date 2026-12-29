@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29 03:19:01 CST",
-  "elapsed_seconds": 1020.4,
+  "generated_at": "2026-12-29 11:15:54 CST",
+  "elapsed_seconds": 1018.5,
   "sources": [
     {
       "url": "http://luobuqingcai.hostingem.ru/zb/juhe29.txt",
@@ -21,7 +21,7 @@
       "name": "JE668-m3u-checker",
       "ok": true,
       "reason": "ok",
-      "entries": 3962
+      "entries": 4451
     },
     {
       "url": "https://gitee.com/main-stream/tv/raw/master/BOSS.json",
@@ -56,7 +56,7 @@
       "name": "vbskycn",
       "ok": true,
       "reason": "ok",
-      "entries": 332
+      "entries": 326
     },
     {
       "url": "http://175.178.251.183:6689/live.m3u",
@@ -103,9 +103,9 @@
     {
       "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "name": "Kimentanm-aptv",
-      "ok": false,
-      "reason": "HTTP 503",
-      "entries": 0
+      "ok": true,
+      "reason": "ok",
+      "entries": 121
     },
     {
       "url": "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
@@ -117,16 +117,16 @@
     {
       "url": "https://raw.githubusercontent.com/zwc456baby/iptv_alive/refs/heads/master/live.m3u",
       "name": "zwc456baby-iptv_alive",
-      "ok": false,
-      "reason": "HTTP 503",
-      "entries": 0
+      "ok": true,
+      "reason": "ok",
+      "entries": 1
     },
     {
       "url": "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8",
       "name": "hujingguang-ChinaIPTV",
-      "ok": false,
-      "reason": "HTTP 503",
-      "entries": 0
+      "ok": true,
+      "reason": "ok",
+      "entries": 60
     },
     {
       "url": "http://gc.gt.tc/o/i/hsj.txt",
@@ -136,34 +136,34 @@
       "entries": 733
     }
   ],
-  "total": 13387,
-  "alive": 5455,
-  "dead": 7932,
-  "alive_ratio": 0.4075,
+  "total": 13974,
+  "alive": 5903,
+  "dead": 8071,
+  "alive_ratio": 0.4224,
   "protected": false,
   "max_per_channel": 3,
-  "channels": 4364,
-  "output_entries": 4998,
+  "channels": 4441,
+  "output_entries": 5222,
   "dead_reasons": {
-    "HTTP 404": 1418,
-    "HTTP 403": 1333,
-    "超时": 1288,
-    "连接失败": 1156,
-    "HTTP 429": 836,
-    "子列表/分片不可用": 831,
+    "HTTP 404": 1423,
+    "HTTP 403": 1344,
+    "连接失败": 1259,
+    "超时": 1216,
+    "子列表/分片不可用": 903,
+    "HTTP 429": 814,
     "ServerDisconnectedError": 240,
-    "空响应": 133,
-    "HTTP 503": 127,
-    "返回网页而非流": 116,
+    "空响应": 177,
+    "HTTP 503": 116,
+    "返回网页而非流": 114,
     "SSL 错误": 73,
+    "HTTP 500": 68,
     "播放列表为空": 64,
     "ClientResponseError": 59,
-    "HTTP 500": 59,
-    "HTTP 502": 50,
-    "HTTP 401": 38,
+    "HTTP 502": 52,
+    "HTTP 401": 39,
     "m3u8 结构异常": 30,
     "HTTP 567": 30,
-    "HTTP 400": 11,
+    "HTTP 400": 12,
     "HTTP 418": 8
   },
   "config": {
