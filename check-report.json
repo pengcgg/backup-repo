@@ -1,8 +1,8 @@
 {
-  "total": 1379,
+  "total": 1376,
   "alive": 1376,
-  "dead": 3,
-  "ratio": 0.9978,
+  "dead": 0,
+  "ratio": 1.0,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -9660,27 +9660,6 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
-    },
-    {
-      "name": "梦华录播频道",
-      "url": "http://cfss.cc/cdn/huya/11336590.flv",
-      "group": "💫电视剧频道_520",
-      "ok": false,
-      "reason": "返回网页而非流"
-    },
-    {
-      "name": "开端频道",
-      "url": "http://cfss.cc/cdn/huya/11342397.flv",
-      "group": "💫电视剧频道_520",
-      "ok": false,
-      "reason": "返回网页而非流"
-    },
-    {
-      "name": "爱情公寓",
-      "url": "http://cfss.cc/cdn/huya/11336726.flv",
-      "group": "💫电视剧频道_520",
-      "ok": false,
-      "reason": "返回网页而非流"
     }
   ]
 }
