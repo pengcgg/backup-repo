@@ -1,8 +1,8 @@
 {
   "total": 1379,
-  "alive": 1379,
-  "dead": 0,
-  "ratio": 1.0,
+  "alive": 1376,
+  "dead": 3,
+  "ratio": 0.9978,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -373,13 +373,6 @@
       "reason": "ok"
     },
     {
-      "name": "梦华录播频道",
-      "url": "http://cfss.cc/cdn/huya/11336590.flv",
-      "group": "💫电视剧频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "乌龙院闯频道",
       "url": "http://cfss.cc/cdn/huya/26355767.flv",
       "group": "💫电视剧频道_520",
@@ -506,13 +499,6 @@
       "reason": "ok"
     },
     {
-      "name": "开端频道",
-      "url": "http://cfss.cc/cdn/huya/11342397.flv",
-      "group": "💫电视剧频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "三国演义频道",
       "url": "http://cfss.cc/cdn/huya/11602081.flv",
       "group": "💫电视剧频道_520",
@@ -634,13 +620,6 @@
     {
       "name": "士兵突击",
       "url": "http://cfss.cc/cdn/huya/11342430.flv",
-      "group": "💫电视剧频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "爱情公寓",
-      "url": "http://cfss.cc/cdn/huya/11336726.flv",
       "group": "💫电视剧频道_520",
       "ok": true,
       "reason": "ok"
@@ -9681,6 +9660,27 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
+    },
+    {
+      "name": "梦华录播频道",
+      "url": "http://cfss.cc/cdn/huya/11336590.flv",
+      "group": "💫电视剧频道_520",
+      "ok": false,
+      "reason": "返回网页而非流"
+    },
+    {
+      "name": "开端频道",
+      "url": "http://cfss.cc/cdn/huya/11342397.flv",
+      "group": "💫电视剧频道_520",
+      "ok": false,
+      "reason": "返回网页而非流"
+    },
+    {
+      "name": "爱情公寓",
+      "url": "http://cfss.cc/cdn/huya/11336726.flv",
+      "group": "💫电视剧频道_520",
+      "ok": false,
+      "reason": "返回网页而非流"
     }
   ]
 }

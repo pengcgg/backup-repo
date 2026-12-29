@@ -54,7 +54,6 @@
 王子青蛙频道,http://cfss.cc/cdn/huya/11601964.flv
 永夜星河频道,http://cfss.cc/cdn/huya/23734169.flv
 玫瑰故事频道,http://cfss.cc/cdn/huya/23865142.flv
-梦华录播频道,http://cfss.cc/cdn/huya/11336590.flv
 乌龙院闯频道,http://cfss.cc/cdn/huya/26355767.flv
 新楚留香频道,http://cfss.cc/cdn/huya/26355848.flv
 新楚留香频道,http://cfss.cc/cdn/huya/23863804.flv
@@ -73,7 +72,6 @@
 康熙微服频道,http://cfss.cc/cdn/huya/11342418.flv
 御赐仵作频道,http://cfss.cc/cdn/huya/11352948.flv
 新水浒传频道,http://cfss.cc/cdn/huya/11342384.flv
-开端频道,http://cfss.cc/cdn/huya/11342397.flv
 三国演义频道,http://cfss.cc/cdn/huya/11602081.flv
 新三国演频道,http://cfss.cc/cdn/huya/11352944.flv
 问心频道,http://cfss.cc/cdn/huya/11352890.flv
@@ -92,7 +90,6 @@
 纪晓岚,http://cfss.cc/cdn/huya/11342396.flv
 雍正王朝,http://cfss.cc/cdn/huya/11342439.flv
 士兵突击,http://cfss.cc/cdn/huya/11342430.flv
-爱情公寓,http://cfss.cc/cdn/huya/11336726.flv
 快意江湖,http://cfss.cc/cdn/huya/11342435.flv
 镖行天下频道,http://cfss.cc/cdn/huya/11352969.flv
 雪中悍刀频道,http://cfss.cc/cdn/huya/11336592.flv
