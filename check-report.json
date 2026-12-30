@@ -1,6 +1,6 @@
 {
-  "total": 1376,
-  "alive": 1374,
+  "total": 1374,
+  "alive": 1372,
   "dead": 2,
   "ratio": 0.9985,
   "protected": false,
@@ -5994,13 +5994,6 @@
       "reason": "ok"
     },
     {
-      "name": "俄К16",
-      "url": "http://serv25.vintera.tv:8081/test/k16/playlist.m3u8",
-      "group": "🌐国外频道_520",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
       "name": "泰Xplore TV",
       "url": "http://web.onair-radio.eu:1935/explorecy/explorecy/playlist.m3u8",
       "group": "🌐国外频道_520",
@@ -6641,13 +6634,6 @@
       "name": "长白山电视台",
       "url": "http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild",
       "group": "🌐吉林地方",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "四川|巴中综合",
-      "url": "http://ocj2.kksmg.com/ocj1/ocj1.m3u8",
-      "group": "🌐四川地方",
       "ok": true,
       "reason": "ok"
     },
@@ -9648,18 +9634,18 @@
       "reason": "ok"
     },
     {
-      "name": "天祝电视台",
-      "url": "https://play.kankanlive.com/live/1656487214793905.m3u8",
-      "group": "💫甘肃地区",
+      "name": "俄К16",
+      "url": "http://serv25.vintera.tv:8081/test/k16/playlist.m3u8",
+      "group": "🌐国外频道_520",
       "ok": false,
-      "reason": "连接失败"
+      "reason": "超时"
     },
     {
-      "name": "天祝电视台",
-      "url": "http://play.kankanlive.com/live/1656487214793905.flv",
-      "group": "💫甘肃地区",
+      "name": "四川|巴中综合",
+      "url": "http://ocj2.kksmg.com/ocj1/ocj1.m3u8",
+      "group": "🌐四川地方",
       "ok": false,
-      "reason": "连接失败"
+      "reason": "HTTP 404"
     }
   ]
 }
