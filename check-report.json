@@ -1,8 +1,8 @@
 {
   "total": 1376,
-  "alive": 1376,
-  "dead": 0,
-  "ratio": 1.0,
+  "alive": 1374,
+  "dead": 2,
+  "ratio": 0.9985,
   "protected": false,
   "ffprobe": {
     "enabled": false,
@@ -1972,20 +1972,6 @@
       "name": "迁西综合",
       "url": "https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8",
       "group": "💫河北地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "天祝电视台",
-      "url": "https://play.kankanlive.com/live/1656487214793905.m3u8",
-      "group": "💫甘肃地区",
-      "ok": true,
-      "reason": "ok"
-    },
-    {
-      "name": "天祝电视台",
-      "url": "http://play.kankanlive.com/live/1656487214793905.flv",
-      "group": "💫甘肃地区",
       "ok": true,
       "reason": "ok"
     },
@@ -9660,6 +9646,20 @@
       "group": "🌐電影點播",
       "ok": true,
       "reason": "ok"
+    },
+    {
+      "name": "天祝电视台",
+      "url": "https://play.kankanlive.com/live/1656487214793905.m3u8",
+      "group": "💫甘肃地区",
+      "ok": false,
+      "reason": "连接失败"
+    },
+    {
+      "name": "天祝电视台",
+      "url": "http://play.kankanlive.com/live/1656487214793905.flv",
+      "group": "💫甘肃地区",
+      "ok": false,
+      "reason": "连接失败"
     }
   ]
 }

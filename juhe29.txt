@@ -300,10 +300,6 @@ CCTV4,http://800128.xyz:62888/rtp/233.18.204.70:5140
 兴隆综合,https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 迁西综合,https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8
 
-💫甘肃地区,#genre#
-天祝电视台,https://play.kankanlive.com/live/1656487214793905.m3u8
-天祝电视台,http://play.kankanlive.com/live/1656487214793905.flv
-
 💫电影,#genre#
 电影刘德华,http://live.metshop.top/huya/11342424?cdn=alicdn,电影刘德华
 电影功夫片,http://live.metshop.top/huya/11352941?cdn=alicdn,电影功夫片
